@@ -15,11 +15,18 @@ import traceback
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from readers import READERS, read_detail, is_junk_title  # noqa: E402
+import vntg_watch  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOPS_FILE = ROOT / "data" / "shops.json"
 STATE_FILE = ROOT / "data" / "state.json"
 OUT_FILE = ROOT / "docs" / "data.json"
+WATCH_FILE = ROOT / "data" / "watch.json"
+
+# The Europe-wide designer watch shows on the page as one extra "shop".
+WATCH_SHOP = {"id": vntg_watch.SHOP_ID, "name": "VNTG dealers", "town": "Europe", "zone": "Europe",
+              "km_from_dam": None, "website": "https://www.vntg.com", "reader": {"type": "vntg_watch"},
+              "note": "Pieces by Spazio Leone designers from VNTG dealers across Europe (data/watch.json)."}
 
 # Readers that see a shop's whole stock, so a missing item really has gone.
 FULL_STOCK_READERS = {"shopify", "woo", "wp_posts", "lightspeed"}
@@ -208,6 +215,19 @@ def run(today, fetch):
                       last_run=today, last_count=len(live_ids))
         print(f"[{sid}] {len(live_ids)} live, detail pages fetched: {fetched}")
 
+    # Europe-wide designer watch (VNTG).
+    if WATCH_FILE.exists():
+        wstate = state["shops"].setdefault(WATCH_SHOP["id"], {})
+        try:
+            res = vntg_watch.run_watch(state, today, fetch, vntg_watch.load_config(WATCH_FILE), classify)
+            wstate.update(status="ok", error=None, last_run=today, last_count=res["count"],
+                          warning=f"{res['waiting']} possible matches still to check." if res["waiting"] else None)
+        except Exception as e:  # never let the watch break the daily digest
+            wstate.update(status="error", error=f"{type(e).__name__}: {e}"[:300], last_run=today)
+            print(f"[{WATCH_SHOP['id']}] ERROR {e}")
+            traceback.print_exc()
+        shops = shops + [WATCH_SHOP]
+
     if today not in state["runs"]:
         state["runs"].append(today)
 
@@ -241,6 +261,7 @@ def write_page_data(shops, state, today):
             "baseline": it.get("baseline", False), "status": it["status"], "sold_on": it.get("sold_on"),
             "was": max(hist) if len(hist) > 1 and it.get("price") and max(hist) > it["price"] else None,
             "price_changed": it["price_history"][-1][0] if len(it.get("price_history", [])) > 1 else None,
+            **{k: it[k] for k in ("designer", "country", "dealer") if it.get(k)},
         })
     OUT_FILE.parent.mkdir(exist_ok=True)
     OUT_FILE.write_text(json.dumps({"generated": today, "runs": state["runs"], "shops": shop_rows,
