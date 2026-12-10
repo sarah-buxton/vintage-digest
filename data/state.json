@@ -85,7 +85,7 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-10",
-"last_count": 9
+"last_count": 8
 },
 "studio-1-nes-aan-de-amstel": {
 "baseline_done": true,
@@ -113,8 +113,8 @@
 },
 "modern-artifacts-hoofddorp": {
 "baseline_done": true,
-"status": "ok",
-"error": null,
+"status": "error",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "warning": null,
 "last_run": "2026-12-10",
 "last_count": 87
@@ -308,8 +308,8 @@
 },
 "bij-de-tijd-groningen": {
 "baseline_done": true,
-"status": "ok",
-"error": null,
+"status": "error",
+"error": "RuntimeError: couldn't recognise this website's shop pages",
 "last_run": "2026-12-10",
 "detected": {
 "type": "woo",
@@ -361,6 +361,12 @@
 "warning": null,
 "last_run": "2026-12-10",
 "last_count": 1577
+},
+"vintage-hoarder": {
+"baseline_done": false,
+"status": "error",
+"error": "RuntimeError: couldn't recognise this website's shop pages",
+"last_run": "2026-12-10"
 }
 },
 "items": {
@@ -61943,7 +61949,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-11-19",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": false,
 "price_history": [
 [
@@ -71342,7 +71348,7 @@ null
 "shop": "kunstconsult-amstelveen",
 "title": "Mommie Schwarz, colorful sketch, watercolor and pencil on paper, 1920s - Mommie (S.L.) Schwarz",
 "url": "https://www.kunstconsult.com/Paintings-Prints/Mommie-Schwarz.-colorful-sketch.-watercolor-and-pencil-on-paper.-1920s",
-"image": "https://images.artimin.com/i-f/1200/900/1:1/122255.jpg",
+"image": "https://images.artimin.com/i-f/1200/400/1:1/122255.jpg",
 "price": 2500.0,
 "type": "Decor & art",
 "first_seen": "2026-11-20",
@@ -85979,7 +85985,7 @@ null
 "shop": "amsterdam-modernism-cruquius",
 "title": "Mid-Century Modern FD164 Lounge Chair and Ottoman by Arne Vodder, 1960s",
 "url": "https://amsterdammodernism.com/products/mid-century-modern-fd164-lounge-chair-and-ottoman-by-arne-vodder-1960s",
-"image": "https://amsterdammodernism.com/storage/app/resources/resize/342_237_auto/CJPX8368_80f6a696911a132cba78c87d2dbf8d02.webp",
+"image": "https://amsterdammodernism.com/storage/app/resources/resize/400_0_auto/CLTM6072_d0bb6d20095585ef031b4d9252954a99.webp",
 "price": 4500.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
@@ -85997,7 +86003,7 @@ null
 "shop": "amsterdam-modernism-cruquius",
 "title": "Pair of Art Deco Modernist High-Back Dining Room Chairs by Cor Alons, 1923",
 "url": "https://amsterdammodernism.com/products/pair-of-art-deco-modernist-high-back-dining-room-chairs-by-cor-alons-1923",
-"image": "https://amsterdammodernism.com/storage/app/resources/resize/342_237_auto/CWWF7287_342bcaefeb54d454d96d385d4d33e5ce.webp",
+"image": "https://amsterdammodernism.com/storage/app/resources/resize/400_0_auto/AAPX5610_dd6e4264981984bcbfa37f09c73fbd19.webp",
 "price": 8000.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
@@ -86015,7 +86021,7 @@ null
 "shop": "amsterdam-modernism-cruquius",
 "title": "Art Nouveau Display Cabinet by Joh. Tacoma, Walnut & Glass, Dutch",
 "url": "https://amsterdammodernism.com/products/art-nouveau-display-cabinet-by-joh-tacoma-walnut-glass-dutch",
-"image": "https://amsterdammodernism.com/storage/app/resources/resize/342_237_auto/BLWP4204_db1010c3775b4c96d37faf737760bbca.webp",
+"image": "https://amsterdammodernism.com/storage/app/resources/resize/400_0_auto/AGLO0682_0615845b21008f9018bb957be8b88e0c.webp",
 "price": 4500.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
@@ -86033,7 +86039,7 @@ null
 "shop": "amsterdam-modernism-cruquius",
 "title": "1920s Art Deco Amsterdamse School Litter Basket in Oak",
 "url": "https://amsterdammodernism.com/products/1920s-art-deco-amsterdamse-school-litter-basket-in-oak",
-"image": "https://amsterdammodernism.com/storage/app/resources/resize/342_237_auto/AVNT7238_73ebae42555c7e3eaa12a03559730b92.webp",
+"image": "https://amsterdammodernism.com/storage/app/resources/resize/400_0_auto/DVFC9442_498d2040ea972f95b07c02e8706803a5.webp",
 "price": 550.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
