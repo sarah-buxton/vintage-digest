@@ -402,11 +402,11 @@ LINK_FAMILIES = [
     r"/(item|items|artikel|artikelen|objects?)/[^/?#]+/?$",
     r"-detail/?$",
     r"/\d{3,}-[^/?#]+\.html$",
-    r"/(shop|store|collectie|collection|aanbod|webshop|winkel|catalog|meubels|stock|vintage)/[^/?#]+/[^/?#]{8,}/?$",
-    r"/(shop|store|collectie|collection|aanbod|webshop|winkel|meubels|stock|vintage)/[^/?#]{12,}/?$",
+    r"/(shop|collectie|collection|aanbod|webshop|winkel|catalog|meubels|stock|vintage)/[^/?#]+/[^/?#]{8,}/?$",
+    r"/(shop|collectie|collection|aanbod|webshop|winkel|meubels|stock|vintage)/[^/?#]{12,}/?$",
 ]
 LISTING_PATHS = ["/", "/shop", "/shop/", "/collection", "/collectie", "/aanbod", "/webshop", "/products",
-                 "/winkel", "/store", "/catalog", "/meubels", "/new", "/nieuw", "/vintage", "/collection/all", "/stock"]
+                 "/winkel", "/catalog", "/meubels", "/new", "/nieuw", "/vintage", "/collection/all", "/stock"]
 
 
 def _json(fetch, url):
