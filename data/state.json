@@ -85,7 +85,7 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-10",
-"last_count": 10
+"last_count": 9
 },
 "studio-1-nes-aan-de-amstel": {
 "baseline_done": true,
@@ -113,8 +113,8 @@
 },
 "modern-artifacts-hoofddorp": {
 "baseline_done": true,
-"status": "ok",
-"error": null,
+"status": "error",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "warning": null,
 "last_run": "2026-12-10",
 "last_count": 87
@@ -235,7 +235,7 @@
 "error": null,
 "last_run": "2026-12-10",
 "warning": null,
-"last_count": 181
+"last_count": 186
 },
 "the-great-apple-appeltern": {
 "baseline_done": true,
@@ -308,8 +308,8 @@
 },
 "bij-de-tijd-groningen": {
 "baseline_done": true,
-"status": "ok",
-"error": null,
+"status": "error",
+"error": "RuntimeError: couldn't recognise this website's shop pages",
 "last_run": "2026-12-10",
 "detected": {
 "type": "woo",
@@ -356,8 +356,8 @@
 "type": "woo",
 "base": "https://www.novac-vintage.nl"
 },
-"status": "ok",
-"error": null,
+"status": "error",
+"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
 "warning": null,
 "last_run": "2026-12-10",
 "last_count": 1577
@@ -374,7 +374,7 @@
 "shop": "brocanteurs-amsterdam",
 "title": "Gilded iron coffee table '1990'",
 "url": "https://www.instagram.com/p/Df7CuFuisCy/",
-"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/912519752_18655389295039817_3769206059429524287_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7HXWNC4vefEQ7kNvwFowAjp&_nc_oc=AdrFSM-vqe0tcm0AyfK8O1ouKix6Xb4ckkVSZyOOhRK8zAtLtHesT2WcAzuAD2ZzF6MY_sFdxnQnbESha6uI38tt&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=4UcMRIBrLbtcB_XobZ77HA&_nc_tpa=Q5bMBQIHwuUEp-6awsIu3wv83D7CgobXqLGVLpT-h1oZX6vzEXfoQc39R3qfqQtG8pf_tJuDQDO_tBokmw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXU7Xz74fozbuayos4-Xn5l-4Czg14MsXPGKdVL4qatGw&oe=6B20C3C1",
+"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/912519752_18655389295039817_3769206059429524287_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7HXWNC4vefEQ7kNvwFowAjp&_nc_oc=AdrFSM-vqe0tcm0AyfK8O1ouKix6Xb4ckkVSZyOOhRK8zAtLtHesT2WcAzuAD2ZzF6MY_sFdxnQnbESha6uI38tt&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5fAwGEm9jPmPplS3KRvV9g&_nc_tpa=Q5bMBQIOpLcsGj4acY_sF-PZ4d7YPznrBdR5xNZR0Q4g0WRm-6eHN35JyYph7Qm65MnCAFQPYmJRijk6uw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXvpfZmD1yFVCGh4jcXd9m0PfBoiE-wmUgoKfbLg3VJXA&oe=6B20FC01",
 "price": 450.0,
 "type": "Tables & desks",
 "first_seen": "2026-11-19",
@@ -410,7 +410,7 @@
 "shop": "brocanteurs-amsterdam",
 "title": "Instagram post",
 "url": "https://www.instagram.com/p/DfSPyQpqG3y/",
-"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/886769630_18649711399039817_6632361862758526601_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Qrlz3xhNRI4Q7kNvwEPCimc&_nc_oc=Adp-h9tKX5K26sJUNbs6bv60eQ6FsYKXxKF0rytoxpjIOdDIP8r_hdUNGCUatszbzsbi1fnyEEzxSDxDcLEmTnf7&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=4UcMRIBrLbtcB_XobZ77HA&_nc_tpa=Q5bMBQL2vgsoaVHeZ5T9HChWlGkYPbCbqpVL0Q12RuAKmWqVsg46BZ3EwO9i524N4kyWTsr-kf38XDp_GA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVE6LKmvD6X7I6SqFXD1hukmebPJl1XFIKROgTHxerSOQ&oe=6B20A776",
+"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/886769630_18649711399039817_6632361862758526601_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Qrlz3xhNRI4Q7kNvwEPCimc&_nc_oc=Adp-h9tKX5K26sJUNbs6bv60eQ6FsYKXxKF0rytoxpjIOdDIP8r_hdUNGCUatszbzsbi1fnyEEzxSDxDcLEmTnf7&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5fAwGEm9jPmPplS3KRvV9g&_nc_tpa=Q5bMBQICRM4StDoOMByAuCr3YtKO3SY58ao8AxHMZMYqEmrXJ64vtUqtUm2pOyy_VUhM4gSlwu39TbNyDg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXv1EnVPVw1KdXp9fKMlEP1QNxZc56LT9TcHxS2Z8HY0g&oe=6B20DFB6",
 "price": null,
 "type": "Other",
 "first_seen": "2026-11-19",
@@ -446,7 +446,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Malevolti bird '1970' found a beautiful nest.\n\n#malevolti #bird",
 "url": "https://www.instagram.com/p/De2L6ejKMMj/",
-"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/864579591_18645425833039817_1824914383640314784_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OVPeg1_TYAQQ7kNvwFTerlU&_nc_oc=Adr4gwno880JCT6g8VPF0JsK72xjnYPZ3S5b4VEo9GhUgmD0Up-m5K8E1qk8Tuuavm95PQVqbwWOWKP5mgeuLTIS&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=4UcMRIBrLbtcB_XobZ77HA&_nc_tpa=Q5bMBQIznoTTaKGSOzNg3QUOxLvXmainyF0VGZU-gdpF2TN6ZVx4Xf-XjjDUFc5O2JAxx8nL4CBDcGu9Pg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVjhBNViZMpmGIK-H2se1L3jnTn8R0zrCdGmoB0r5aWwQ&oe=6B20BCA0",
+"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/864579591_18645425833039817_1824914383640314784_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OVPeg1_TYAQQ7kNvwFTerlU&_nc_oc=Adr4gwno880JCT6g8VPF0JsK72xjnYPZ3S5b4VEo9GhUgmD0Up-m5K8E1qk8Tuuavm95PQVqbwWOWKP5mgeuLTIS&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5fAwGEm9jPmPplS3KRvV9g&_nc_tpa=Q5bMBQISM8et7lX_UhZgi5K7p8LLKzc_a4IKEv7PWsI9NmbxN4Z0rLr5u4E9EgmcLqk5EIekN2UUDuFK5Q&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWHQt_RSAqT3Pgxcsjmkov2xJLhARHUupumh96umz1DYA&oe=6B20F4E0",
 "price": null,
 "type": "Other",
 "first_seen": "2026-11-19",
@@ -464,7 +464,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Brass 'elephants' coffee table '1970'",
 "url": "https://www.instagram.com/p/DeJ8aRNisI7/",
-"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/839065031_18639010573039817_8173211220113441571_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5zX7AW1Q-dMQ7kNvwGwV5BB&_nc_oc=AdrMiUGnhdJYsaRvPKXFrncWOZQZCk7y7CLOm-v0GkRi4MccHMx7V-vC7rU4uxrpGGBIb2BYDjpJeKj-NLtQWQ5-&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=4UcMRIBrLbtcB_XobZ77HA&_nc_tpa=Q5bMBQI6dupk6wYpg0z6aEUt57rrjHCxhe45Fx5ybbEBB5-U4WxTmIMD7Agt9UDWDtVyTNjHou3WrmDlCw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXSNvfEP7HnvNaR24wPJjAnpbTx4bvaeLRZd5-bFzwmwQ&oe=6B20C548",
+"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/839065031_18639010573039817_8173211220113441571_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5zX7AW1Q-dMQ7kNvwGwV5BB&_nc_oc=AdrMiUGnhdJYsaRvPKXFrncWOZQZCk7y7CLOm-v0GkRi4MccHMx7V-vC7rU4uxrpGGBIb2BYDjpJeKj-NLtQWQ5-&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5fAwGEm9jPmPplS3KRvV9g&_nc_tpa=Q5bMBQKTLCv6T-oVto1c8mxfbOTkIxhyrAL35tb72MWLZ2XxdM_cGtzL9jCodtg6u2illi7s11yMzX6hZA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVU-wcRCqzf5FB1oCL-pk9RoVZyH6-dygxNEh9EStP0-A&oe=6B20C548",
 "price": 550.0,
 "type": "Tables & desks",
 "first_seen": "2026-11-19",
@@ -518,7 +518,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Iron coffee table '1990/2000'",
 "url": "https://www.instagram.com/p/Ddlwv85CjwG/",
-"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/818492177_18634003375039817_6154297412487138746_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2GgdGYeES-UQ7kNvwE99GmT&_nc_oc=AdpEwU1FVIoFX6hUpWd-xBY6eo5XIqSZxp7TMPopm8KVhrcTgSjARW7gpz9ZyFbiKovo1m-mc8m50KOWK8w3Qogy&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5kWKPyTq8HqO3CgV0CE-Iw&_nc_tpa=Q5bMBQKxZfd9E96d-j9iyyM299kRuRpDr9gY9xuTrXanms9GSaK1AsGNpYYy9AGVzNamaUA6eZ2dVjJhOQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU72ZM51GU63xFVeZrofCw9o0e8x7ddgoJLLJX0l0Kh2g&oe=6B20D1D2",
+"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/818492177_18634003375039817_6154297412487138746_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2GgdGYeES-UQ7kNvwE99GmT&_nc_oc=AdpEwU1FVIoFX6hUpWd-xBY6eo5XIqSZxp7TMPopm8KVhrcTgSjARW7gpz9ZyFbiKovo1m-mc8m50KOWK8w3Qogy&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3veievnkJGvMr2IZI9bycw&_nc_tpa=Q5bMBQKIZ2DNx5r3HLN0RwqoeTuJJYzBmmxnT0oBGgj6vKTEUNytH5Y6ZzAezWidk8TjPrzsRsmpERfDxw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU6QXPA1jfckKVws6y3Px-P1qV8PERXqbH-NuQXskB-Vg&oe=6B20D1D2",
 "price": 550.0,
 "type": "Tables & desks",
 "first_seen": "2026-11-19",
@@ -536,7 +536,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Svenskt Tenn servingcart '1950'",
 "url": "https://www.instagram.com/p/DdWAv7GCkgC/",
-"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/809209694_18631921057039817_6852615465349279348_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8Zgjt8ecTAcQ7kNvwFRr0BZ&_nc_oc=Adqo1kBpAlCqEmom3be9Lr8IeK7qWKizntlAPd78EnaWuBOSEbNsPve6m-CtuVq2iZoHooSPL9GNkNY6waYhU1KF&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5kWKPyTq8HqO3CgV0CE-Iw&_nc_tpa=Q5bMBQJVROrPWiunJBttXi-S2J58JeuETaijqW0AXDlopW3aP5uBSKL6LrQkFwfD-r6c_5GM_peG9EmhLw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVZHaHQRAAWlD8LAf1UFjxVo5GRr7tA6-0IFRX3R_b5rA&oe=6B20B188",
+"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/809209694_18631921057039817_6852615465349279348_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DkPkv0QWTsQQ7kNvwFyonQ-&_nc_oc=AdoUeQOLEvJJFQHyPwox5kC5kl6EWZVqxpTRYIxyZTKy1azXZ4uFs47yJKeRv8wBldFny9E4fsTxtPZCoXnxTG66&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3veievnkJGvMr2IZI9bycw&_nc_tpa=Q5bMBQJBCbeW5QIz4zes1DX3UDI35iYc8yf3RVEiGUDmj0x0P6OLhBHyy0AD9s-U0FPiPTViuUv7XgSrxQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVffzY6YSvtLJ9WkMvRn1kcOeW8gF8qnjN_5JxnZ2UiKQ&oe=6B20E9C8",
 "price": 350.0,
 "type": "Other",
 "first_seen": "2026-11-19",
@@ -554,7 +554,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Visiting our cliënts in the UK on 16th and 17th of July. \n\nOrders (due to custom paperwork..) can be booked till 9th of July.\n\nSee you soon.",
 "url": "https://www.instagram.com/p/DaXalKgqiUH/",
-"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/722809761_18606609154039817_5000879953168755816_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=t3RsJtH75xsQ7kNvwFx4TUN&_nc_oc=Adptehwso79RPiN-sY26OxR0fYvul-ByXa7jucDZJAhRZw1Kx2_o8wr_6koxT8FEI-GIywFhqwCSf0Ycecac2gZm&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5kWKPyTq8HqO3CgV0CE-Iw&_nc_tpa=Q5bMBQKekD9vmV4KvS0dfhUvUVJlJp5i_8B-ZiFfUUuWbxhKH7xflGJg9WGW8fHBZOCpjVhM4WaJMDw1Gg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW_zI3-jxJI4O-Od7qZU5jvUefuZry7ShzsHeY_zNX-mQ&oe=6B20D5AD",
+"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/722809761_18606609154039817_5000879953168755816_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=t3RsJtH75xsQ7kNvwFx4TUN&_nc_oc=Adptehwso79RPiN-sY26OxR0fYvul-ByXa7jucDZJAhRZw1Kx2_o8wr_6koxT8FEI-GIywFhqwCSf0Ycecac2gZm&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3veievnkJGvMr2IZI9bycw&_nc_tpa=Q5bMBQKJMrra6qoiKANxqjuj5lBoiWLf5Jj1PenNXgFyd_KobmicvDzRklhPn-3YwEzYi01cbzAv8GywEg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUvPDc8EARNcc5BKjQrY7gLUuW3irLG7pl4zB1gzQsjsQ&oe=6B20D5AD",
 "price": null,
 "type": "Other",
 "first_seen": "2026-11-19",
@@ -3157,8 +3157,8 @@ null
 "price": 6500.0,
 "type": "Decor & art",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-09",
-"status": "gone",
+"last_seen": "2026-12-10",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -3176,7 +3176,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-11-19",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -3230,7 +3230,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-11-19",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -71353,7 +71353,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "gone",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -76846,7 +76846,7 @@ null
 "type": "Seating",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "gone",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -76882,7 +76882,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "gone",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -77350,7 +77350,7 @@ null
 "type": "Seating",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "gone",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -77728,7 +77728,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "gone",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -78016,7 +78016,7 @@ null
 "type": "Seating",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -78520,7 +78520,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "gone",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -79096,7 +79096,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "gone",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -82222,7 +82222,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-11-30",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": false,
 "price_history": [
 [
@@ -84725,7 +84725,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Huge Cosack wall light '1970'",
 "url": "https://www.instagram.com/p/DZun2FhilW6/",
-"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/726289742_18601152859039817_3157910661689957218_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=z-ruInJJiFsQ7kNvwGOPiNw&_nc_oc=AdqP9bKYsYzbXZM8Hq38H_1FgXsXEOQzR0iFrl8veCrLOBc3bM91zYETArs6rLYnxvlXZANhVuSPCMYpnJoGi634&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5kWKPyTq8HqO3CgV0CE-Iw&_nc_tpa=Q5bMBQKROxOObX1tjshCuN49ZxRpwfz-9HBQgWPSJ8qoZOfXJvPXyHZ7B23_5xjgJanc4c3L7LktVa8n5g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX9InlY877gYJRTO_2eQCnmfyP5YW--ffwfe_DnFHZmig&oe=6B20C1EC",
+"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/726289742_18601152859039817_3157910661689957218_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=z-ruInJJiFsQ7kNvwGOPiNw&_nc_oc=AdqP9bKYsYzbXZM8Hq38H_1FgXsXEOQzR0iFrl8veCrLOBc3bM91zYETArs6rLYnxvlXZANhVuSPCMYpnJoGi634&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=3veievnkJGvMr2IZI9bycw&_nc_tpa=Q5bMBQKWrXfSVE1DvfxgGyH1fp-FKdcDWw8Zm7GAz1v0A9BM_P3t9QQGEFOuU4O5xduTnUGibcs6mW7LyQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXNc7vlaqhX-foAaI4He6-5y_G4pyZhNlL5wymbZzbvZQ&oe=6B20FA2C",
 "price": 225.0,
 "type": "Lighting",
 "first_seen": "2026-12-08",
@@ -84743,7 +84743,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Acrylic/brass console table '1980'",
 "url": "https://www.instagram.com/p/DZcQ9PvCnp3/",
-"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/719031811_18599070802039817_1734692102543297209_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=e3X-LSP_gkwQ7kNvwGq8daw&_nc_oc=AdrKbV8BnCfW84JVTsqHluBFa4cZrrBjLW5YmYfdfB3uYi4QtYFo-E6YtcTBDWVLBSDjL-vx_ogJmQbSqhQOFU64&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Z1hIs3yaYUbqnt6tN6J3gA&_nc_tpa=Q5bMBQLZIB0Kx2Li4FXYsT19w02YU9OLod220gnPqGDAdqnDQG8F7NV1dNOt8zgYaLjNVcJhxLJCApdthQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWdQ6IFqrIej_8K-4231uuhFvDKTzhsQt_w1ULiUk_X2g&oe=6B20C5B9",
+"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/719031811_18599070802039817_1734692102543297209_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=e3X-LSP_gkwQ7kNvwGq8daw&_nc_oc=AdrKbV8BnCfW84JVTsqHluBFa4cZrrBjLW5YmYfdfB3uYi4QtYFo-E6YtcTBDWVLBSDjL-vx_ogJmQbSqhQOFU64&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=M_UmnP_eaNrdtUtsGKTemw&_nc_tpa=Q5bMBQKkYaXfBEOFqIptmzE-DDrRC7agUOsX-ajBJk5UcPZ03pOQzmCk3tFuiZ2refNYnsB0WzK6dLEs4A&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQUkEVZD9V9vcCySjYdmT2qNIIjaWtkfc2KGxmDBVrihpA&oe=6B20C5B9",
 "price": 450.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-08",
@@ -84761,7 +84761,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Today received keys of new wharehouse. \n\nSoon fresh posts will appear.",
 "url": "https://www.instagram.com/p/DYfTCjgK-ed/",
-"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/702564515_18591925459039817_7519305865130982784_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4GPAMMH0SlQQ7kNvwHgesQV&_nc_oc=Adqkab3wy7VEVz_TP2NvQaBvwVnjLPz2mskQlSN5ZKL8suofeMh1JyTNpIrR97-35hCW7RcZFrDqVBDpse3DMsX-&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Z1hIs3yaYUbqnt6tN6J3gA&_nc_tpa=Q5bMBQLZot5YH8-HrvcPBiwA93acLW3GM6j-2ZsIgd_idy2OlvpnQkU9lYLybAM9PdqOAIiLcwwvOVB33g&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWQ9UBdQGBML8uTnrnBdPPvv73qoKwtSE3Aw098_VAMkw&oe=6B20B73D",
+"image": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/702564515_18591925459039817_7519305865130982784_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=n034yeOKJxEQ7kNvwGOq80B&_nc_oc=AdrzirvPBeXThvFnXy2eXoWRivkRXX2vRiOgF0v2W0OktpDoVn53E-H6iG_xkfPZx9lTkoF9JnzUfa61iRcMxwqz&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=M_UmnP_eaNrdtUtsGKTemw&_nc_tpa=Q5bMBQLSfVhSXaYfmi5JKf_k5mym6Wa_xluf9a0jjZ9mccs5cUvN296romPAQNTjK4KVi8nlJmeRI3g1Mg&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQXRgy1Tt5RBSqy2WxdIx7TraobnqDTkOnEHscGmyJ-rXA&oe=6B20EF7D",
 "price": null,
 "type": "Other",
 "first_seen": "2026-12-08",
@@ -84779,7 +84779,7 @@ null
 "shop": "brocanteurs-amsterdam",
 "title": "Brass/lucite mirror '1980'",
 "url": "https://www.instagram.com/p/DVgEKAtCosp/",
-"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/641850761_18571748701039817_3790041912056440008_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i9FqwcfNTSIQ7kNvwE0Xls5&_nc_oc=AdrIdwXbkRZdU1o9-ybZmuCI3aXuOYvgXR09xqiUSmu6aPl88d25wp9Y0ko_p32Z3v7b0FLJITkFYUBqPk3EazPf&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=Z1hIs3yaYUbqnt6tN6J3gA&_nc_tpa=Q5bMBQIoIO_Fa45v3NRI488v-qYp7VnSGbXPdMUn6rEjRdPG8JyhbnxW8QimznY12q4D3Oroaz5QRYv9Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVFfxQarUnAE92-kaO9Ht_XuqFKre33nL76vtFQ7AzbUg&oe=6B20B5FF",
+"image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/641850761_18571748701039817_3790041912056440008_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=i9FqwcfNTSIQ7kNvwE0Xls5&_nc_oc=AdrIdwXbkRZdU1o9-ybZmuCI3aXuOYvgXR09xqiUSmu6aPl88d25wp9Y0ko_p32Z3v7b0FLJITkFYUBqPk3EazPf&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=M_UmnP_eaNrdtUtsGKTemw&_nc_tpa=Q5bMBQJLcb_iTXMM-4gdf0vqNjhSt90cDR1PvTr4dj4HvI-sGc3-zGtLoj3ZZQBZPERtXoqKNP9SSfDkaw&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQWbg08FauvtZzsMsgyEU4CKKvNWZbpZXfysR9z1B1QCQw&oe=6B20EE3F",
 "price": 180.0,
 "type": "Lighting",
 "first_seen": "2026-12-08",
