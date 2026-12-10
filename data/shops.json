@@ -1081,7 +1081,9 @@
    "lng": 6.1002,
    "km_from_dam": 94.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "svenska-fynd-zutphen",
