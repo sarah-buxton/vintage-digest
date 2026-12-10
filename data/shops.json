@@ -1611,14 +1611,17 @@
    "name": "Vintage Hoarder",
    "address": "Haarlem",
    "town": "Haarlem",
-   "website": "https://www.1stdibs.com/dealers/vintage-hoarder/",
+   "website": "https://www.vintagehoarder.com",
    "lat": null,
    "lng": null,
    "km_from_dam": null,
    "zone": "Further",
-   "reader": null,
+   "reader": {
+    "type": "auto",
+    "base": "https://www.vintagehoarder.com"
+   },
    "design_icons": true,
-   "note": "No webshop of its own found; sells through 1stDibs."
+   "note": "Own webshop at vintagehoarder.com/store. Street address not known yet, so no distance."
   }
  ]
 }
