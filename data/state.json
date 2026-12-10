@@ -85,7 +85,7 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-10",
-"last_count": 8
+"last_count": 10
 },
 "studio-1-nes-aan-de-amstel": {
 "baseline_done": true,
@@ -113,8 +113,8 @@
 },
 "modern-artifacts-hoofddorp": {
 "baseline_done": true,
-"status": "error",
-"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+"status": "ok",
+"error": null,
 "warning": null,
 "last_run": "2026-12-10",
 "last_count": 87
@@ -235,7 +235,7 @@
 "error": null,
 "last_run": "2026-12-10",
 "warning": null,
-"last_count": 186
+"last_count": 181
 },
 "the-great-apple-appeltern": {
 "baseline_done": true,
@@ -308,8 +308,8 @@
 },
 "bij-de-tijd-groningen": {
 "baseline_done": true,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
+"status": "ok",
+"error": null,
 "last_run": "2026-12-10",
 "detected": {
 "type": "woo",
@@ -3175,8 +3175,8 @@ null
 "price": 950.0,
 "type": "Decor & art",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-08",
-"status": "gone",
+"last_seen": "2026-12-10",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -3229,8 +3229,8 @@ null
 "price": 1650.0,
 "type": "Tables & desks",
 "first_seen": "2026-11-19",
-"last_seen": "2026-12-06",
-"status": "gone",
+"last_seen": "2026-12-10",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -71353,7 +71353,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": false,
 "price_history": [
 [
@@ -76846,7 +76846,7 @@ null
 "type": "Seating",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -76882,7 +76882,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -77350,7 +77350,7 @@ null
 "type": "Seating",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -77728,7 +77728,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -78015,8 +78015,8 @@ null
 "price": 1800.0,
 "type": "Seating",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-08",
-"status": "gone",
+"last_seen": "2026-12-10",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -78520,7 +78520,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -79096,7 +79096,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-10",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -82217,12 +82217,12 @@ null
 "shop": "kunstconsult-amstelveen",
 "title": "Mommie Schwarz, Sketch no. 3, watercolour, pencil and ink on paper, 1920s - Mommie (S.L.) Schwarz",
 "url": "https://www.kunstconsult.com/Paintings-Prints/Mommie-Schwarz.-Sketch-no.-3.-watercolour.-pencil-and-ink-on-paper.-1920s",
-"image": "http://images.artimin.com/i-f/700/1400/1:1/120461.jpg",
+"image": "https://images.artimin.com/i-f/1200/900/1:1/122249.jpg",
 "price": 2750.0,
 "type": "Decor & art",
 "first_seen": "2026-11-30",
-"last_seen": "2026-11-30",
-"status": "gone",
+"last_seen": "2026-12-10",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
