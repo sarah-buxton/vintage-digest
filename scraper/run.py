@@ -154,6 +154,8 @@ def run(today, fetch):
         for it in found:
             if it.get("title"):
                 it["title"] = re.sub(r"\s*\(stock:\s*\d+\)", "", it["title"]).strip()
+                if re.match(r"(sold|verkocht)\b", it["title"], re.I):  # e.g. Tussenin names sold pieces "SOLD"
+                    it["available"] = False
                 if OUT_OF_STOCK.search(it["title"]):  # e.g. Deja Vintage: "... Out of stock"
                     it["available"] = False
                     it["title"] = OUT_OF_STOCK.sub("", it["title"]).strip(" -|·")

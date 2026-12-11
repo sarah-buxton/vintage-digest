@@ -415,9 +415,8 @@
    "lng": 4.7039,
    "km_from_dam": 27.2,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "calm-shapes-heiloo",
@@ -671,9 +670,8 @@
    "lng": 4.3258,
    "km_from_dam": 50.9,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "studio-ceres-den-haag",
@@ -849,9 +847,8 @@
    "lng": 4.4504,
    "km_from_dam": 71.7,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "finevintage-apeldoorn",
@@ -1367,9 +1364,8 @@
    "lng": 6.514,
    "km_from_dam": 116.7,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "holder-interiors-gytsjerk",
@@ -1551,9 +1547,8 @@
    "lng": 5.9883,
    "km_from_dam": 151.5,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "studio-cadmium-echt",

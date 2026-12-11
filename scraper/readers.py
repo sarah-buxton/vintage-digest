@@ -260,7 +260,7 @@ def read_html(shop, fetch):
     return list(found.values())
 
 
-JUNK_TITLE = re.compile(r"^(quick ?view|view( product)?|bekijk|meer info|more info|nieuw|new|sold|verkocht|img[_ -]?\d+.*|dsc[_ -]?\d+.*|\d+)( (sold|verkocht|nieuw|new))?$", re.I)
+JUNK_TITLE = re.compile(r"^(quick ?view|snel overzicht|untitled|view( product)?|bekijk|meer info|more info|nieuw|new|sold|verkocht|img[_ -]?\d+.*|dsc[_ -]?\d+.*|\d+)( (sold|verkocht|nieuw|new))?$", re.I)
 
 
 def is_junk_title(text):
