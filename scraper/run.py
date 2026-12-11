@@ -23,7 +23,7 @@ OUT_FILE = ROOT / "docs" / "data.json"
 
 # Readers that see a shop's whole stock, so a missing item really has gone.
 FULL_STOCK_READERS = {"shopify", "woo", "wp_posts", "lightspeed"}
-DETAIL_CAP_FIRST_RUN = 250   # product pages fetched per shop on its first run
+DETAIL_CAP_FIRST_RUN = 40    # product pages fetched per shop on its first run (missing photos fill in on later runs)
 DETAIL_CAP = 150             # ... and on later runs (new pieces, plus known ones still missing a photo)
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"

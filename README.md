@@ -1,6 +1,6 @@
 # Vintage this week
 
-A personal weekly digest of new stock from vintage design shops listed on vntg.com, starting with the 16 within 20 km of Amsterdam.
+A personal weekly digest of new stock from vintage design shops listed on vntg.com, across the Netherlands.
 
 Every Monday morning GitHub runs `scraper/run.py`. It reads each shop's website, compares the stock with last week's, and updates the page in `docs/`. The page shows what's new, what dropped in price and what sold, filtered by area, furniture type, price and shop.
 
