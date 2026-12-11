@@ -473,7 +473,50 @@
    "km_from_dam": 33.5,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://hgallery.com/newarrivals"
+     },
+     {
+      "url": "https://hgallery.com/single-arm-and-lounge-chairs"
+     },
+     {
+      "url": "https://hgallery.com/sets-of-arm-and-lounge-chairs"
+     },
+     {
+      "url": "https://hgallery.com/dining-chairs"
+     },
+     {
+      "url": "https://hgallery.com/sofas-and-daybeds"
+     },
+     {
+      "url": "https://hgallery.com/ceiling-and-wall-lamps"
+     },
+     {
+      "url": "https://hgallery.com/table-and-floor-lamps"
+     },
+     {
+      "url": "https://hgallery.com/stools-and-benches"
+     },
+     {
+      "url": "https://hgallery.com/tables-and-storage"
+     },
+     {
+      "url": "https://hgallery.com/objects-and-decor"
+     },
+     {
+      "url": "https://hgallery.com/raw-collection"
+     },
+     {
+      "url": "https://hgallery.com/hidden-gems"
+     },
+     {
+      "url": "https://hgallery.com/masterpiece-collection"
+     }
+    ],
+    "link_pattern": "hgallery\\.com/[a-z-]+/[a-z0-9-]+-\\d{7,8}$",
+    "key_pattern": "-(\\d{7,8})$"
    }
   },
   {
@@ -501,7 +544,44 @@
    "km_from_dam": 34.4,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-10936928/NIEUW-BINNEN.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-3258479/kasten.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-3258481/stoelen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4916137/fauteuils--banken.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-3258483/tafels.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4229057/bureaus.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556477/hanglampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556493/vloerlampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556485/bureaulampen--tafellampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556539/wandlampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-5886769/ACCESSOIRES.html"
+     }
+    ],
+    "link_pattern": "/Webwinkel-Product-\\d+/",
+    "key_pattern": "Webwinkel-Product-(\\d+)"
    }
   },
   {
@@ -586,7 +666,23 @@
    "km_from_dam": 43.9,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.retroxl.nl/c-2990659/nieuw/"
+     },
+     {
+      "url": "https://www.retroxl.nl/c-2990666/meubels/"
+     },
+     {
+      "url": "https://www.retroxl.nl/c-2991529/bureau-tafellampen/"
+     },
+     {
+      "url": "https://www.retroxl.nl/c-2991525/plafondlamp-plafonniere-hanglamp/"
+     }
+    ],
+    "link_pattern": "retroxl\\.nl/a-\\d+/",
+    "key_pattern": "/a-(\\d+)/"
    }
   },
   {
@@ -614,7 +710,23 @@
    "km_from_dam": 48.8,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.retrorevolution.nl/6-furniture?p={page}",
+      "max_pages": 15
+     },
+     {
+      "url": "https://www.retrorevolution.nl/5-lighting?p={page}",
+      "max_pages": 15
+     },
+     {
+      "url": "https://www.retrorevolution.nl/7-various?p={page}",
+      "max_pages": 15
+     }
+    ],
+    "link_pattern": "/products/\\d+-[^/]+\\.html$",
+    "key_pattern": "/products/(\\d+)-"
    }
   },
   {
@@ -627,9 +739,8 @@
    "lng": 4.3533,
    "km_from_dam": 49.3,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: its pieces only appear after the page's JavaScript runs, so a plain page read finds none."
   },
   {
    "id": "deja-vintage-den-haag",
@@ -683,9 +794,8 @@
    "lng": 4.3094,
    "km_from_dam": 51.8,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: Wix site whose products only appear after the page's JavaScript runs."
   },
   {
    "id": "oldenbeuving-vintage-design-den-haag",
@@ -712,7 +822,11 @@
    "km_from_dam": 52.4,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "squarespace",
+    "base": "https://www.studiomobel.store",
+    "collections": [
+     "/refurbished"
+    ]
    }
   },
   {
@@ -917,9 +1031,8 @@
    "lng": 5.75001,
    "km_from_dam": 80.0,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: its pages show photos without product pages or prices in the page's own code."
   },
   {
    "id": "vintage-nl-oss",
@@ -1015,9 +1128,8 @@
    "lng": 4.7878,
    "km_from_dam": 87.3,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: category pages show only 1-2 pieces until the page's JavaScript loads the rest."
   },
   {
    "id": "dewolff-deventer",
@@ -1029,9 +1141,8 @@
    "lng": 6.16261,
    "km_from_dam": 87.4,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: the website is an empty placeholder with no stock online."
   },
   {
    "id": "huisraadvantoen-oldemarkt",
@@ -1085,7 +1196,15 @@
    "km_from_dam": 89.9,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.thehouseofcool.nl/all/?p={page}",
+      "max_pages": 10
+     }
+    ],
+    "link_pattern": "thehouseofcool\\.nl/[a-z0-9-]+-\\d{3,}$",
+    "key_pattern": "-(\\d{3,})$"
    }
   },
   {
@@ -1113,7 +1232,11 @@
    "km_from_dam": 90.9,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "squarespace",
+    "base": "https://www.dezaak-deluxe.nl",
+    "collections": [
+     "/store"
+    ]
    }
   },
   {
@@ -1140,9 +1263,8 @@
    "lng": 6.1372,
    "km_from_dam": 93.8,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   }
+   "reader": null,
+   "note": "Switched off: static site with no shop or product pages."
   },
   {
    "id": "novac-vintage-steenwijk",
@@ -1205,7 +1327,14 @@
    "km_from_dam": 96.2,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://massmoderndesign.com/gallery/"
+     }
+    ],
+    "link_pattern": "massmoderndesign\\.com/gallery-detail/[^/]+$",
+    "card_sold": true
    }
   },
   {
@@ -1253,7 +1382,20 @@
    "km_from_dam": 102.3,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.okervintage.com/our-collection/furniture"
+     },
+     {
+      "url": "https://www.okervintage.com/our-collection/lighting"
+     },
+     {
+      "url": "https://www.okervintage.com/our-collection/decorative-items"
+     }
+    ],
+    "link_pattern": "okervintage\\.com/product/\\d+/",
+    "key_pattern": "/product/(\\d+)/"
    }
   },
   {
@@ -1295,7 +1437,14 @@
    "km_from_dam": 108.8,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.hervinter.nl/winkel"
+     }
+    ],
+    "link_pattern": "hervinter\\.nl/product/\\d+/",
+    "key_pattern": "/product/(\\d+)/"
    }
   },
   {
@@ -1434,7 +1583,14 @@
    "km_from_dam": 125.4,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.jac-ard.com/"
+     }
+    ],
+    "link_pattern": "jac-ard\\.com/product/\\d+/",
+    "key_pattern": "/product/(\\d+)/"
    }
   },
   {
@@ -1470,13 +1626,14 @@
    "name": "ÅTMØS",
    "address": "Dorpstraat 71, 5993 AM Maasbree",
    "town": "Maasbree",
-   "website": "https://www.atmosvintagedesign.com",
+   "website": "https://atmosvintagedesign.nl",
    "lat": 51.3589,
    "lng": 6.05304,
    "km_from_dam": 138.1,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "shopify",
+    "base": "https://atmosvintagedesign.nl"
    }
   },
   {
@@ -1490,7 +1647,11 @@
    "km_from_dam": 142.7,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "squarespace",
+    "base": "https://frumel.com",
+    "collections": [
+     "/en/vintage-furniture/all"
+    ]
    }
   },
   {

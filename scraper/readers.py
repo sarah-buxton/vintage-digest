@@ -329,6 +329,44 @@ def _img_src(img, page_url):
     return None
 
 
+
+# ---------------------------------------------------------------- Squarespace
+def read_squarespace(shop, fetch):
+    """Squarespace shop pages give their products as JSON when '?format=json' is added."""
+    cfg = shop["reader"]
+    base = cfg["base"].rstrip("/")
+    items, seen = [], set()
+    for path in cfg["collections"]:
+        offset = None
+        for _ in range(40):
+            url = f"{base}{path}?format=json" + (f"&offset={offset}" if offset else "")
+            data = json.loads(fetch(url))
+            for p in data.get("items") or []:
+                if p["id"] in seen:
+                    continue
+                seen.add(p["id"])
+                variants = p.get("variants") or []
+                prices = [v["price"] / 100 for v in variants if v.get("price")]
+                in_stock = any(v.get("unlimited") or (v.get("qtyInStock") or 0) > 0 for v in variants) if variants else True
+                items.append({
+                    "key": p["id"],
+                    "title": (p.get("title") or "").strip(),
+                    "url": base + p.get("fullUrl", ""),
+                    "image": p.get("assetUrl"),
+                    "price": min(prices) if prices else None,
+                    "category": " ".join((p.get("categories") or []) + (p.get("tags") or [])),
+                    "available": in_stock,
+                    "source_date": None,
+                })
+            pag = data.get("pagination") or {}
+            if not pag.get("nextPage"):
+                break
+            offset = pag.get("nextPageOffset")
+    if not items:
+        raise RuntimeError("no products in the Squarespace shop pages")
+    return items
+
+
 def read_detail(url, fetch):
     """Fill title, image, price and sold status from a product page."""
     soup = BeautifulSoup(fetch(url), "html.parser")
@@ -385,6 +423,7 @@ def read_detail(url, fetch):
 
 
 READERS = {
+    "squarespace": read_squarespace,
     "shopify": read_shopify,
     "woo": read_woo,
     "wp_posts": read_wp_posts,
