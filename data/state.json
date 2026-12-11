@@ -469,12 +469,6 @@
 "last_run": "2026-12-11",
 "last_count": 817
 },
-"retro-xl-vianen": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: no product links matched on the listing pages",
-"last_run": "2026-12-11"
-},
 "entourage-finds-berkel-en-rodenrijs": {
 "baseline_done": true,
 "detected": {
@@ -541,12 +535,6 @@
 "warning": null,
 "last_run": "2026-12-11",
 "last_count": 1080
-},
-"studio-m-bel-den-haag": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: no products in the Squarespace shop pages",
-"last_run": "2026-12-11"
 },
 "ztijl-nl-berkel-en-rodenrijs": {
 "baseline_done": true,

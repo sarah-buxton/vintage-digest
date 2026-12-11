@@ -665,25 +665,8 @@
    "lng": 5.0903,
    "km_from_dam": 43.9,
    "zone": "Further",
-   "reader": {
-    "type": "html",
-    "listings": [
-     {
-      "url": "https://www.retroxl.nl/c-2990659/nieuw/"
-     },
-     {
-      "url": "https://www.retroxl.nl/c-2990666/meubels/"
-     },
-     {
-      "url": "https://www.retroxl.nl/c-2991529/bureau-tafellampen/"
-     },
-     {
-      "url": "https://www.retroxl.nl/c-2991525/plafondlamp-plafonniere-hanglamp/"
-     }
-    ],
-    "link_pattern": "retroxl\\.nl/a-\\d+/",
-    "key_pattern": "/a-(\\d+)/"
-   }
+   "reader": null,
+   "note": "Switched off: the site refuses visits from GitHub's servers (403 Forbidden)."
   },
   {
    "id": "entourage-finds-berkel-en-rodenrijs",
@@ -821,13 +804,8 @@
    "lng": 4.2941,
    "km_from_dam": 52.4,
    "zone": "Further",
-   "reader": {
-    "type": "squarespace",
-    "base": "https://www.studiomobel.store",
-    "collections": [
-     "/refurbished"
-    ]
-   }
+   "reader": null,
+   "note": "Switched off: its online shop sells new pieces (Alessi, Plona, Platone); refurbished vintage isn't listed for sale online."
   },
   {
    "id": "ztijl-nl-berkel-en-rodenrijs",
