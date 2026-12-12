@@ -367,6 +367,16 @@ def read_squarespace(shop, fetch):
     return items
 
 
+def _image_url(img):
+    """A product page's image can be a link, a list, or an ImageObject (url or contentUrl)."""
+    while isinstance(img, list):
+        img = img[0] if img else None
+    if isinstance(img, dict):
+        img = img.get("url") or img.get("contentUrl")
+        return _image_url(img)
+    return img if isinstance(img, str) and img else None
+
+
 def read_detail(url, fetch):
     """Fill title, image, price and sold status from a product page."""
     soup = BeautifulSoup(fetch(url), "html.parser")
@@ -380,7 +390,7 @@ def read_detail(url, fetch):
             if isinstance(node, dict) and "Product" in str(node.get("@type")):
                 out["title"] = node.get("name")
                 img = node.get("image")
-                out["image"] = img[0] if isinstance(img, list) else (img.get("url") if isinstance(img, dict) else img)
+                out["image"] = _image_url(img)
                 offers = node.get("offers") or {}
                 offers = offers[0] if isinstance(offers, list) and offers else offers
                 if isinstance(offers, dict):

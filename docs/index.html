@@ -241,7 +241,7 @@ function card(i) {
   const badge = i.status === "sold" ? `<span class="badge sold">Sold ${fmtDate(i.sold_on)}</span>`
     : i.was ? `<span class="badge drop">Price drop</span>`
     : (!i.baseline && i.first_seen >= sinceFor(S.since)) ? `<span class="badge">New</span>` : "";
-  const img = i.image ? `<div class="img"><img src="${esc(i.image)}" alt="" loading="lazy" decoding="async"${i.thumb ? ` data-t="${esc(i.thumb)}" onerror="if(this.dataset.t){this.src=this.dataset.t;this.dataset.t=''}"` : ""}>${badge}</div>`
+  const img = i.image ? `<div class="img"><img src="${esc(i.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${i.thumb ? ` data-t="${esc(i.thumb)}" onerror="if(this.dataset.t){this.src=this.dataset.t;this.dataset.t=''}"` : ""}>${badge}</div>`
                       : `<div class="img none">${badge}No photo</div>`;
   const price = i.price != null ? `${eur(i.price)}${i.was ? `<s>${eur(i.was)}</s>` : ""}` : `<span class="na">Price on request</span>`;
   const when = i.status === "sold" ? "" : ` · listed ${i.baseline ? "before " : ""}${fmtDate(i.first_seen)}`;
