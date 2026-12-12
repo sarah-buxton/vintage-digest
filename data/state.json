@@ -267,8 +267,8 @@
 "type": "shopify",
 "base": "https://www.atelieruma.com"
 },
-"status": "ok",
-"error": null,
+"status": "error",
+"error": "RuntimeError: couldn't recognise this website's shop pages",
 "warning": null,
 "last_run": "2026-12-11",
 "last_count": 420
@@ -339,8 +339,8 @@
 "type": "shopify",
 "base": "https://www.jukiamsterdam.com"
 },
-"status": "ok",
-"error": null,
+"status": "error",
+"error": "RuntimeError: couldn't recognise this website's shop pages",
 "warning": null,
 "last_run": "2026-12-11",
 "last_count": 138
@@ -357,8 +357,8 @@
 "type": "woo",
 "base": "https://www.novac-vintage.nl"
 },
-"status": "error",
-"error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+"status": "ok",
+"error": null,
 "warning": null,
 "last_run": "2026-12-11",
 "last_count": 1578
