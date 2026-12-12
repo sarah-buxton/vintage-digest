@@ -387,7 +387,9 @@
    "lng": 4.5891,
    "km_from_dam": 22.7,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "cocoon-collectables-hilversum",
@@ -399,7 +401,9 @@
    "lng": 5.1704,
    "km_from_dam": 25.1,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "shop-for-design-heiloo",
@@ -411,7 +415,8 @@
    "lng": 4.7039,
    "km_from_dam": 27.2,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "calm-shapes-heiloo",
@@ -453,7 +458,9 @@
    "lng": 4.8894,
    "km_from_dam": 33.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "h-gallery-utrecht",
@@ -465,7 +472,52 @@
    "lng": 5.0979,
    "km_from_dam": 33.5,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://hgallery.com/newarrivals"
+     },
+     {
+      "url": "https://hgallery.com/single-arm-and-lounge-chairs"
+     },
+     {
+      "url": "https://hgallery.com/sets-of-arm-and-lounge-chairs"
+     },
+     {
+      "url": "https://hgallery.com/dining-chairs"
+     },
+     {
+      "url": "https://hgallery.com/sofas-and-daybeds"
+     },
+     {
+      "url": "https://hgallery.com/ceiling-and-wall-lamps"
+     },
+     {
+      "url": "https://hgallery.com/table-and-floor-lamps"
+     },
+     {
+      "url": "https://hgallery.com/stools-and-benches"
+     },
+     {
+      "url": "https://hgallery.com/tables-and-storage"
+     },
+     {
+      "url": "https://hgallery.com/objects-and-decor"
+     },
+     {
+      "url": "https://hgallery.com/raw-collection"
+     },
+     {
+      "url": "https://hgallery.com/hidden-gems"
+     },
+     {
+      "url": "https://hgallery.com/masterpiece-collection"
+     }
+    ],
+    "link_pattern": "hgallery\\.com/[a-z-]+/[a-z0-9-]+-\\d{7,8}$",
+    "key_pattern": "-(\\d{7,8})$"
+   }
   },
   {
    "id": "found-icons-utrecht",
@@ -477,7 +529,9 @@
    "lng": 5.0055,
    "km_from_dam": 33.8,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "meneer-en-mevrouw-de-boer-utrecht",
@@ -489,7 +543,46 @@
    "lng": 5.1363,
    "km_from_dam": 34.4,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-10936928/NIEUW-BINNEN.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-3258479/kasten.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-3258481/stoelen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4916137/fauteuils--banken.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-3258483/tafels.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4229057/bureaus.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556477/hanglampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556493/vloerlampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556485/bureaulampen--tafellampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-4556539/wandlampen.html"
+     },
+     {
+      "url": "https://www.meneerenmevrouwdeboer.nl/Webwinkel-Category-5886769/ACCESSOIRES.html"
+     }
+    ],
+    "link_pattern": "/Webwinkel-Product-\\d+/",
+    "key_pattern": "Webwinkel-Product-(\\d+)"
+   }
   },
   {
    "id": "studiotout-bilthoven",
@@ -501,7 +594,9 @@
    "lng": 5.2176,
    "km_from_dam": 34.6,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "vount-de-meern",
@@ -541,7 +636,9 @@
    "lng": 5.2435,
    "km_from_dam": 39.9,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "wereldspul-landsmeer",
@@ -553,7 +650,9 @@
    "lng": 5.0154,
    "km_from_dam": 40.9,
    "zone": "Further",
-   "reader": null,
+   "reader": {
+    "type": "auto"
+   },
    "note": "VNTG's map pin is near Utrecht but the address is Landsmeer, next to Amsterdam. Check and correct lat/lng."
   },
   {
@@ -566,7 +665,8 @@
    "lng": 5.0903,
    "km_from_dam": 43.9,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: the site refuses visits from GitHub's servers (403 Forbidden)."
   },
   {
    "id": "entourage-finds-berkel-en-rodenrijs",
@@ -578,7 +678,9 @@
    "lng": 4.4855,
    "km_from_dam": 48.4,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "retrorevolution-nl-woudenberg",
@@ -590,7 +692,25 @@
    "lng": 5.4102,
    "km_from_dam": 48.8,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.retrorevolution.nl/6-furniture?p={page}",
+      "max_pages": 15
+     },
+     {
+      "url": "https://www.retrorevolution.nl/5-lighting?p={page}",
+      "max_pages": 15
+     },
+     {
+      "url": "https://www.retrorevolution.nl/7-various?p={page}",
+      "max_pages": 15
+     }
+    ],
+    "link_pattern": "/products/\\d+-[^/]+\\.html$",
+    "key_pattern": "/products/(\\d+)-"
+   }
   },
   {
    "id": "mooiestukken-nl-voorburg",
@@ -602,7 +722,8 @@
    "lng": 4.3533,
    "km_from_dam": 49.3,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: its pieces only appear after the page's JavaScript runs, so a plain page read finds none."
   },
   {
    "id": "deja-vintage-den-haag",
@@ -629,7 +750,9 @@
    "lng": 4.2898,
    "km_from_dam": 50.3,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "koffie-en-kansen-den-haag",
@@ -641,7 +764,8 @@
    "lng": 4.3258,
    "km_from_dam": 50.9,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "studio-ceres-den-haag",
@@ -653,7 +777,8 @@
    "lng": 4.3094,
    "km_from_dam": 51.8,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: Wix site whose products only appear after the page's JavaScript runs."
   },
   {
    "id": "oldenbeuving-vintage-design-den-haag",
@@ -665,7 +790,9 @@
    "lng": 4.2941,
    "km_from_dam": 51.9,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "studio-m-bel-den-haag",
@@ -677,7 +804,8 @@
    "lng": 4.2941,
    "km_from_dam": 52.4,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: its online shop sells new pieces (Alessi, Plona, Platone); refurbished vintage isn't listed for sale online."
   },
   {
    "id": "ztijl-nl-berkel-en-rodenrijs",
@@ -689,7 +817,9 @@
    "lng": 4.4592,
    "km_from_dam": 53.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "jalabala-den-haag",
@@ -701,7 +831,9 @@
    "lng": 4.2687,
    "km_from_dam": 53.6,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "vangee-studio-dronten",
@@ -713,7 +845,9 @@
    "lng": 5.7047,
    "km_from_dam": 58.2,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "de-gravintage-buren",
@@ -725,7 +859,9 @@
    "lng": 5.3331,
    "km_from_dam": 59.5,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "bespoke-vintage-design-gorinchem",
@@ -737,7 +873,9 @@
    "lng": 4.97596,
    "km_from_dam": 59.6,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "atkris-haaften",
@@ -749,7 +887,9 @@
    "lng": 5.21348,
    "km_from_dam": 65.8,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "tussen-cor-kitsch-maassluis",
@@ -761,19 +901,9 @@
    "lng": 4.2557,
    "km_from_dam": 66.6,
    "zone": "Further",
-   "reader": null
-  },
-  {
-   "id": "tussen-cor-kitsch-maassluis",
-   "name": "Tussen Cor & Kitsch",
-   "address": "Keucheniusstraat 23, 3144 EM Maassluis",
-   "town": "Maassluis",
-   "website": "https://www.tussencorenkitsch.nl",
-   "lat": 51.9203,
-   "lng": 4.249,
-   "km_from_dam": 66.8,
-   "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "van-ons-nederhemert",
@@ -809,7 +939,8 @@
    "lng": 4.4504,
    "km_from_dam": 71.7,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "finevintage-apeldoorn",
@@ -821,7 +952,9 @@
    "lng": 5.9569,
    "km_from_dam": 74.2,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "tim-tom-lemmer",
@@ -833,7 +966,9 @@
    "lng": 5.7244,
    "km_from_dam": 76.3,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "the-great-apple-appeltern",
@@ -860,7 +995,9 @@
    "lng": 5.5854,
    "km_from_dam": 79.6,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "b22-design-oosterzee",
@@ -872,7 +1009,8 @@
    "lng": 5.75001,
    "km_from_dam": 80.0,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: its pages show photos without product pages or prices in the page's own code."
   },
   {
    "id": "vintage-nl-oss",
@@ -898,7 +1036,9 @@
    "lng": 5.9237,
    "km_from_dam": 82.2,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "vintage-venue-furniture-oosterhout",
@@ -910,7 +1050,9 @@
    "lng": 4.8611,
    "km_from_dam": 82.5,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "vintage-design-store-breda",
@@ -922,7 +1064,9 @@
    "lng": 4.8291,
    "km_from_dam": 86.6,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "55concept-wilp",
@@ -934,7 +1078,9 @@
    "lng": 6.14502,
    "km_from_dam": 86.9,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "vonvintage-eu-udenhout",
@@ -946,7 +1092,9 @@
    "lng": 5.1581,
    "km_from_dam": 87.2,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "furnip-breda",
@@ -958,7 +1106,8 @@
    "lng": 4.7878,
    "km_from_dam": 87.3,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: category pages show only 1-2 pieces until the page's JavaScript loads the rest."
   },
   {
    "id": "dewolff-deventer",
@@ -970,7 +1119,8 @@
    "lng": 6.16261,
    "km_from_dam": 87.4,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: the website is an empty placeholder with no stock online."
   },
   {
    "id": "huisraadvantoen-oldemarkt",
@@ -982,7 +1132,9 @@
    "lng": 5.9675,
    "km_from_dam": 88.2,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "mippies-lathum",
@@ -1021,7 +1173,17 @@
    "lng": 5.0945,
    "km_from_dam": 89.9,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.thehouseofcool.nl/all/?p={page}",
+      "max_pages": 10
+     }
+    ],
+    "link_pattern": "thehouseofcool\\.nl/[a-z0-9-]+-\\d{3,}$",
+    "key_pattern": "-(\\d{3,})$"
+   }
   },
   {
    "id": "indubio-gendt",
@@ -1033,7 +1195,9 @@
    "lng": 5.9389,
    "km_from_dam": 90.1,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "dezaak-deluxe-tilburg",
@@ -1045,7 +1209,13 @@
    "lng": 5.1058,
    "km_from_dam": 90.9,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "squarespace",
+    "base": "https://www.dezaak-deluxe.nl",
+    "collections": [
+     "/store"
+    ]
+   }
   },
   {
    "id": "decennia-design-tilburg",
@@ -1057,7 +1227,9 @@
    "lng": 5.0694,
    "km_from_dam": 92.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "classicdesign-nl-doesburg",
@@ -1069,7 +1241,8 @@
    "lng": 6.1372,
    "km_from_dam": 93.8,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: static site with no shop or product pages."
   },
   {
    "id": "novac-vintage-steenwijk",
@@ -1095,7 +1268,9 @@
    "lng": 6.2211,
    "km_from_dam": 95.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "studio-nine-design-roosendaal",
@@ -1129,7 +1304,16 @@
    "lng": 4.4905,
    "km_from_dam": 96.2,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://massmoderndesign.com/gallery/"
+     }
+    ],
+    "link_pattern": "massmoderndesign\\.com/gallery-detail/[^/]+$",
+    "card_sold": true
+   }
   },
   {
    "id": "smuk-collectables-roosendaal",
@@ -1175,7 +1359,22 @@
    "lng": 5.4963,
    "km_from_dam": 102.3,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.okervintage.com/our-collection/furniture"
+     },
+     {
+      "url": "https://www.okervintage.com/our-collection/lighting"
+     },
+     {
+      "url": "https://www.okervintage.com/our-collection/decorative-items"
+     }
+    ],
+    "link_pattern": "okervintage\\.com/product/\\d+/",
+    "key_pattern": "/product/(\\d+)/"
+   }
   },
   {
    "id": "huis-van-geluk-zierikzee",
@@ -1187,7 +1386,9 @@
    "lng": 3.9222,
    "km_from_dam": 104.4,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "redesignable-bergen-op-zoom",
@@ -1199,7 +1400,9 @@
    "lng": 4.2961,
    "km_from_dam": 105.6,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "hervinter-dedemsvaart",
@@ -1211,7 +1414,16 @@
    "lng": 6.4543,
    "km_from_dam": 108.8,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.hervinter.nl/winkel"
+     }
+    ],
+    "link_pattern": "hervinter\\.nl/product/\\d+/",
+    "key_pattern": "/product/(\\d+)/"
+   }
   },
   {
    "id": "vintage-design-co-eindhoven",
@@ -1223,7 +1435,9 @@
    "lng": 5.4718,
    "km_from_dam": 112.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "thiele-holland-silvolde",
@@ -1235,7 +1449,9 @@
    "lng": 6.3832,
    "km_from_dam": 114.1,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "vervlogen-jaren-hoogeveen",
@@ -1261,7 +1477,9 @@
    "lng": 5.7472,
    "km_from_dam": 114.8,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "t-t-antiques-hoogeveen",
@@ -1273,7 +1491,8 @@
    "lng": 6.514,
    "km_from_dam": 116.7,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "holder-interiors-gytsjerk",
@@ -1285,7 +1504,9 @@
    "lng": 5.8991,
    "km_from_dam": 117.4,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "vandevintage-leende",
@@ -1297,7 +1518,9 @@
    "lng": 5.5542,
    "km_from_dam": 122.5,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "timeless-art-oirlo",
@@ -1309,7 +1532,9 @@
    "lng": 6.0322,
    "km_from_dam": 123.3,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "tussenin-asten-heusden",
@@ -1321,7 +1546,9 @@
    "lng": 5.7635,
    "km_from_dam": 125.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "jac-ard-castenray",
@@ -1333,7 +1560,16 @@
    "lng": 6.0168,
    "km_from_dam": 125.4,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.jac-ard.com/"
+     }
+    ],
+    "link_pattern": "jac-ard\\.com/product/\\d+/",
+    "key_pattern": "/product/(\\d+)/"
+   }
   },
   {
    "id": "pled-maarheeze",
@@ -1345,7 +1581,9 @@
    "lng": 5.6071,
    "km_from_dam": 129.1,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "studio1900-grijpskerk",
@@ -1357,19 +1595,24 @@
    "lng": 6.3069,
    "km_from_dam": 137.5,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "tm-s-maasbree",
    "name": "ÅTMØS",
    "address": "Dorpstraat 71, 5993 AM Maasbree",
    "town": "Maasbree",
-   "website": "https://www.atmosvintagedesign.com",
+   "website": "https://atmosvintagedesign.nl",
    "lat": 51.3589,
    "lng": 6.05304,
    "km_from_dam": 138.1,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "shopify",
+    "base": "https://atmosvintagedesign.nl"
+   }
   },
   {
    "id": "fr-mel-baarlo",
@@ -1381,7 +1624,13 @@
    "lng": 6.0789,
    "km_from_dam": 142.7,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "squarespace",
+    "base": "https://frumel.com",
+    "collections": [
+     "/en/vintage-furniture/all"
+    ]
+   }
   },
   {
    "id": "jean-michel-store-venlo",
@@ -1437,7 +1686,8 @@
    "lng": 5.9883,
    "km_from_dam": 151.5,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
   },
   {
    "id": "studio-cadmium-echt",
@@ -1449,7 +1699,9 @@
    "lng": 5.8753,
    "km_from_dam": 155.3,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "retrospect-echt",
@@ -1461,7 +1713,9 @@
    "lng": 5.8796,
    "km_from_dam": 157.2,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "howaboutout-zuidbroek",
@@ -1473,7 +1727,9 @@
    "lng": 6.8701,
    "km_from_dam": 159.5,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "lattico-sittard",
@@ -1485,7 +1741,9 @@
    "lng": 5.8628,
    "km_from_dam": 166.6,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "studio-alium-sittard",
@@ -1497,7 +1755,9 @@
    "lng": 5.8697,
    "km_from_dam": 167.5,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "bestwelhip-nl-geleen",
@@ -1509,7 +1769,9 @@
    "lng": 5.82318,
    "km_from_dam": 168.8,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "urban-modern-landgraaf",
@@ -1521,7 +1783,9 @@
    "lng": 6.0288,
    "km_from_dam": 180.0,
    "zone": "Further",
-   "reader": null
+   "reader": {
+    "type": "auto"
+   }
   },
   {
    "id": "lev-lifestyle",

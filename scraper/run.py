@@ -23,7 +23,7 @@ OUT_FILE = ROOT / "docs" / "data.json"
 
 # Readers that see a shop's whole stock, so a missing item really has gone.
 FULL_STOCK_READERS = {"shopify", "woo", "wp_posts", "lightspeed"}
-DETAIL_CAP_FIRST_RUN = 250   # product pages fetched per shop on its first run
+DETAIL_CAP_FIRST_RUN = 40    # product pages fetched per shop on its first run (missing photos fill in on later runs)
 DETAIL_CAP = 150             # ... and on later runs (new pieces, plus known ones still missing a photo)
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
@@ -154,6 +154,8 @@ def run(today, fetch):
         for it in found:
             if it.get("title"):
                 it["title"] = re.sub(r"\s*\(stock:\s*\d+\)", "", it["title"]).strip()
+                if re.match(r"(sold|verkocht)\b", it["title"], re.I):  # e.g. Tussenin names sold pieces "SOLD"
+                    it["available"] = False
                 if OUT_OF_STOCK.search(it["title"]):  # e.g. Deja Vintage: "... Out of stock"
                     it["available"] = False
                     it["title"] = OUT_OF_STOCK.sub("", it["title"]).strip(" -|·")
