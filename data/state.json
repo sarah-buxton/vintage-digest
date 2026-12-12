@@ -255,12 +255,6 @@
 "last_run": "2026-12-11",
 "last_count": 4
 },
-"vintage-nl-oss": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: no product links matched on the listing pages",
-"last_run": "2026-11-20"
-},
 "atelier-uma-breda": {
 "baseline_done": true,
 "detected": {
@@ -289,12 +283,6 @@
 "warning": null,
 "last_count": 76
 },
-"vervlogen-jaren-hoogeveen": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-11-20"
-},
 "jean-michel-store-venlo": {
 "baseline_done": true,
 "detected": {
@@ -319,12 +307,6 @@
 "warning": null,
 "last_count": 499
 },
-"vintagexplosion-wetsinge": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-11-20"
-},
 "lev-lifestyle": {
 "baseline_done": true,
 "status": "ok",
@@ -344,12 +326,6 @@
 "warning": null,
 "last_run": "2026-12-11",
 "last_count": 138
-},
-"supernova-vintage": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-11-20"
 },
 "novac-vintage-steenwijk": {
 "baseline_done": true,
@@ -489,12 +465,6 @@
 "warning": null,
 "last_count": 17
 },
-"mooiestukken-nl-voorburg": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-12-11"
-},
 "residentie-interieur-den-haag": {
 "baseline_done": true,
 "detected": {
@@ -517,12 +487,6 @@
 "warning": "Found 13 items, last time 35. Disappearances ignored this week.",
 "last_run": "2026-12-11",
 "last_count": 13
-},
-"studio-ceres-den-haag": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-12-11"
 },
 "oldenbeuving-vintage-design-den-haag": {
 "baseline_done": true,
@@ -711,12 +675,6 @@
 "last_run": "2026-12-11",
 "last_count": 61
 },
-"b22-design-oosterzee": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-12-11"
-},
 "mippies-arnhem": {
 "baseline_done": true,
 "detected": {
@@ -777,18 +735,6 @@
 "last_run": "2026-12-11",
 "last_count": 70
 },
-"furnip-breda": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-12-11"
-},
-"dewolff-deventer": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-12-11"
-},
 "huisraadvantoen-oldemarkt": {
 "baseline_done": true,
 "detected": {
@@ -840,12 +786,6 @@
 "warning": null,
 "last_run": "2026-12-11",
 "last_count": 1062
-},
-"classicdesign-nl-doesburg": {
-"baseline_done": false,
-"status": "error",
-"error": "RuntimeError: couldn't recognise this website's shop pages",
-"last_run": "2026-12-11"
 },
 "svenska-fynd-zutphen": {
 "baseline_done": true,
