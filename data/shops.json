@@ -1,5 +1,5 @@
 {
- "_comment": "Shop list from vntg.com/shops/netherlands (map data, 19 Nov 2026). km_from_dam is straight-line distance from Dam Square. A shop with reader=null is listed but not scraped yet.",
+ "_comment": "Shop list from vntg.com/shops/netherlands (map data, 19 Nov 2026), plus the Design Icons Amsterdam dealers outside that list (added 16 Dec 2026, source per shop in 'source'). km_from_dam is straight-line distance from Dam Square, null where no address with coordinates was found. A shop with reader=null is listed but not scraped.",
  "shops": [
   {
    "id": "brocanteurs-amsterdam",
@@ -17,7 +17,8 @@
      "https://www.brocanteurs.nl/",
      "https://www.brocanteurs.nl/collection-cloned/"
     ]
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "treasure-depot-amsterdam",
@@ -69,7 +70,8 @@
     "key_pattern": "product_id=(\\d+)"
    },
    "note": "Only lamps and ceramics are read (the shop also sells sunglasses and postcards).",
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "fussy-people-amsterdam",
@@ -89,7 +91,8 @@
      "the-vintage-design-collection-v2"
     ]
    },
-   "note": "Only the vintage collections are read (the shop also sells new homeware and clothes)."
+   "note": "Only the vintage collections are read (the shop also sells new homeware and clothes).",
+   "country": "Netherlands"
   },
   {
    "id": "just-design-classics-amsterdam",
@@ -125,7 +128,8 @@
     ],
     "link_pattern": "justdesignclassics\\.com/vintage-specials/[a-z0-9-]+/[a-z0-9-]+-detail$"
    },
-   "note": "Only the Vintage & Specials section is read (the shop also sells new designer furniture)."
+   "note": "Only the Vintage & Specials section is read (the shop also sells new designer furniture).",
+   "country": "Netherlands"
   },
   {
    "id": "kollect-zaandam",
@@ -140,7 +144,8 @@
    "reader": {
     "type": "woo",
     "base": "https://www.kollect.nl"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "mister-parker-amstelveen",
@@ -160,7 +165,8 @@
      }
     ],
     "link_pattern": "misterparker\\.eu/product-page/[^/?#]+$"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "de-machinekamer-zaandam",
@@ -176,7 +182,8 @@
     "type": "lightspeed",
     "base": "https://www.demachinekamer.nl",
     "collection": "vintage-collectie"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "kunstconsult-amstelveen",
@@ -199,7 +206,8 @@
      }
     ],
     "link_pattern": "kunstconsult\\.com/(?!Collection|News|Events|Contact|About)[A-Z][A-Za-z-]+/[^/?#]*\\.[^/?#]*$"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "studio-1-nes-aan-de-amstel",
@@ -234,7 +242,8 @@
      }
     ],
     "link_pattern": "studio-1\\.nl/(seating|lighting|storage|tables-desks|other)/[^/]+/[^/?#]+$"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vintage-boutique-abcoude-abcoude",
@@ -249,7 +258,8 @@
    "reader": {
     "type": "wp_posts",
     "base": "https://vintageboutiqueabcoude.nl"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "papadante-de-kwakel",
@@ -264,7 +274,8 @@
    "reader": {
     "type": "woo",
     "base": "https://papadante.com"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "modern-artifacts-hoofddorp",
@@ -279,7 +290,8 @@
    "reader": {
     "type": "woo",
     "base": "https://www.modernartifacts.nl"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "retro-studio-purmerend",
@@ -305,7 +317,8 @@
     ],
     "link_pattern": "retrostudio\\.nl/nl/[a-z0-9-]+/\\d+-[^/?#]+\\.html$",
     "key_pattern": "/(\\d+)-[^/]+\\.html$"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vintage-asylum-haarlem",
@@ -321,7 +334,8 @@
     "type": "woo",
     "base": "https://www.vintage-asylum.nl"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "amsterdam-modernism-cruquius",
@@ -359,7 +373,8 @@
      }
     ],
     "link_pattern": "amsterdammodernism\\.com/products/[^/?#]+$"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "de-vreugde-design-wilnis",
@@ -375,7 +390,8 @@
     "type": "woo",
     "base": "https://www.devreugdedesign.com"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "vintage-haarlem-ijmuiden",
@@ -389,7 +405,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "cocoon-collectables-hilversum",
@@ -403,7 +420,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "shop-for-design-heiloo",
@@ -416,7 +434,8 @@
    "km_from_dam": 27.2,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand.",
+   "country": "Netherlands"
   },
   {
    "id": "calm-shapes-heiloo",
@@ -431,7 +450,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "joink-eemnes",
@@ -446,7 +466,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "royal-crown-obdam",
@@ -460,7 +481,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "h-gallery-utrecht",
@@ -517,7 +539,8 @@
     ],
     "link_pattern": "hgallery\\.com/[a-z-]+/[a-z0-9-]+-\\d{7,8}$",
     "key_pattern": "-(\\d{7,8})$"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "found-icons-utrecht",
@@ -531,7 +554,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "meneer-en-mevrouw-de-boer-utrecht",
@@ -582,7 +606,8 @@
     ],
     "link_pattern": "/Webwinkel-Product-\\d+/",
     "key_pattern": "Webwinkel-Product-(\\d+)"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "studiotout-bilthoven",
@@ -596,7 +621,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vount-de-meern",
@@ -611,7 +637,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "de-machinekamer-utrecht",
@@ -624,7 +651,8 @@
    "km_from_dam": 37.4,
    "zone": "Further",
    "reader": null,
-   "note": "Same website as another pin; stock is read once under the pin nearest Amsterdam."
+   "note": "Same website as another pin; stock is read once under the pin nearest Amsterdam.",
+   "country": "Netherlands"
   },
   {
    "id": "het-item-zeist",
@@ -638,7 +666,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "wereldspul-landsmeer",
@@ -653,7 +682,8 @@
    "reader": {
     "type": "auto"
    },
-   "note": "VNTG's map pin is near Utrecht but the address is Landsmeer, next to Amsterdam. Check and correct lat/lng."
+   "note": "VNTG's map pin is near Utrecht but the address is Landsmeer, next to Amsterdam. Check and correct lat/lng.",
+   "country": "Netherlands"
   },
   {
    "id": "retro-xl-vianen",
@@ -666,7 +696,8 @@
    "km_from_dam": 43.9,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: the site refuses visits from GitHub's servers (403 Forbidden)."
+   "note": "Switched off: the site refuses visits from GitHub's servers (403 Forbidden).",
+   "country": "Netherlands"
   },
   {
    "id": "entourage-finds-berkel-en-rodenrijs",
@@ -680,7 +711,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "retrorevolution-nl-woudenberg",
@@ -710,7 +742,8 @@
     ],
     "link_pattern": "/products/\\d+-[^/]+\\.html$",
     "key_pattern": "/products/(\\d+)-"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "mooiestukken-nl-voorburg",
@@ -723,7 +756,8 @@
    "km_from_dam": 49.3,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: its pieces only appear after the page's JavaScript runs, so a plain page read finds none."
+   "note": "Switched off: its pieces only appear after the page's JavaScript runs, so a plain page read finds none.",
+   "country": "Netherlands"
   },
   {
    "id": "deja-vintage-den-haag",
@@ -738,7 +772,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "residentie-interieur-den-haag",
@@ -752,7 +787,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "koffie-en-kansen-den-haag",
@@ -765,7 +801,8 @@
    "km_from_dam": 50.9,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand.",
+   "country": "Netherlands"
   },
   {
    "id": "studio-ceres-den-haag",
@@ -778,7 +815,8 @@
    "km_from_dam": 51.8,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: Wix site whose products only appear after the page's JavaScript runs."
+   "note": "Switched off: Wix site whose products only appear after the page's JavaScript runs.",
+   "country": "Netherlands"
   },
   {
    "id": "oldenbeuving-vintage-design-den-haag",
@@ -792,7 +830,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "studio-m-bel-den-haag",
@@ -805,7 +844,8 @@
    "km_from_dam": 52.4,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: its online shop sells new pieces (Alessi, Plona, Platone); refurbished vintage isn't listed for sale online."
+   "note": "Switched off: its online shop sells new pieces (Alessi, Plona, Platone); refurbished vintage isn't listed for sale online.",
+   "country": "Netherlands"
   },
   {
    "id": "ztijl-nl-berkel-en-rodenrijs",
@@ -819,7 +859,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "jalabala-den-haag",
@@ -833,7 +874,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vangee-studio-dronten",
@@ -847,7 +889,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "de-gravintage-buren",
@@ -861,7 +904,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "bespoke-vintage-design-gorinchem",
@@ -875,7 +919,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "atkris-haaften",
@@ -889,7 +934,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "tussen-cor-kitsch-maassluis",
@@ -903,7 +949,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "van-ons-nederhemert",
@@ -927,7 +974,8 @@
     "card_sold": true
    },
    "design_icons": true,
-   "note": "WordPress.com blog. Reads its 'Te koop' (for sale) category pages; WordPress.com's data feed timed out."
+   "note": "WordPress.com blog. Reads its 'Te koop' (for sale) category pages; WordPress.com's data feed timed out.",
+   "country": "Netherlands"
   },
   {
    "id": "vintro-design-westmaas",
@@ -940,7 +988,8 @@
    "km_from_dam": 71.7,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand.",
+   "country": "Netherlands"
   },
   {
    "id": "finevintage-apeldoorn",
@@ -954,7 +1003,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "tim-tom-lemmer",
@@ -968,7 +1018,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "the-great-apple-appeltern",
@@ -983,7 +1034,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "rijp-vintage-haren",
@@ -997,7 +1049,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "b22-design-oosterzee",
@@ -1010,7 +1063,8 @@
    "km_from_dam": 80.0,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: its pages show photos without product pages or prices in the page's own code."
+   "note": "Switched off: its pages show photos without product pages or prices in the page's own code.",
+   "country": "Netherlands"
   },
   {
    "id": "vintage-nl-oss",
@@ -1024,7 +1078,8 @@
    "zone": "Further",
    "reader": null,
    "design_icons": true,
-   "note": "VNTG lists misceaup.nl; vintage.nl redirects there. Switched off: the site refuses automated visits (403 Forbidden)."
+   "note": "VNTG lists misceaup.nl; vintage.nl redirects there. Switched off: the site refuses automated visits (403 Forbidden).",
+   "country": "Netherlands"
   },
   {
    "id": "mippies-arnhem",
@@ -1038,7 +1093,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vintage-venue-furniture-oosterhout",
@@ -1052,7 +1108,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vintage-design-store-breda",
@@ -1066,7 +1123,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "55concept-wilp",
@@ -1080,7 +1138,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vonvintage-eu-udenhout",
@@ -1094,7 +1153,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "furnip-breda",
@@ -1107,7 +1167,8 @@
    "km_from_dam": 87.3,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: category pages show only 1-2 pieces until the page's JavaScript loads the rest."
+   "note": "Switched off: category pages show only 1-2 pieces until the page's JavaScript loads the rest.",
+   "country": "Netherlands"
   },
   {
    "id": "dewolff-deventer",
@@ -1120,7 +1181,8 @@
    "km_from_dam": 87.4,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: the website is an empty placeholder with no stock online."
+   "note": "Switched off: the website is an empty placeholder with no stock online.",
+   "country": "Netherlands"
   },
   {
    "id": "huisraadvantoen-oldemarkt",
@@ -1134,7 +1196,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "mippies-lathum",
@@ -1146,7 +1209,8 @@
    "lng": 6.0263,
    "km_from_dam": 88.5,
    "zone": "Further",
-   "reader": null
+   "reader": null,
+   "country": "Netherlands"
   },
   {
    "id": "atelier-uma-breda",
@@ -1161,7 +1225,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "the-house-of-cool-tilburg",
@@ -1183,7 +1248,8 @@
     ],
     "link_pattern": "thehouseofcool\\.nl/[a-z0-9-]+-\\d{3,}$",
     "key_pattern": "-(\\d{3,})$"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "indubio-gendt",
@@ -1197,7 +1263,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "dezaak-deluxe-tilburg",
@@ -1215,7 +1282,8 @@
     "collections": [
      "/store"
     ]
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "decennia-design-tilburg",
@@ -1229,7 +1297,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "classicdesign-nl-doesburg",
@@ -1242,7 +1311,8 @@
    "km_from_dam": 93.8,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: static site with no shop or product pages."
+   "note": "Switched off: static site with no shop or product pages.",
+   "country": "Netherlands"
   },
   {
    "id": "novac-vintage-steenwijk",
@@ -1256,7 +1326,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "svenska-fynd-zutphen",
@@ -1270,7 +1341,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "studio-nine-design-roosendaal",
@@ -1292,7 +1364,8 @@
     "link_pattern": "studioninedesign\\.nl/[a-z0-9]+(-[a-z0-9]+){4,}$",
     "card_sold": true
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "massmoderndesign-roosendaal",
@@ -1313,7 +1386,8 @@
     ],
     "link_pattern": "massmoderndesign\\.com/gallery-detail/[^/]+$",
     "card_sold": true
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "smuk-collectables-roosendaal",
@@ -1347,7 +1421,8 @@
     "link_pattern": "smukcollectables\\.com/(?!(stoelen-banken|tafels|kasten|overig|archief|over|contact|algemene-voorwaarden|index)\\.html)[a-z0-9-]+\\.html$",
     "card_sold": true
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "oker-vintage-interior-sint-oedenrode",
@@ -1374,7 +1449,8 @@
     ],
     "link_pattern": "okervintage\\.com/product/\\d+/",
     "key_pattern": "/product/(\\d+)/"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "huis-van-geluk-zierikzee",
@@ -1388,7 +1464,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "redesignable-bergen-op-zoom",
@@ -1402,7 +1479,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "hervinter-dedemsvaart",
@@ -1423,7 +1501,8 @@
     ],
     "link_pattern": "hervinter\\.nl/product/\\d+/",
     "key_pattern": "/product/(\\d+)/"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vintage-design-co-eindhoven",
@@ -1437,7 +1516,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "thiele-holland-silvolde",
@@ -1451,7 +1531,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vervlogen-jaren-hoogeveen",
@@ -1465,7 +1546,8 @@
    "zone": "Further",
    "reader": null,
    "design_icons": true,
-   "note": "Switched off: the site sits behind a Cloudflare bot check."
+   "note": "Switched off: the site sits behind a Cloudflare bot check.",
+   "country": "Netherlands"
   },
   {
    "id": "retrohuis-nl-stiens",
@@ -1479,7 +1561,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "t-t-antiques-hoogeveen",
@@ -1492,7 +1575,8 @@
    "km_from_dam": 116.7,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand.",
+   "country": "Netherlands"
   },
   {
    "id": "holder-interiors-gytsjerk",
@@ -1506,7 +1590,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "vandevintage-leende",
@@ -1520,7 +1605,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "timeless-art-oirlo",
@@ -1534,7 +1620,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "tussenin-asten-heusden",
@@ -1548,7 +1635,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "jac-ard-castenray",
@@ -1569,7 +1657,8 @@
     ],
     "link_pattern": "jac-ard\\.com/product/\\d+/",
     "key_pattern": "/product/(\\d+)/"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "pled-maarheeze",
@@ -1583,7 +1672,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "studio1900-grijpskerk",
@@ -1597,7 +1687,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "tm-s-maasbree",
@@ -1612,7 +1703,8 @@
    "reader": {
     "type": "shopify",
     "base": "https://atmosvintagedesign.nl"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "fr-mel-baarlo",
@@ -1630,7 +1722,8 @@
     "collections": [
      "/en/vintage-furniture/all"
     ]
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "jean-michel-store-venlo",
@@ -1645,7 +1738,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "bij-de-tijd-groningen",
@@ -1660,7 +1754,8 @@
    "reader": {
     "type": "auto"
    },
-   "design_icons": true
+   "design_icons": true,
+   "country": "Netherlands"
   },
   {
    "id": "vintagexplosion-wetsinge",
@@ -1674,7 +1769,8 @@
    "zone": "Further",
    "reader": null,
    "design_icons": true,
-   "note": "Switched off: mostly posters, postcards and jewellery; its 1980s design section is 15 items, mostly the same."
+   "note": "Switched off: mostly posters, postcards and jewellery; its 1980s design section is 15 items, mostly the same.",
+   "country": "Netherlands"
   },
   {
    "id": "vintage-jolie-roermond",
@@ -1687,7 +1783,8 @@
    "km_from_dam": 151.5,
    "zone": "Further",
    "reader": null,
-   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand."
+   "note": "Switched off: the automatic reader picked up category pages instead of pieces; needs a reader set up by hand.",
+   "country": "Netherlands"
   },
   {
    "id": "studio-cadmium-echt",
@@ -1701,7 +1798,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "retrospect-echt",
@@ -1715,7 +1813,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "howaboutout-zuidbroek",
@@ -1729,7 +1828,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "lattico-sittard",
@@ -1743,7 +1843,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "studio-alium-sittard",
@@ -1757,7 +1858,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "bestwelhip-nl-geleen",
@@ -1771,7 +1873,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "urban-modern-landgraaf",
@@ -1785,7 +1888,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   }
+   },
+   "country": "Netherlands"
   },
   {
    "id": "lev-lifestyle",
@@ -1810,7 +1914,8 @@
     "detail_cap": 400
    },
    "design_icons": true,
-   "note": "Not on VNTG's shop map; exact location unknown."
+   "note": "Not on VNTG's shop map; exact location unknown.",
+   "country": "Netherlands"
   },
   {
    "id": "juki-amsterdam",
@@ -1826,7 +1931,8 @@
     "type": "auto"
    },
    "design_icons": true,
-   "note": "Not on VNTG's shop map. Releases stock in drops."
+   "note": "Not on VNTG's shop map. Releases stock in drops.",
+   "country": "Netherlands"
   },
   {
    "id": "supernova-vintage",
@@ -1840,7 +1946,8 @@
    "zone": "Further",
    "reader": null,
    "design_icons": true,
-   "note": "Not on VNTG's shop map. Dutch-language site; location not confirmed. Switched off: a two-page JouwWeb site with 2 items and no shop."
+   "note": "Not on VNTG's shop map. Dutch-language site; location not confirmed. Switched off: a two-page JouwWeb site with 2 items and no shop.",
+   "country": "Netherlands"
   },
   {
    "id": "iconic-objects",
@@ -1854,7 +1961,8 @@
    "zone": "Further",
    "reader": null,
    "design_icons": true,
-   "note": "No webshop of its own found; sells through 1stDibs."
+   "note": "No webshop of its own found; sells through 1stDibs.",
+   "country": "Netherlands"
   },
   {
    "id": "walter-design",
@@ -1868,7 +1976,8 @@
    "zone": "Further",
    "reader": null,
    "design_icons": true,
-   "note": "No webshop of its own found; sells through 1stDibs."
+   "note": "No webshop of its own found; sells through 1stDibs.",
+   "country": "Netherlands"
   },
   {
    "id": "vintage-hoarder",
@@ -1881,11 +1990,566 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto",
-    "base": "https://www.vintagehoarder.com"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.vintagehoarder.com/store"
+     }
+    ],
+    "link_pattern": "vintagehoarder\\.com/[^/?#]+/[^/?#]+-p\\d+$",
+    "key_pattern": "-p(\\d+)$"
    },
    "design_icons": true,
-   "note": "Own webshop at vintagehoarder.com/store. Street address not known yet, so no distance."
+   "note": "Ecwid shop at vintagehoarder.com/store, read by hand-set reader. Street address not known yet, so no distance.",
+   "country": "Netherlands"
+  },
+  {
+   "id": "touche-collectables-design",
+   "name": "Touche Collectables Design",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Netherlands",
+   "website": "https://instagram.com/touche_collectables_design",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": null,
+   "note": "No website found; sells through Instagram and 1stDibs.",
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "tack-stockholm",
+   "name": "Tack.",
+   "address": "Hornsgatan 182, 117 34 Stockholm",
+   "town": "Stockholm",
+   "country": "Sweden",
+   "website": "https://www.pamono.eu/dealers/tack",
+   "lat": 59.3152106,
+   "lng": 18.0318323,
+   "km_from_dam": 1122.7,
+   "zone": "Further",
+   "reader": null,
+   "note": "No own webshop found; sells through Pamono and 1stDibs.",
+   "design_icons": true,
+   "source": "Google Maps listing; 1stdibs.com/dealers/tack"
+  },
+  {
+   "id": "re-approved-antwerp",
+   "name": "(Re)APPROVED",
+   "address": "Kloosterstraat 23, 2000 Antwerpen",
+   "town": "Antwerp",
+   "country": "Belgium",
+   "website": "https://www.reapproved-by-vaa.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "Releases stock in collections (next one 18 Jan 2027).",
+   "design_icons": true,
+   "source": "designmarket.be/uk/team/reapproved; reapproved-by-vaa.com"
+  },
+  {
+   "id": "paulette-in-t-stad-antwerp",
+   "name": "Paulette in 't Stad",
+   "address": "Sint-Jorispoort 20, Antwerpen",
+   "town": "Antwerp",
+   "country": "Belgium",
+   "website": "https://www.pauletteintstad.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page; bartsboekje.com"
+  },
+  {
+   "id": "genbrugbare",
+   "name": "Genbrugbare",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Denmark",
+   "website": "https://www.genbrugbare.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "het-archief-den-bosch",
+   "name": "Het Archief",
+   "address": "Den Bosch",
+   "town": "Den Bosch",
+   "country": "Netherlands",
+   "website": "https://instagram.com/hetarchief.denbosch",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": null,
+   "note": "Only shop of this name found is a pre-loved designer clothing shop in Den Bosch (working with Atelier UMA). Not confirmed as the fair dealer; not checked.",
+   "design_icons": true,
+   "source": "zinindenbosch.nl; denboschcity.com"
+  },
+  {
+   "id": "antik-dizajn-zagreb",
+   "name": "Antik & Dizajn",
+   "address": "Ul. kneza Ljudevita Posavskog 25, 10000 Zagreb",
+   "town": "Zagreb",
+   "country": "Croatia",
+   "website": "https://antikdizajn.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "Google Maps listing"
+  },
+  {
+   "id": "studio-rafe",
+   "name": "Studio Rafe",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Belgium",
+   "website": "https://studio-rafe.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "studio-rafe.com; brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "puttenaers-diest",
+   "name": "Puttenaers",
+   "address": "Diest",
+   "town": "Diest",
+   "country": "Belgium",
+   "website": "https://www.puttenaers.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page; 1stdibs.com"
+  },
+  {
+   "id": "veenbrink-design-den-bosch",
+   "name": "Veenbrink Design",
+   "address": "Den Bosch",
+   "town": "Den Bosch",
+   "country": "Netherlands",
+   "website": "https://veenbrinkdesign.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "Registered with the Chamber of Commerce in 's-Hertogenbosch; street address not found.",
+   "design_icons": true,
+   "source": "veenbrinkdesign.com terms page"
+  },
+  {
+   "id": "tijdperk-tubbergen",
+   "name": "Tijdperk",
+   "address": "L. von Bönninghausenstraat 37, 7651 AA Tubbergen",
+   "town": "Tubbergen",
+   "country": "Netherlands",
+   "website": "https://tijdperk.eu",
+   "lat": 52.4032198,
+   "lng": 6.789475,
+   "km_from_dam": 128.8,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "Google Maps listing; tijdperk.eu"
+  },
+  {
+   "id": "kristof-de-sy",
+   "name": "Kristof De Sy",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Belgium",
+   "website": "https://kristofdesy.be",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "39design",
+   "name": "39design",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Netherlands",
+   "website": "https://39design.nl",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "modern-living-antwerp",
+   "name": "Modern Living",
+   "address": "Antwerp",
+   "town": "Antwerp",
+   "country": "Belgium",
+   "website": "https://modern-living.be",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page; 1stdibs.com seller directory"
+  },
+  {
+   "id": "vintage-galerie",
+   "name": "Vintage-Galerie",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Germany",
+   "website": "https://www.bel-etage.shop",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "ritter-studio-brussels",
+   "name": "Ritter Studio",
+   "address": "Rue Ernest Allard 17, 1000 Brussels",
+   "town": "Brussels",
+   "country": "Belgium",
+   "website": "https://www.ritter-studio.com",
+   "lat": 50.840157,
+   "lng": 4.3544666,
+   "km_from_dam": 174.5,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "Google Maps listing; ritter-studio.com"
+  },
+  {
+   "id": "room-of-art",
+   "name": "Room of Art",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Germany",
+   "website": "https://www.room-of-art.de",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "room-of-art.de"
+  },
+  {
+   "id": "7th-sense-furniture-essen",
+   "name": "7th Sense Furniture",
+   "address": "Essen",
+   "town": "Essen",
+   "country": "Germany",
+   "website": "https://7th-sense-furniture.de",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page; 7th-sense-furniture.de"
+  },
+  {
+   "id": "objekt-asperen",
+   "name": "OBJEKT",
+   "address": "Asperen",
+   "town": "Asperen",
+   "country": "Netherlands",
+   "website": "https://www.objekt-vintage.nl",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "Same business as SitonVintage.",
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "mimosa-vintage",
+   "name": "Mimosa Vintage",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Unknown",
+   "website": "https://www.mimosavintage.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "Country not confirmed; its phone number starts +42.",
+   "design_icons": true,
+   "source": "mimosavintage.com"
+  },
+  {
+   "id": "sitonvintage-asperen",
+   "name": "SitonVintage",
+   "address": "Asperen",
+   "town": "Asperen",
+   "country": "Netherlands",
+   "website": "https://www.sitonvintage.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "Same business as OBJEKT. Brussels Design Market lists Asperen; Bart's Boekje says Amstelveen.",
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page; bartsboekje.com"
+  },
+  {
+   "id": "gagarin-stuttgart",
+   "name": "Gagarin",
+   "address": "Ludwigsstraße 47, 70176 Stuttgart",
+   "town": "Stuttgart",
+   "country": "Germany",
+   "website": "https://www.gagarin2000.de",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "Brussels Design Market lists it under Sweden; its own website gives a Stuttgart address.",
+   "design_icons": true,
+   "source": "gagarin2000.de"
+  },
+  {
+   "id": "patina-berlin-berlin",
+   "name": "Patina Berlin",
+   "address": "Berlin",
+   "town": "Berlin",
+   "country": "Germany",
+   "website": "https://patinaberlin.de",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "hit-run-den-haag",
+   "name": "Hit&Run",
+   "address": "Weimarstraat 344, Den Haag",
+   "town": "Den Haag",
+   "country": "Netherlands",
+   "website": "https://hitandrunvintagestore.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "denhaag.com"
+  },
+  {
+   "id": "van-der-stap-wezenberg",
+   "name": "Van der Stap & Wezenberg",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Unknown",
+   "website": "",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": null,
+   "note": "No website or location found.",
+   "design_icons": true,
+   "source": "none"
+  },
+  {
+   "id": "mobelkunst",
+   "name": "Möbelkunst",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Germany",
+   "website": "https://www.pamono.com/dealers/moebelkunst",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": null,
+   "note": "Only found as a Pamono dealer; mobelkunst.de appears to be a different, new-furniture business. Not checked.",
+   "design_icons": true,
+   "source": "pamono.com"
+  },
+  {
+   "id": "modern-antiques-nijlen",
+   "name": "Modern Antiques",
+   "address": "Nijlen",
+   "town": "Nijlen",
+   "country": "Belgium",
+   "website": "https://www.modern-antiques.be",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page; 1stdibs.com seller directory"
+  },
+  {
+   "id": "nuvintage-delft",
+   "name": "NuVintage",
+   "address": "Rotterdamseweg, Delft",
+   "town": "Delft",
+   "country": "Netherlands",
+   "website": "https://nuvintage.nl",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "nuvintage.nl; luntero.com"
+  },
+  {
+   "id": "volt-design-doorwerth",
+   "name": "Volt Design",
+   "address": "Doorwerth",
+   "town": "Doorwerth",
+   "country": "Netherlands",
+   "website": "https://www.voltdesigngallery.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "JouwWeb site.",
+   "design_icons": true,
+   "source": "voltdesigngallery.com about page"
+  },
+  {
+   "id": "room-light-design",
+   "name": "Room Light Design",
+   "address": "Unknown",
+   "town": "Unknown",
+   "country": "Germany",
+   "website": "https://www.roomlightdesign.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "auto"
+   },
+   "note": null,
+   "design_icons": true,
+   "source": "brusselsdesignmarket.be exhibitor page"
+  },
+  {
+   "id": "galerie-gaudium-wilnis",
+   "name": "Galerie Gaudium",
+   "address": "Oudhuijzerweg 53, 3648 AB Wilnis",
+   "town": "Wilnis",
+   "country": "Netherlands",
+   "website": "https://www.galeriegaudium.com",
+   "lat": 52.1963,
+   "lng": 4.9086,
+   "km_from_dam": 19.7,
+   "zone": "Within 20 km",
+   "reader": {
+    "type": "auto"
+   },
+   "note": "Same owners and address as De Vreugde Design.",
+   "design_icons": true,
+   "source": "galeriegaudium.com contact page"
   }
  ]
 }

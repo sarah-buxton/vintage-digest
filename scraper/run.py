@@ -227,7 +227,7 @@ def write_page_data(shops, state, today):
     for s in shops:
         st = state["shops"].get(s["id"], {})
         shop_rows.append({
-            "id": s["id"], "name": s["name"], "town": s["town"], "zone": s["zone"],
+            "id": s["id"], "name": s["name"], "town": s["town"], "country": s.get("country", "Netherlands"), "zone": s["zone"],
             "km": s["km_from_dam"], "website": s["website"], "covered": bool(s.get("reader")),
             "status": st.get("status"), "error": st.get("error"), "warning": st.get("warning"),
             "count": st.get("last_count"), "note": s.get("note"), "design_icons": bool(s.get("design_icons")),
