@@ -68,6 +68,15 @@
   .price s { color: var(--muted); font-size: 13px; margin-left: 6px; }
   .price .na { color: var(--muted); font-size: 13px; font-family: inherit; }
   .meta { font-size: 12px; color: var(--muted); }
+  body.wanted .bar .group:not(.keep), body.wanted #coverage, body.wanted section.shops, body.wanted #grid { display: none; }
+  #wanted section { margin-bottom: 40px; }
+  #wanted h2 { font-family: Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; margin: 0 0 4px; }
+  #wanted h2 a { color: inherit; }
+  #wanted .det { color: var(--muted); font-size: 13px; margin: 0 0 14px; max-width: 75ch; }
+  #wanted .det summary { cursor: pointer; }
+  #wanted .none { color: var(--muted); font-size: 14px; }
+  .badge.maybe { background: var(--warn); }
+  .badge.style { background: var(--muted); }
   .empty { text-align: center; color: var(--muted); padding: 60px 0; }
   section.shops { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 24px; }
   section.shops h2 { font-family: Georgia, serif; font-weight: 400; font-size: 24px; margin: 0 0 12px; }
@@ -108,7 +117,7 @@
   <div class="group"><select id="sort">
     <option value="new">Newest first</option><option value="plow">Price: low to high</option>
     <option value="phigh">Price: high to low</option><option value="near">Nearest shop</option></select></div>
-  <div class="group"><input type="search" id="q" placeholder="Search (e.g. teak, Bauhaus)"></div>
+  <div class="group keep"><input type="search" id="q" placeholder="Search (e.g. teak, Bauhaus)"></div>
 </div></div>
 
 <main>
@@ -116,6 +125,7 @@
   <div id="notice"></div>
   <p class="count" id="count"></p>
   <div class="grid" id="grid"></div>
+  <div id="wanted"></div>
   <section class="shops">
     <h2>Shops</h2>
     <table><thead><tr><th>Shop</th><th>Country</th><th>Area</th><th>Items</th><th>Last check</th></tr></thead><tbody id="shopRows"></tbody></table>
@@ -130,13 +140,13 @@ document.getElementById("totop").onclick = () => window.scrollTo({ top: 0, behav
 
 const ZONES = ["Amsterdam", "Within 20 km", "Further"];
 const TYPES = ["Seating", "Tables & desks", "Storage", "Lighting", "Decor & art", "Other"];
-const VIEWS = [["new", "New"], ["drops", "Price drops"], ["sold", "Sold"], ["all", "All in stock"]];
+const VIEWS = [["new", "New"], ["drops", "Price drops"], ["sold", "Sold"], ["all", "All in stock"], ["wanted", "Wanted"]];
 const SINCE_DAYS = [1, 3, 7, 14, 30];
 // first day of the window: the latest check counts as day 1
 function sinceFor(n) { const d = new Date(D.generated + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (n - 1)); return d.toISOString().slice(0, 10); }
 const DEFAULTS = { view: "new", since: 7, countries: [], zones: ["Amsterdam", "Within 20 km"], types: TYPES.slice(), pmin: "", pmax: "", noprice: true, shop: "", sort: "new", q: "" };
 
-let D, shopById = {}, S = load();
+let D, W = null, shopById = {}, S = load();
 function load() {
   try { return Object.assign({}, DEFAULTS, JSON.parse(localStorage.getItem("vintageFilters") || "{}")); }
   catch (e) { return Object.assign({}, DEFAULTS); }
@@ -155,6 +165,8 @@ fetch("data.json?" + Date.now()).then(r => r.json()).then(data => {
   const anyNew = D.items.some(i => !i.baseline && i.status === "live");
   if (!anyNew && S.view === "new") S.view = "all";
   buildControls(); render(); renderShops();
+  // Wanted: written each day by the Wanted watcher (Claude scheduled task) from the Notion "Wanted" database.
+  fetch("wanted.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(w => { W = w; render(); }).catch(() => {});
 }).catch(() => { $("sub").textContent = "No data yet. The first weekly run creates it."; });
 
 function chips(el, values, key) {
@@ -232,10 +244,15 @@ function render() {
   VIEWS.forEach(([v, label]) => {
     const b = document.createElement("button");
     b.className = "tab" + (S.view === v ? " on" : "");
-    b.innerHTML = `${label}<span class="n">${applyFilters(viewItems(v)).length}</span>`;
+    if (v === "wanted" && !W) return;
+    b.innerHTML = `${label}<span class="n">${v === "wanted" ? wantedMatches().length : applyFilters(viewItems(v)).length}</span>`;
     b.onclick = () => { S.view = v; save(); render(); };
     $("tabs").appendChild(b);
   });
+  if (S.view === "wanted" && !W) S.view = "all";
+  document.body.classList.toggle("wanted", S.view === "wanted");
+  if (S.view === "wanted") { $("notice").innerHTML = ""; renderWanted(); return; }
+  $("wanted").innerHTML = "";
   $("sinceGroup").style.display = S.view === "all" ? "none" : "";
   renderCoverage();
 
@@ -273,6 +290,37 @@ function card(i) {
     <div class="body"><div class="title">${esc(i.title)}</div>
     <div class="meta">${esc(shop.name)} · ${esc(shop.town === "Unknown" ? "" : shop.town)}${shop.country && shop.country !== "Netherlands" ? (shop.town === "Unknown" ? "" : ", ") + esc(shop.country) : ""}${shop.zone === "Amsterdam" || shop.km == null ? "" : " · " + shop.km + " km"}${when} · ${esc(i.type)}</div>
     <div class="price">${price}</div></div></a>`;
+}
+
+// Wanted tab: long-term hunted pieces, one section per item, newest listing first.
+function wantedPass(m) {
+  const q = S.q.trim().toLowerCase();
+  return !q || (m.site + " " + m.price + " " + m.notes).toLowerCase().includes(q);
+}
+function wantedMatches() { return W ? W.items.flatMap(it => (it.matches || []).filter(wantedPass)) : []; }
+function renderWanted() {
+  const n = wantedMatches().length;
+  $("count").textContent = `${n} listing${n === 1 ? "" : "s"} for ${W.items.length} wanted pieces · updated ${fmtDate(W.generated)}`;
+  const items = W.items.slice().sort((a, b) => (b.matches || []).length - (a.matches || []).length || a.name.localeCompare(b.name));
+  $("wanted").innerHTML = items.map(it => {
+    const ms = (it.matches || []).filter(wantedPass).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    const head = /^https:\/\//.test(it.notion_url || "") ? `<a href="${esc(it.notion_url)}" target="_blank" rel="noopener">${esc(it.name)}</a>` : esc(it.name);
+    return `<section><h2>${head}</h2>
+      <details class="det"><summary>What I'm looking for</summary><p>${esc(it.details)}</p></details>
+      ${ms.length ? `<div class="grid">${ms.map(wantedCard).join("")}</div>` : `<p class="none">${(it.matches || []).length ? "Nothing matches this search." : "Nothing found yet."}</p>`}</section>`;
+  }).join("");
+}
+function wantedCard(m) {
+  const flag = (m.flag || "").toLowerCase();
+  const badge = /style/.test(flag) ? `<span class="badge style">Style only</span>` : /possible/.test(flag) ? `<span class="badge maybe">Possible</span>`
+    : m.date === W.generated ? `<span class="badge">New</span>` : "";
+  const img = /^https:\/\//.test(m.image || "") ? `<div class="img"><img src="${esc(m.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">${badge}</div>`
+    : `<div class="img none">${badge}No photo</div>`;
+  const href = /^https:\/\//.test(m.url || "") ? m.url : "#";
+  return `<a class="card" href="${esc(href)}" target="_blank" rel="noopener">${img}
+    <div class="body"><div class="title">${esc(m.notes)}</div>
+    <div class="meta">${esc(m.site)} · found ${esc(fmtDate(m.date))}</div>
+    <div class="price">${m.price ? esc(m.price) : `<span class="na">Price not shown</span>`}</div></div></a>`;
 }
 
 function shopState(s) {
