@@ -1,0 +1,1766 @@
+{
+  "generated": "2026-12-17",
+  "items": [
+    {
+      "name": "Amsterdamse School lamps (any type)",
+      "notion_url": "https://app.notion.com/p/43852df3489f810cae7cd4e6a993e9f9",
+      "details": "Any lamp in the Amsterdamse School (Amsterdam School) style, c. 1910s-1930s, Dutch: table, desk, floor, wall, pendant and ceiling lamps. Search terms: Amsterdamse School lamp, Amsterdamse School tafellamp, Amsterdamse School hanglamp, Amsterdamse School wandlamp, Amsterdamse School staande lamp, Amsterdamse School plafonnière, Amsterdam School lamp, Amsterdamer Schule Lampe, école d'Amsterdam lampe. Also search these maker names with 'lamp' (and Dutch 'lamp'/'tafellamp'): Conrad Fehn (incl. his copper fringed desk lamp), Piet Kramer, Louis Bogtman (batik wood lamps), Amsterdamsche Kunstsmederij, Jaap Gidding (painted glass shades), Hildo Krop, Winkelman & Van der Bijl, H. Steinpatz, Heres Veendam. Report every listing at any price, with type and maker if named. Mark it 'style only' if the seller just says 'Amsterdamse School style' without a maker or period. Skip modern reproductions. The Conrad Fehn steel ribbon lamp has its own row; don't repeat those matches here.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "Catawiki",
+          "price": "current bid €10, no reserve, about 4 days left",
+          "notes": "hanging lamp, glass and brass, 1920s, maker not named",
+          "flag": "no",
+          "url": "https://www.catawiki.com/en/l/107603935",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Catawiki",
+          "price": "auction open, bid not shown",
+          "notes": "ceiling lamp, brass frame and faceted glass, 1915-1939, 22 x 22 x 29 cm, maker not named",
+          "flag": "no",
+          "url": "https://www.catawiki.com/en/l/106742238",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Catawiki",
+          "price": "current bid €2, no reserve, about 10 days left",
+          "notes": "wall lamp, metal and silk, period not stated",
+          "flag": "style only",
+          "url": "https://www.catawiki.com/en/l/103288675-wall-lamp-metal-silk-amsterdamse-school",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Catawiki",
+          "price": "opens tomorrow, start €1",
+          "notes": "wall lamp, stained glass, period not stated",
+          "flag": "style only",
+          "url": "https://www.catawiki.com/en/l/103656560-wall-lamp-stained-amsterdamse-school",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Proantic",
+          "price": "€650",
+          "notes": "table lamp, Louis Bogtman, painted wood with batik, c.1920, good",
+          "flag": "no",
+          "url": "https://www.proantic.com/en/1563978-painted-wooden-lamp-with-batik-decoration-by-louis-bogtman-amsterdam-school-circa-1920-.html",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€296 (20% off)",
+          "notes": "table lamp, 1930s, elm, black bakelite shade; Amsterdam",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/art-deco-amsterdamse-school-table-lamp-1930s/id-f_41658402",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€2,250",
+          "notes": "table lamp, 1920s, walnut and macassar ebony, new shade; Amsterdam",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/art-deco-amsterdamse-school-table-lamp-1920s/id-f_43201432",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Piet Kramer, 1920s, macassar ebony ball base; Amsterdam",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/art-deco-amsterdamse-school-table-lamp-piet-kramer-1920s/id-f_45535412",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$5,150",
+          "notes": "table lamp, bronze, painted glass shade attributed to Jaap Gidding, 1920s; Antwerp",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/amsterdam-school-bronze-table-lamp-netherlands-1920s/id-f_23558332",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Louis Bogtman, 1920s; Everdingen NL",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/dutch-amsterdam-school-table-lamp-l-bogtman-1920s/id-f_40298422",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Louis Bogtman, batiked wood, c.1920; Brussels",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/louis-bogtman-batiked-wood-table-lamp-amsterdam-school-c-1920-netherlands/id-f_43812712",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Louis Bogtman, batiked oak, yellow-gold shade, 1925; The Hague",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/louis-bogtman-batiked-oak-table-lamp-yellow-gold-shade-netherlands-1925/id-f_21585592",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "batiked wooden lamp base, H. Steinpatz / Bogtman, 1925; Den Haag",
+          "flag": "no",
+          "url": "https://1stdibs.com/furniture/lighting/table-lamps/batikked-wooden-lamp-base-h-steinpatz-amsterdamse-school-1925-holland/id-f_36411662",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Winkelman & Van der Bijl, 1920s; Amsterdam",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/rare-art-deco-amsterdam-school-table-lamp-winkelman-van-der-bijl-1920s/id-f_8085573",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Napoleon Le Grand for 't Modelhuis, 1920s; Amsterdam",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/art-deco-amsterdamse-school-table-lamp-napoleon-le-grand-1920s/id-f_40873912",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, patinated brass, 1920s, maker not named",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/patinated-brass-art-deco-amsterdam-school-table-lamp-1920s/id-f_23308762",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, oak, 1920s, maker not named",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/oak-art-deco-amsterdam-school-table-lamp-1920s/id-f_23645652",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, wrought iron, Dutch Arts & Crafts, 1920s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/dutch-arts-crafts-amsterdam-school-wrought-iron-table-lamp-1920s/id-f_42288752",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Arts & Crafts, 1920-30, Holland",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/amsterdam-school-arts-crafts-table-lamp-1920-30-holland/id-f_25744942",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor lamp, period piece, maker not named",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/stehlampen/sch%C3%B6ne-stehlampe-aus-der-zeit-der-amsterdamse-school/id-f_47123782",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "standing lamp, Louis Bogtman, batik on wood, 1920s, h181 cm, new linen shade",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/31708023/amsterdam-school-standing-lamp-by-louis-bogtman-1920s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "InCollect",
+          "price": "price not shown",
+          "notes": "table lamp, metal cut-out, attributed to Winkelman & Van der Bijl, c.1915; ArtDecoCollection.com",
+          "flag": "no",
+          "url": "https://www.incollect.com/listings/furniture/lighting/winkelman-van-der-bijl-amsterdam-school-of-design-metal-cut-out-table-lamp-winkelman-van-der-bijl-824022",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Catawiki",
+          "price": "current bid €1, no reserve, about 9 days left",
+          "notes": "wall sconce, copper with fringed textile shade, 1920-1930, in the manner of Hendrik Methorst or Conrad Fehn, working; seller NL",
+          "flag": "possible",
+          "url": "https://www.catawiki.com/en/l/104088333-wall-lamp-copper-textile-amsterdam-school-sconce",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Catawiki",
+          "price": "no bids, start €1, estimate €280-350, about 9 days left",
+          "notes": "hanging lantern, stained glass, 1920-1930, rewired, maker not named; seller NL",
+          "flag": "possible",
+          "url": "https://www.catawiki.com/en/l/104534708-lantern-glass-metal-amsterdam-school",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Catawiki",
+          "price": "no bids, start €1, estimate €150-200",
+          "notes": "table lamp base, bronze, c.1920-1930, may lack wiring; private seller NL",
+          "flag": "possible",
+          "url": "https://www.catawiki.com/en/l/102955080-table-lamp-bronze-the-amsterdam-school",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Catawiki",
+          "price": "price not shown",
+          "notes": "chandelier, copper and metal, page did not load, unverified",
+          "flag": "possible",
+          "url": "https://www.catawiki.com/en/l/105431995-chandelier-metal-copper-amsterdam-school-lamp",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$2,967, offers accepted, shipping at checkout",
+          "notes": "table lamp or wall light, Amsterdamsche Kunstsmederij, design Jan Joustra, 1920s, wrought iron and stained glass, rewired; Amsterdam Modernism, Cruquius NL; probably same lamp as 1stDibs 48889252",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/35137946/art-deco-amsterdam-school-table-lamp-by-amsterdamsche-kunstsmederij-1920s",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/9403d4bf-0e04-4473-8206-cd7f20d7fc07/art-deco-amsterdam-school-table-lamp-by-amsterdamsche-kunstsmederij-1920s-7283?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Amsterdamsche Kunstsmederij, 1920s; probably same lamp as Chairish 35137946",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/art-deco-amsterdamse-school-table-lamp-amsterdamsche-kunstsmederij-1920s/id-f_48889252/",
+          "image": "https://a.1stdibscdn.com/art-deco-amsterdamse-school-table-lamp-by-amsterdamsche-kunstsmederij-1920s-for-sale/f_11412/f_488892521771586793882/f_48889252_1771586794461_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown, free shipping",
+          "notes": "floor lamp, oak, Heres Veendam (label under base), 1910-1920; Lisse NL",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/amsterdamse-school-oak-floor-lamp-heres-veendam-dutch-architectural-design/id-f_45012742/",
+          "image": "https://a.1stdibscdn.com/amsterdamse-school-oak-floor-lamp-by-heres-veendam-dutch-architectural-design-for-sale/f_23413/f_450127421747166997390/f_45012742_1747166998319_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor lamp, monumental oak with batik decoration, c.1920, maker not named; Lisse NL",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/monumental-amsterdamse-school-oak-floor-lamp-batik-decoration-circa-1920/id-f_48568762/",
+          "image": "https://a.1stdibscdn.com/monumental-amsterdamse-school-oak-floor-lamp-batik-decoration-circa-1920-for-sale/f_23413/f_485687621769708111245/f_48568762_1769708112261_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Piet Kramer, 1920s (second listing)",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/art-deco-amsterdamse-school-table-lamp-piet-kramer-1920s/id-f_47107132/",
+          "image": "https://a.1stdibscdn.com/art-deco-amsterdamse-school-table-lamp-by-piet-kramer-1920s-for-sale/f_11412/f_471071321760886092447/f_47107132_1760886092843_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "pair of hand-painted table lamps, H. Steinpatz, 1920s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/h-steinpatz-pair-of-hand-painted-amsterdamse-school-table-lamps-1920s/id-f_45688232/",
+          "image": "https://a.1stdibscdn.com/h-steinpatz-pair-of-hand-painted-amsterdamse-school-table-lamps-1920s-for-sale/f_99522/f_456882321751400374722/f_45688232_1751400375325_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "adjustable desk or piano lamp, wrought iron, c.1910s, maker not named",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/rare-adjustable-wrought-iron-desk-piano-lamp-amsterdamse-school-ca-1910s/id-f_45141592/",
+          "image": "https://a.1stdibscdn.com/rare-adjustable-wrought-iron-desk-or-piano-lamp-amsterdamse-school-ca-1910s-for-sale/f_23413/f_451415921748940806051/f_45141592_1748940807239_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "pendant lamp, A.D. Copier",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/art-deco-amsterdamse-school-pendant-lamp-ad-copier/id-f_39857492/",
+          "image": "https://a.1stdibscdn.com/art-deco-amsterdamse-school-pendant-lamp-by-ad-copier-for-sale/f_11412/f_398574921716494273072/f_39857492_1716494273477_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor lamp, Jan Joustra, 1920s, wrought iron and silk (one of two listings with this title)",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/1920s-art-deco-floor-lamp-jan-joustra-wrought-iron-silk/id-f_53314682/",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/f_11412/f_533146821795613768299/67e4cfc0-9de9-480c-8b64-f836c3f8436f/ALSK9604_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor lamp, Jan Joustra, 1920s, wrought iron and silk (second listing with this title)",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/1920s-art-deco-floor-lamp-jan-joustra-wrought-iron-silk/id-f_52390172/",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/f_11412/f_523901721791488101859/7fc1a67a-515b-4f57-b941-4c46eaa449fa/Tafel_art_nouveau_13569_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor lamp, Winkelman & Van der Bijl, 1920s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/dutch-art-deco-amsterdam-school-floor-lamp-winkelman-van-der-bijl-1920s/id-f_52818292/",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/f_80962/f_528182921793221454477/3ca1e0f7-ffd8-41cb-96b6-b733cdb03404/1_wink_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Winkelman & Van der Bijl, 1920s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/dutch-art-deco-amsterdam-school-table-lamp-winkelman-van-der-bijl-1920s/id-f_50169622/",
+          "image": "https://a.1stdibscdn.com/dutch-art-deco-amsterdam-school-table-lamps-by-winkelman-van-der-bijl-1920s-for-sale/f_80962/f_501696221779199046289/f_50169622_1779199046429_bg_processed.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "'Jellyfish' pendant lamp, 1920s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/unique-dutch-art-deco-amsterdam-school-jellyfish-pendant-lamp-1920s/id-f_52515602/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "hanging lantern, stained glass, De Nieuwe Honsel, 1920s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/dutch-art-deco-amsterdam-school-stained-glass-lantern-de-nieuwe-honsel-1920s/id-f_52581752/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "wall sconce, stained glass, 1920s, maker not named",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/dutch-art-deco-amsterdam-school-stained-glass-wall-sconce-1920s/id-f_52872302/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "ceiling lamp, brass and art glass, 1920s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/flush-mount-ceiling-lights/art-deco-period-ceiling-lamp-amsterdam-school-brass-art-glass-1920s/id-f_42471602/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "pendant lamp, painted glass, De Nieuwe Honsel, 1930s",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/de-nieuwe-honsel-art-deco-amsterdam-school-painted-glass-pendant-lamp-1930s/id-f_45529032/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "hexagonal hallway pendant, painted glass, Holland, maker not named",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/amsterdam-school-hexagonal-art-deco-hallway-lamp-painted-glass-holland/id-f_50238632/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, Metz & Co., c.1920; Oosterbeek NL",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/amsterdam-school-original-table-lamp/id-f_5447133",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/3663232/f_54471331474307695220/6_9_16_930_org_master.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "table lamp, copper and silk; seen in search only, unverified",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/tischlampen/amsterdamse-school-table-lamp-in-copper-and-silk/id-f_44852782",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "chandelier, stained glass, Holland; seen in search only, unverified",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/amsterdamse-school-art-deco-stained-glass-chandelier-holland/id-f_37841662",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "chandelier, De Nieuwe Honsel; seen in search only, unverified",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/art-deco-chandelier-amsterdam-school-nieuwe-honsel/id-f_37864532",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "InCollect",
+          "price": "$950, offers accepted",
+          "notes": "table lamp, birch with carved foliate decoration, 1920s, new shade and wiring; Kabinet Hubert, Hoorn NL",
+          "flag": "no",
+          "url": "https://www.incollect.com/listings/furniture/lighting/amsterdam-school-table-lamp-with-carved-foliate-decoration-netherlands-1920s-851834",
+          "image": "https://cdn.incollect.com/sites/default/files/medium/Amsterdam-School-Table-Lamp-with-Carved-Foliate-Decoration-Netherlands-1920s-851834-4523554.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "InCollect",
+          "price": "price on request",
+          "notes": "pendant lamp L245, De Nieuwe Honsel, attributed to Jaap Gidding, c.1926, painted leaded glass; Laseur Antique, Amsterdam",
+          "flag": "no",
+          "url": "https://www.incollect.com/node/887647",
+          "image": "https://cdn.incollect.com/sites/default/files/medium/-De-Nieuwe-Honsel-De-Nieuwe-Honsel-L245-Pendant-Lamp-Jaap-Gidding-circa-1926-887647-4820223.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "InCollect",
+          "price": "price on request",
+          "notes": "pendant lamp, c.1915, black lacquered multiplex with amber glass, maker not named; Meerssen NL",
+          "flag": "possible",
+          "url": "https://incollect.com/listings/furniture/lighting/amsterdam-school-pendant-lamp-536735",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "name": "'H-259' side table, Jindřich Halabala for UP Závody (Czech, 1940s)",
+      "notion_url": "https://app.notion.com/p/43852df3489f819f99fad7fa5ffcd08f",
+      "details": "Art Deco side table: rounded-square top with a dark glass/black top panel set in a walnut-veneer apron, four curved bentwood 'spider' legs. Czech, 1930s-40s. Search terms: Halabala H-259, Halabala spider table, Halabala side table, UP Závody table, Halabala stolek, Halabala Beistelltisch, Halabala table d'appoint. Same model, any price; also report the H-259 with a wooden top, marked 'wood top'. Reference: VNTG https://www.vntg.com/376465/art-deco-h-259-table-by-j-halabala-for-up-z%C3%A1vody-czech-1940s/ (Galerie22, Czech Republic, €572). Exclude that listing.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "Whoppah",
+          "price": "€500",
+          "notes": "wood top; Belgian pro seller, Meulebeke",
+          "flag": "no",
+          "url": "https://www.whoppah.com/products/art-deco-model-259-spider-table-by-jindrich-halabala-for-up-zavody-1930s-XZ5ZUDRW88SC",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Whoppah",
+          "price": "€350 (reduced from €840)",
+          "notes": "wood top",
+          "flag": "no",
+          "url": "https://www.whoppah.com/products/vintage-spider-coffee-table-by-jindrich-halabala-czechoslovakia-1930-N3LI5PWUYQFS",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Whoppah",
+          "price": "€525 (offers from €472.50)",
+          "notes": "wood top; oak with walnut veneer top, refinished",
+          "flag": "no",
+          "url": "https://whoppah.com/products/vintage-spider-coffee-table-in-oakwood-and-walnut-by-jindrich-halabala-czechoslovakia-1930-GFUH2L0JPCDM",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Whoppah",
+          "price": "€600 (offers from €420)",
+          "notes": "wood top; oak veneer top",
+          "flag": "no",
+          "url": "https://whoppah.com/products/h-259-coffee-table-designed-by-j-halabala-zavody-brno-czechoslovakia-1960s-PT8ZFSQBXT6Z",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Whoppah",
+          "price": "€500 (offers from €450)",
+          "notes": "wood top; likely same table as Design Market 305927",
+          "flag": "no",
+          "url": "https://whoppah.com/products/vintage-table-model-h-259-by-jindrich-halabala-for-up-zavody-czechoslovakia-1940-F0V3B8LYVCCL",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Design Market",
+          "price": "€500",
+          "notes": "wood top; good original condition, top restored, ships from France",
+          "flag": "no",
+          "url": "https://www.design-mkt.com/en/305927-vintage-table-model-h-259-by-jindrich-halabala-for-up-zavody-czechoslovakia-1940.html",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Design Market",
+          "price": "€320",
+          "notes": "wood top; walnut, signs of age, ships from Czechia",
+          "flag": "no",
+          "url": "https://www.design-mkt.com/154193-vintage-walnut-spider-table-by-jindrich-halabala-czechoslovakia-1950s.html",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Selency",
+          "price": "€590",
+          "notes": "wood top; oak, 65x65x65",
+          "flag": "no",
+          "url": "https://www.selency.nl/p/3B9A8T41/vintage-h-259-coffee-table-by-jindrich-halabala-for-up-zavody-1950s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Selency",
+          "price": "price not shown",
+          "notes": "listed as black, veneered top",
+          "flag": "possible",
+          "url": "https://www.selency.nl/p/SQRY8584/contact",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Yestersen",
+          "price": "PLN 3,950",
+          "notes": "wood top; brown, 1940s, negotiable",
+          "flag": "no",
+          "url": "https://www.yestersen.com/en/p/side-table-spider-h-259-brown-wood-by-j-halabala-czechoslovakia-1940s-6897",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Yestersen",
+          "price": "PLN 2,490",
+          "notes": "wood top; beech and oak, 1960s, negotiable",
+          "flag": "no",
+          "url": "https://www.yestersen.com/en/p/coffee-table-h-259-brown-beech-oak-by-j-halabala-up-zavody-czech-republic-1960s-29195",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Merchant & Found (UK)",
+          "price": "$554.17 as shown",
+          "notes": "wood top; light walnut, serviced, exceptional condition",
+          "flag": "no",
+          "url": "https://merchantandfound.com/nl/product/1950s-spider-side-table-by-jindrich-halabala",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€681.67 (35% off)",
+          "notes": "wood top; Collected by Schwung, US",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/beistelltische/h259-spinnentisch-von-jindrich-halabala/id-f_35138872",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$850 each",
+          "notes": "wood top; Waalwijk NL seller",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/tables/side-tables/jindrich-halabala-spider-side-tables/id-f_37078022",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "black top (replacement), oak frame, walnut legs; check whether glass",
+          "flag": "possible",
+          "url": "https://www.chairish.com/product/8152478/spider-table-attributed-to-jindrich-halabala-for-up-zavody-czechoslovakia-1940s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "approx. $949",
+          "notes": "wood top; oak, refinished in shellac; Prague CZ",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/spider-table-h-259-oak-jindrich-halabala-1950s-czechoslovakia/id-f_10199211",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "approx. $1,537",
+          "notes": "wood top; walnut, fully renovated; Prague CZ",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/fully-renovated-spider-table-h-259-jindrich-halabala-1930-s/id-f_41837762",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€600 incl. VAT",
+          "notes": "wood top; 65 x 65 x 65 cm",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/couch-und-cocktailtische/spider-tisch-h-259-jindich-halabala/id-f_21379892",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€513 incl. VAT",
+          "notes": "wood top; Art Deco H 259, Prague seller",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/couch-und-cocktailtische/jindrich-halabala-art-deco-couchtisch-modell-h-259/id-f_8940803",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€1,087.50 incl. VAT",
+          "notes": "wood top; mahogany and beech, 1960s; Prague CZ",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/esstische/spider-couchtisch-h-259-jind%C5%99ich-halabala-up-z%C3%A1vody-1960er-jahre/id-f_43717542",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Catawiki",
+          "price": "no bids, start €1, reserve not met, estimate €1,700-1,900 for set, about 8 days left",
+          "notes": "wood top; sold as set with 2 armchairs, table round 70 cm walnut veneer; seller HU",
+          "flag": "possible",
+          "url": "https://www.catawiki.com/en/l/99655747-art-deco-armchairs-bistro-dining-table-h-259-salon-armchair-table-by-jindrich-halabala-walnut-beech-veneer-restored-pieces",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Selency",
+          "price": "€390 (reduced from €450), shipping at checkout",
+          "notes": "wood top; H-259 spider, 1930, beech legs, veneered top, excellent; in stock",
+          "flag": "no",
+          "url": "https://www.selency.nl/p/H6UXYRVY/contact",
+          "image": "https://images.selency.com/de0867fa-f1e9-4732-828b-7e7854a9dbcf/table-spider-h-259-jindrich-halabala-1930-1?width=1200&height=630&func=fit&bg_colour=ffffff"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$626 + shipping at checkout",
+          "notes": "wood top; walnut, 1950s, good, some imperfections; ships from Kraslice CZ, offers accepted",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/36691709/spider-side-table-by-jindrich-halabala-1950s",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/efee2aae-77f7-437f-9c48-adb2b9dfbd8d/spider-side-table-by-jindrich-halabala-1950s-1332?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; walnut, 1930s, professionally refinished, very good",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/tables/side-tables/art-deco-spider-table-designed-jhalabala-czechoslovakia-1930s/id-f_43014752",
+          "image": "https://a.1stdibscdn.com/art-deco-spider-table-designed-by-jhalabala-czechoslovakia-1930s-for-sale/f_48681/f_430147521735998570727/f_43014752_1735998570887_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; model 259 for UP Závody, original ash-coloured finish, good; Prague",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/tables/tables-dappoint/table-araign%C3%A9e-art-d%C3%A9co-mod%C3%A8le-259-par-jindrich-halabala-pour-up-z%C3%A1vody/id-f_43033072",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/f_24563/f_98536131518538029149/8138713_master.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; walnut and beech, 1940s, good, slight wear; seller has 12+ in stock",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/tables/tables-basses/table-araign%C3%A9e-art-d%C3%A9co-en-noyer-par-jind%C5%99ich-halabala-ann%C3%A9es-1940-tch%C3%A9coslovaquie/id-f_45261282",
+          "image": "https://a.1stdibscdn.com/art-deco-spider-table-in-walnut-by-jindrich-halabala-1940s-czechoslovakia-1940-for-sale/f_36963/f_452612821748678387303/f_45261282_1748678387498_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; walnut top, beech legs, refinished, good",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/tables/tables-dappoint/jindrich-halabala-spider-side-table/id-f_24126382",
+          "image": "https://a.1stdibscdn.com/jindrich-halabala-spider-side-table-for-sale/1121189/f_241263821623483699057/24126382_master.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; rounded square top, good, signs of use; more in stock",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/tables/tables-dappoint/table-dappoint-spider-de-jindrich-halabala/id-f_37946642",
+          "image": "https://a.1stdibscdn.com/jindrich-halabala-spider-side-table-for-sale/f_9331/f_379466421705660695530/f_37946642_1705660695933_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; walnut, 1950s, solid top board, good/very good",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/walnut-spider-table-h-259-jindrich-halabala-1950s-czechoslovakia/id-f_27212032",
+          "image": "https://a.1stdibscdn.com/walnut-spider-table-h-259-by-jindrich-halabala-1950s-czechoslovakia-for-sale/f_33183/f_272120321643890505552/f_27212032_1643890505818_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; beech bentwood, relacquered, excellent with minor damage",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/couch-und-cocktailtische/art-d%C3%A9co-couchtisch-spider-von-jind%C5%99ich-halabala/id-f_42541752",
+          "image": "https://a.1stdibscdn.com/art-deco-coffee-table-spider-by-jindrich-halabala-for-sale/f_64442/f_425417521733069557218/f_42541752_1733069558076_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; 1950s, good original condition, minor structural damage",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/tables/side-tables/20th-century-spider-coffee-table-jindrich-halabala/id-f_8933863/",
+          "image": "https://a.1stdibscdn.com/spider-table-by-jindrich-halabala-1950s-for-sale/1121189/f_139043921551939531181/13904392_master.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; beech and walnut, unrestored, several available; old listing",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/tables/side-tables/side-table-h259-jindrich-halabala/id-f_2581812",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/11742/27_15/org_a2a0f7c16f3bf51971804c202d/a2a0f7c16f3bf51971804c202d2d6121_l.jpeg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wood top; excellent; old listing, may be stale",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/tables/side-tables/sidetable-h-259-jindrich-halabala/id-f_3249332/",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/1722654/f_3249332/Halabala1_org_l.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Galerie22",
+          "price": "€371",
+          "notes": "wood top; 'Pavouk' table, oak veneer top, beech legs, restored; status not stated, may be the excluded VNTG table",
+          "flag": "possible",
+          "url": "https://www.galerie22.cz/en/artdeco-funkcionalismus/3793:pavouk-table",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Galerie22",
+          "price": "€371",
+          "notes": "wood top; 'Pavouk' table, oak veneer top, beech legs, restored; status not stated, may be the excluded VNTG table",
+          "flag": "possible",
+          "url": "https://galerie22.cz/en/new-bauhaus/3689:pavouk-table",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Whoppah",
+          "price": "price not shown",
+          "notes": "wood top; walnut H259, 1950; page could not be opened, unverified",
+          "flag": "possible",
+          "url": "https://www.whoppah.com/products/vintage-spider-table-h259-in-walnut-by-jindrich-halabala-czechoslovakia-1950-I6TJT6K9IOBP",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Whoppah",
+          "price": "price not shown",
+          "notes": "wood top; walnut H-259, 1950s; page could not be opened, unverified",
+          "flag": "possible",
+          "url": "https://www.whoppah.com/products/vintage-walnut-spider-side-table-h-259-by-jindrich-halabala-czechoslovakia-1950s-WJ8WHFPD3DTI",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "name": "'Spiral' wall light sculpture (Italy, 1970s)",
+      "notion_url": "https://app.notion.com/p/43852df3489f81129910c6468dd58ad1",
+      "details": "Designer and maker unknown. Square flat silver/metal-leaf panel about 55 x 55 x 7 cm with a cut-out concentric spiral, backlit so warm light glows around the spiral and edges. Italy 1970s. Search descriptively: spiral wall light 1970s, spirale applique metallo, Italian spiral light sculpture, lampada parete spirale, wandlamp spiraal. Match only if it is a square panel with a cut spiral. Reference: VNTG https://www.vntg.com/384828/light-sculpture-spiral-italy-1970s/ (Vintage Hoarder, Netherlands, sold).",
+      "max_price": null,
+      "matches": []
+    },
+    {
+      "name": "Steel ribbon table lamp with goatskin cone shade, Conrad Fehn (Amsterdamse School)",
+      "notion_url": "https://app.notion.com/p/43852df3489f812e8534d050b56e7027",
+      "details": "Attributed to Conrad Fehn, Amsterdamse School style (per a second VNTG listing). Table lamp: base is a single band of hammered/brushed steel or wrought iron bent into a loop on the table and rising into a tall curved upright, with crimped metal tabs along it; small conical shade in goatskin/parchment with a black cap, hung near the top. Search terms: Conrad Fehn lamp, Conrad Fehn lamp Amsterdamse School, Conrad Fehn tafellamp, goatskin table lamp 1950s, parchment cone lamp steel band, wrought iron ribbon lamp, lampe peau de chèvre fer forgé, Ziegenleder Tischlampe Schmiedeeisen. Also report other Conrad Fehn lamps, marked 'other model'. Match only if the listing shows this bent-band base with a cone shade (or is a named Conrad Fehn lamp). References: VNTG https://www.vntg.com/317758/mid-century-table-lamp-in-goatskin-and-wrought-iron-1950s/ (Ornamentum, Netherlands, €2,350) and VNTG https://www.vntg.com/260055/conrad-fehn-amsterdamse-school-lamp/ (66 Elements, Netherlands, sold). Exclude both listings.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown (InCollect lists $2,950)",
+          "notes": "goatskin and wrought iron table lamp, Congo 1950s, Meer BE; title matches the excluded Ornamentum VNTG listing, likely the same lamp, check photos",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/rare-mid-century-table-lamp-goatskin-wrought-iron-1950s/id-f_44285352",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "InCollect",
+          "price": "$2,950",
+          "notes": "same lamp as the 1stDibs listing above",
+          "flag": "possible",
+          "url": "https://www.incollect.com/node/834639",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Drew Pritchard (UK)",
+          "price": "£1,600",
+          "notes": "other model; Conrad Fehn fringed copper desk lamp c.1925, untouched surface",
+          "flag": "no",
+          "url": "https://www.drewpritchard.co.uk/products/metal-fringed-lamp",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€4,500 incl. VAT",
+          "notes": "other model; rare one-off copper and fringe desk lamp, 1920s; Everdingen NL",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/amsterdam-school-copper-fringe-desk-lamp-conrad-fehn-1920s/id-f_46309622/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€6,500 incl. VAT",
+          "notes": "other model; signed fringed copper desk lamp, 1920s, stamped CONRAD FEHN / HAARLEM, book included; Everdingen NL",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/dutch-art-deco-amsterdam-school-fringed-copper-desk-lamp-conrad-fehn-1920s/id-f_40722312/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "other model; beaten copper piano/table lamp, 1920s; Verviers BE",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/arts-crafts-beaten-copper-piano-table-lamp-conrad-fehn-handmade-1920s/id-f_50054222/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "approx. €2,071",
+          "notes": "other model; fringed copper desk lamp c.1925, Tetbury GB, likely the same lamp as the Drew Pritchard listing",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/tischlampen/conrad-fehn-tischlampe/id-f_40598462",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "$1,354, offers accepted",
+          "notes": "other model; copper table lamp attributed to Conrad Fehn, c.1915-20; Dagrotterdam, Den Bommel NL",
+          "flag": "possible",
+          "url": "https://www.chairish.com/product/3891621/antique-amsterdam-school-table-lamp",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$3,160, offers accepted, shipping at checkout",
+          "notes": "goatskin and wrought iron table lamp, Congo 1950s, 33x27x17 cm, very good; Ornamentum, Minderhout BE; same lamp as 1stDibs 44285352, likely the excluded VNTG lamp",
+          "flag": "possible",
+          "url": "https://www.chairish.com/product/25632143/mid-century-table-lamp-in-goatskin-and-wrought-iron-1950s",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/3f1d216f-1aa5-4b8f-ace5-7b189007cea5/mid-century-table-lamp-in-goatskin-and-wrought-iron-1950s-8380?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Selency",
+          "price": "€2,303, shipping at checkout",
+          "notes": "goat leather and wrought iron table lamp, 1950s, H33 cm, offers accepted; same Ornamentum lamp as 1stDibs 44285352",
+          "flag": "possible",
+          "url": "https://www.selency.nl/p/J8V71J86/mid-century-table-lamp-in-goat-leather-and-wrought-iron-1950s",
+          "image": "https://images.selency.com/eff5e579-d249-4505-b0f1-23f32fd724f1/mid-century-table-lamp-in-goat-leather-and-wrought-iron-1950s?width=1200&height=630&func=fit&bg_colour=ffffff"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "wrought iron table lamp with shade, c.1925, 38 cm, rewired UK, no designer named; same seller as Fehn 40598462, shade shape not confirmed",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/amsterdam-school-table-lamp/id-f_40598492",
+          "image": "https://a.1stdibscdn.com/amsterdam-school-table-lamp-for-sale/f_57442/f_405984921720792896261/f_40598492_1720792896723_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "InCollect",
+          "price": "price on request, offers accepted",
+          "notes": "other model; Conrad Fehn pendant lamp c.1918, wrought iron two-tier frame, pleated fabric shade, 133 cm, good",
+          "flag": "no",
+          "url": "https://incollect.com/listings/furniture/lighting/conrad-fehn-amsterdamse-school-pendant-lamp-by-conrad-fehn-436478",
+          "image": "https://cdn.incollect.com/sites/default/files/medium/Conrad-Fehn-Amsterdamse-School-Pendant-lamp-by-Conrad-Fehn-436478-1824173.jpg"
+        }
+      ]
+    },
+    {
+      "name": "'Lampampe' table lamp, Ingo Maurer",
+      "notion_url": "https://app.notion.com/p/43852df3489f814c811ae486bfa3211b",
+      "details": "Table lamp with a crumpled paper/Japanese-paper base and a wide conical paper shade, 1970s-80s. Search terms: Ingo Maurer Lampampe, Lampampe Design M, Ingo Maurer paper table lamp. Same model, any price. Reference: VNTG https://www.vntg.com/364962/ingo-maurer-lampampe-table-lamp-germany-1980/ (Another September, UK, €1,909). Exclude that listing.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "Vinterior",
+          "price": "£1,950 (UK delivery from £50)",
+          "notes": "used, early edition in light beige paper, minor marks, EU plug; London seller, may be the same lamp as the excluded Another September listing",
+          "flag": "no",
+          "url": "https://www.vinterior.co/lighting/table-lamps/ingo-maurer-lampampe-table-lamp-germany-1980-sku44447569",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€3,451.90",
+          "notes": "1980s, London seller",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/tischlampen/lampampe-von-ingo-maurer-deutschland-1980er-jahre/id-f_44306862",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "vintage, US seller",
+          "flag": "no",
+          "url": "https://1stdibs.com/furniture/lighting/table-lamps/lampampe-table-lamp-ingo-maurer/id-f_13934702",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "1980s, good condition, some imperfections",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/26072271/lampampe-lamp-by-ingo-maurer-1980s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "c.1980, good, very minor tear in shade, H 75 x dia 75 cm; old listing ID, may be stale",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/lampampe-table-lamp-ingo-maurer/id-f_1347728",
+          "image": "https://a.1stdibscdn.com/archivesE/upload/8904/46_14/1347728/1347728-1.jpeg"
+        }
+      ]
+    },
+    {
+      "name": "'Teli' hanging lamp, Achille & Pier Giacomo Castiglioni for Flos (1973)",
+      "notion_url": "https://app.notion.com/p/43852df3489f81ca8c5af46af8e0c13c",
+      "details": "Pendant made of white fabric panels hung from thin rods with dark end caps, open square lantern shape. About 62 x 40 x 40 cm. Search terms: Teli Flos, Teli Castiglioni, Castiglioni hanging lamp fabric, Teli sospensione. Same model, any price. Reference: VNTG https://www.vntg.com/380612/teli-hanging-lamp-by-achille-and-pier-giacomo-castiglioni-for-flos-1973/ (PAJ Gallery, Belgium, €5,700). Exclude that listing.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$5,849.76",
+          "notes": "KD51/R, original Flos label, Argelato IT",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/lampe-suspendue-teli-par-achille-et-pier-giacomo-castiglioni-flos-italie/id-f_37540482",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$4,638.40 (list $5,292.83)",
+          "notes": "Flos, platinum seller",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/lampada-a-sospensione-teli-di-achille-e-pier-giacomo-castiglioni-flos-italia/id-f_39326662",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "approx. $7,720-7,800 list",
+          "notes": "Flos",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/lampe-suspendue-teli-dachille-pier-giacomo-castiglioni-pour-flos/id-f_38543592",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€7,143.54",
+          "notes": "KD51/R, 1970s, London seller",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/achille-castiglioni-teli-kd51-r-luce-flos-italia-1970s/id-f_41491912",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$8,307",
+          "notes": "first edition, 1970s, Milano",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/1st-ed-teli-ceiling-lamp-designed-by-achille-castiglioni-for-flos-italy-1970s/id-f_45453832",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "1970s, 65x40x40 cm",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/lampada-a-sospensione-teli-di-achille-and-pier-giacomo-castiglioni-per-flos/id-f_44826142",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€5,856",
+          "notes": "Teli 374 variant with square base, 1980s",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/lampadario-italiano-teli-374-di-achille-and-pier-giacomo-castiglioni-per-flos-anni-80/id-f_40674902",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$5,631.27 (list $7,188.86)",
+          "notes": "listed as Teli 347 pendants, 1970",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/teli-347-pendenti-di-achille-e-piergiacomo-castiglioni-per-flos-italia-1970/id-f_39970872",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "Teli 374 variant, 1970s-80s",
+          "flag": "possible",
+          "url": "https://www.chairish.com/product/31375919/teli-374-lamp-by-achille-castiglioni-for-flos-italy-1970s-1980s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "1970s, fair, fabric has tears/unravelling, rewired for US; Los Angeles",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/teli-pendant-achille-pier-giacomo-castiglioni-flos/id-f_34773142/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "c.1970, excellent, listed 140 cm high incl. suspension; Tours FR",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/teli-pendant-lamp-achille-pier-giacomo-castiglioni/id-f_28417022/",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "rewired, fabric restored, slight fading, fair; 1 available; Los Angeles",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/ciondolo-teli-di-achille-e-pier-giacomo-castiglioni-per-flos/id-f_39753842",
+          "image": "https://a.1stdibscdn.com/teli-pendant-by-achille-and-pier-giacomo-castiglioni-for-flos-for-sale/f_7947/f_397538421719508073930/f_39753842_1719508075125_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Deesup",
+          "price": "€4,000 (reduced from €5,000)",
+          "notes": "Teli 374, 1970s-80s, good, minor signs of use; private seller; check it is not the excluded PAJ Gallery lamp",
+          "flag": "possible",
+          "url": "https://www.deesup.com/en/shop/teli-374-hanglamp-van-achille-castiglioni-jaren-7080-flos-381671",
+          "image": "https://storage.googleapis.com/deesup_vendure_prod/preview/e4/600x600-marketplace-2026-02-16t141905.893__preview.png"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "Teli 374, 1970s-80s, good, wear from age; Milan",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/teli-374-lamp-achille-castiglioni-floss-70s-80s/id-f_39194412/",
+          "image": "https://a.1stdibscdn.com/lampada-teli-374-di-achille-castiglioni-per-floss-anni-70-80-for-sale/f_17212/f_391944121712648014246/f_39194412_1712648014571_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "good, wear from age; Argelato IT",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/kronleuchter-und-h%C3%A4ngelampen/teli-pendelleuchte-von-achille-und-pier-giacomo-castiglioni-flos-italien/id-f_41198892",
+          "image": "https://a.1stdibscdn.com/teli-pendant-lamp-by-achille-and-pier-giacomo-castiglioni-flos-italy-for-sale/f_73422/f_411988921724566866311/f_41198892_1724566866619_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "good, wear from age; Argelato IT, same seller as 41198892",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/lampe-suspendue-teli-par-achille-et-pier-giacomo-castiglioni-flos-italie/id-f_44307132",
+          "image": "https://a.1stdibscdn.com/teli-pendant-lamp-by-achille-and-pier-giacomo-castiglioni-flos-italy-for-sale/f_73422/f_443071321743426934102/f_44307132_1743426934399_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "good, wear from age; Tours FR",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/lampada-a-sospensione-teli-di-achille-and-pier-giacomo-castiglioni-per-flos/id-f_36955392",
+          "image": "https://a.1stdibscdn.com/teli-pendant-light-by-achille-pier-giacomo-castiglioni-for-flos-for-sale/1121189/f_369553921699423957368/36955392_datamatics.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "good, wear from age; Tours FR, same seller as 36955392",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/teli-pendant-lamp-achille-pier-giacomo-castiglioni/id-f_33861872",
+          "image": "https://a.1stdibscdn.com/teli-pendant-lamp-by-achille-and-pier-giacomo-castiglioni-for-sale/1121189/f_338618721684498754860/33861872_datamatics.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "1970s, very good per description; Milan",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/lampada-da-soffitto-teli-disegnata-da-achille-castiglioni-per-flos-italia-anni-70/id-f_38823142",
+          "image": "https://a.1stdibscdn.com/teli-ceiling-lamp-designed-by-achille-castiglioni-for-flos-italy-1970s-for-sale/f_87672/f_388231421710318265991/f_38823142_1710318266966_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "Teli 374, 1980s, fair, fabric aged, metal oxidised; Milan",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/lampadario-italiano-teli-374-di-achille-and-pier-giacomo-castiglioni-per-flos-anni-80/id-f_40821752",
+          "image": "https://a.1stdibscdn.com/italian-chandelier-teli-374-by-achille-pier-giacomo-castiglioni-for-flos-1980s-for-sale/f_48602/f_408217521722078384238/f_40821752_1722078384874_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "rewired, fabric restored, slight fading, good; Los Angeles, same seller as 39753842",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/ciondolo-teli-di-achille-e-pier-giacomo-castiglioni-per-flos/id-f_46698692",
+          "image": "https://a.1stdibscdn.com/teli-pendant-by-achille-and-pier-giacomo-castiglioni-for-flos-for-sale/1121189/f_466986921758360293640/46698692_datamatics.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "pair of Teli pendants sold together, excellent; Piacenza IT",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/coppia-di-pendenti-teli-347-di-achille-e-piergacomo-castiglioni-per-flos/id-f_39641722",
+          "image": "https://a.1stdibscdn.com/pair-of-teli-347-pendants-by-achille-e-piergacomo-castiglioni-for-flos-for-sale/1121189/f_396417221716015997567/39641722_datamatics.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "InCollect",
+          "price": "price on request",
+          "notes": "good, wiring checked; Bloomberry, Meerssen NL",
+          "flag": "possible",
+          "url": "https://www.incollect.com/listings/furniture/lighting/achille-pier-giacomo-castiglioni-teli-pendant-lamp-by-achille-and-pier-giacomo-castiglioni-808911",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "name": "Max Sauze lamps (any model)",
+      "notion_url": "https://app.notion.com/p/43852df3489f81d0952aeac8b614123b",
+      "details": "Any lamp by French designer Max Sauze, 1970s, usually aluminium (pendants, table and floor lamps, e.g. 'Mars' pendant, 'Uranus' table lamp for Atrow, Isocele, Sauze Satellite). Search terms: Max Sauze, Sauze lampe, Max Sauze Atrow, Max Sauze aluminium. Report every listing at any price, with model name. Reference VNTG listings on her wish list: 'Mars' pendant (€575) and 'Uranus' table lamp for Atrow (€375); exclude those two.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€1,400",
+          "notes": "aluminium table lamp c.1970, H 90 cm, Brussels",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/max-sauze-aluminium-table-lamp-circa-1970/id-f_18513342",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€488.41",
+          "notes": "aluminium ceiling light, Design/One, 1970s-80s, excellent",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/max-sauze-designer-fran%C3%A7ais-plafonnier-en-aluminium-from-industrial-design-one/id-f_41278832",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "aluminium pendant, 1980s, 33x32 cm",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/max-sauze-designer-fran%C3%A7ais-suspension-en-aluminium-ann%C3%A9es-1980/id-f_28441472",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€1,836.08",
+          "notes": "Cassiope pendant, aluminium sheets on frame",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/pendentif-sculptural-fran%C3%A7ais-du-milieu-du-si%C3%A8cle-dernier-en-aluminium-par-max-sauze-ann%C3%A9es-1960/id-f_44011432",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$1,746.07",
+          "notes": "Cassiopeia table lamp, 1970",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-de-table-cassiopeia-en-t%C3%B4le-daluminium-par-max-sauze-1970/id-f_42342382",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$1,600 per pair",
+          "notes": "pair of bedside lamps, 1970s, New York",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/paire-de-lampes-de-chevet-par-max-sauze-france-1970/id-f_15031022",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "$963.35 (20% off)",
+          "notes": "Cubist floor lamp, 1960s, Oud-Turnhout BE",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/cubist-design-floor-lamp-table-max-sauze-france-1960s/id-f_36522042",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price unclear",
+          "notes": "metal table lamp, model not named",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-max-sauze/id-f_41395622",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "Uranus table lamp c.1970, Villeurbanne FR (not the excluded VNTG listing)",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-de-table-uranus-de-max-sauze-ann%C3%A9es-1970/id-f_38362502",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "'No Noze' table lamp c.1970",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-de-table-model-no-noze-par-max-sauze-circa-1970/id-f_47905532",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Proantic",
+          "price": "€270",
+          "notes": "brushed aluminium table lamp, model not named, original wiring, very good",
+          "flag": "no",
+          "url": "https://www.proantic.com/en/1302144-vintage-lamp-60s-70s-max-sauze-space-age.html",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Proantic",
+          "price": "€170",
+          "notes": "Uranus table lamp, very clean, electrics to check",
+          "flag": "no",
+          "url": "https://www.proantic.com/en/1079040-aluminum-lamp-by-max-sauze-design-1960-70.html",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Proantic",
+          "price": "€460",
+          "notes": "Sirius table lamp, 1970s, good",
+          "flag": "no",
+          "url": "https://www.proantic.com/en/1487413-max-sauze-vintage-table-lamp.html",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "Atlas lamp, 1975, original label",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/37264797/atlas-lamp-by-max-sauze-france-1975",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "Uranus table lamp, 1970s",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/37265190/uranus-table-lamp-by-max-sauze-france-1970s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "Sirius lamp, small marks",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/6984256/sirius-lamp-by-max-sauze-1970s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "table lamp c.1970, model not named",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/27981114/mid-century-modern-table-lamp-by-max-suaze-1970",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Catawiki",
+          "price": "current bid €250, reserve not met, estimate €380-450, about 2 days left",
+          "notes": "'Uranus' table lamp for Atrow, good; private seller NL",
+          "flag": "no",
+          "url": "https://www.catawiki.com/en/l/99582285-atrow-max-sauze-table-lamp-uranus-aluminium-max-sauze-uranus-lamp",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Selency",
+          "price": "€1,000",
+          "notes": "'Sirius' table lamp c.1970, 22 x 17 cm, small marks; seller FR",
+          "flag": "no",
+          "url": "https://www.selency.nl/p/J382B3XE/contact",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "'Uranus' desk lamp c.1970, rewired, Villeurbanne FR; may be the same lamp as the other Villeurbanne Uranus above",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-de-bureau-uranus-par-max-sauze-vers-1970/id-f_44349102",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Catawiki",
+          "price": "start €1, no bids, reserve not met, estimate €210-250",
+          "notes": "aluminium pendant, model not named, 1960s-70s, small dents, works; seller NL; cached page, may have closed",
+          "flag": "possible",
+          "url": "https://www.catawiki.com/en/l/101881722-max-sauze-lamp-aluminium",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$793, offers accepted, shipping at checkout",
+          "notes": "'Sirius' table lamp c.1970, very good; Ekor, Paris FR",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/37264899/sirius-table-lamp-by-max-sauze-france-1970s",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/6f76da45-8bc6-46f9-aa66-40a3652b267c/sirius-table-lamp-by-max-sauze-france-1970s-2212?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "'Uranus' desk lamp, aluminium slats, 1970s, very good; only attributed to Sauze, availability not confirmed",
+          "flag": "possible",
+          "url": "https://chairish.com/product/10147348/uranus-desk-lamp-in-aluminium-attributed-to-max-sauze-1970s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "aluminium table lamp, model not named, 1970s, scuffs and dings; Switzerland; availability not confirmed",
+          "flag": "possible",
+          "url": "https://www.chairish.com/product/35289742/table-lamp-in-aluminium-by-max-sauze-switzerland-1970",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "'Uranus' table lamp, 1970s, good, slight wear; Paris FR",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-uranus-max-sauze/id-f_22777982",
+          "image": "https://a.1stdibscdn.com/uranus-lamp-max-sauze-for-sale/1121189/f_227779821614922940643/22777982_master.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "'Cassiopée' pendant, 1970s design reissued c.2000, ref PN140; Paris FR; may be sold",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/pendentif-cassiop%C3%A9e-de-max-sauze/id-f_43991002",
+          "image": "https://a.1stdibscdn.com/cassiopee-pendant-by-max-sauze-for-sale/f_73982/f_439910021741710954840/f_43991002_1741710955840_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "'Cassiope' pendant, aluminium and steel wire, 1970s, good; High Point NC US; may be sold",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/lampe-suspendue-max-sauze-aluminium-acier-france-1970/id-f_44443202",
+          "image": "https://a.1stdibscdn.com/max-sauze-pendant-light-aluminum-steel-france-1970s-for-sale/1121189/f_444432021744369550218/44443202_datamatics.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "'Cassiope' pendant for Max Sauze Studio, 1969, good; Kutno PL",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/lampe-suspendue-cassiope-de-max-sauze-pour-max-sauze-studio-france-1969/id-f_43526932",
+          "image": "https://a.1stdibscdn.com/cassiope-pendant-lamp-by-max-sauze-for-max-sauze-studio-france-1969-for-sale/f_101672/f_435269321738939894089/f_43526932_1738939894310_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "aluminium chandelier, model not named, 1970s, good; West Palm Beach FL US",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/lustre-en-aluminium-par-max-sauze/id-f_24292932",
+          "image": "https://a.1stdibscdn.com/aluminum-chandelier-by-max-sauze-for-sale/f_9283/f_242929321627293644516/mid_century_modern_max_sauze_chandelier_in_aluminum_and_polished_chrome_3217_master.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "large five-arm aluminium ceiling pendant, 1980s, excellent; Copenhagen DK",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/max-sauze-grand-plafonnier-%C3%A0-cinq-branches-designer-fran%C3%A7ais/id-f_31765782",
+          "image": "https://a.1stdibscdn.com/max-sauze-french-designer-large-ceiling-pendant-with-five-arms-for-sale/1121189/f_317657821671270061605/31765782_datamatics.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price on request",
+          "notes": "3-light space age pendant, 1960s, excellent, listed as Max Sauze for Sciolari (attribution doubtful); Milan IT",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/magnifique-lampe-suspendue-de-l%C3%A8re-spatiale-des-ann%C3%A9es-1960-par-max-sauze-pour-sciolari-fabriqu%C3%A9e-en-italie/id-f_42260432",
+          "image": "https://a.1stdibscdn.com/1960s-gorgeous-space-age-pendant-lamp-by-max-sauze-for-sciolari-made-in-italy-for-sale/f_74622/f_422604321731325461889/f_42260432_1731325462086_bg_processed.jpg?width=768"
+        }
+      ]
+    },
+    {
+      "name": "'Nestore' desk lamp, Carlo Forcolini for Artemide",
+      "notion_url": "https://app.notion.com/p/43852df3489f81f3b532f094d88e7290",
+      "details": "1990s black desk/table lamp: round base, short upright stem, long curved arm with small conical head, counterweight ball on a string. About 90 x 25 x 25 cm. Search terms: Nestore Artemide, Forcolini Nestore, Nestore lampada tavolo. Same model, any price (also report the floor version if seen, marked 'floor'). Reference: VNTG https://www.vntg.com/372418/nestore-desk-lamp-by-carlo-forcolini-for-artemide-1990s/ (Design & Vintage Gallery, Belgium, €475). Exclude that listing.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "eBay.de",
+          "price": "€600",
+          "notes": "table lamp, 1980s, pro seller FLO Vintage Design (IT)",
+          "flag": "no",
+          "url": "https://www.ebay.de/itm/176387378300",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€760",
+          "notes": "desk lamp 1990s, 90x25 cm, Linkebeek BE (possibly same dealer as excluded VNTG listing)",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/nestore-desk-lamp-carlo-forcolini-artemide-1990s/id-f_43057222",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€1,100",
+          "notes": "Nestore Lettura table lamp, Paris",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/black-vintage-table-lamp-nestore-carlo-forcolini-italy-1989/id-f_33052752",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€2,600",
+          "notes": "table lamp 1989, Vienna",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/black-vintage-table-lamp-nestore-carlo-forcolini-italy-1989/id-f_10994301",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€1,535.39",
+          "notes": "table lamp late 1980s, Hamburg",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/vintage-postmodern-italian-nestore-table-lamp-carlo-forcolini-1980s/id-f_44005052",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€1,200 each (pair)",
+          "notes": "pair of table lamps, good, Brussels",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/furniture/lighting/table-lamps/pair-of-lamp-nestore-artemide/id-f_23773562",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "Nestore Tavolo 90, black, 1990s",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/31477930/vintage-nestore-tabel-lamp-from-artemide-1990s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Catawiki",
+          "price": "price and status not shown",
+          "notes": "Nestore Lettura desk lamp; auction may have closed",
+          "flag": "possible",
+          "url": "https://catawiki.com/en/l/89302065-artemide-carlo-forcolini-desk-lamp-nestor-metal-plastic-nestor-lamp",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "1stDibs",
+          "price": "€3,573.75",
+          "notes": "floor; Nestore Lettura floor lamp",
+          "flag": "no",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampade-da-terra/carlo-forcolini-nestore-lettura-lampada-da-terra-per-artemide-milano/id-f_44988732",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Pamono",
+          "price": "price on request",
+          "notes": "floor; XXL Nestore Terra, 1980s",
+          "flag": "no",
+          "url": "https://www.pamono.com/xxl-nestore-terra-floor-lamp-by-carlo-forcolini-for-artemide-1980s",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Chairish",
+          "price": "price not shown",
+          "notes": "floor; Nestore counterweight floor lamp 1991, dimmer",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/35454242/nestore-floor-lamp-by-carlo-forcolini-for-artemide-1991",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "eBay.de",
+          "price": "€780 or best offer, shipping not stated",
+          "notes": "black, 1989, used, wear on the pole; private seller Schwäbisch Hall DE, no returns",
+          "flag": "no",
+          "url": "https://www.ebay.de/itm/145834785478",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "Deesup",
+          "price": "€590, negotiable",
+          "notes": "floor; Nestore Terra, brushed stainless, 200 cm, small wear and rust under base; private seller",
+          "flag": "no",
+          "url": "https://www.deesup.com/en/shop/nestore-floor-lamp-by-carlo-forcolini-artemide-324674",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Selency",
+          "price": "€620, shipping at checkout",
+          "notes": "desk/floor lamp, 1990s, 94 x 90 x 25 cm, height to 127 cm, in stock; same Belgian seller as Chairish 28073122",
+          "flag": "no",
+          "url": "https://www.selency.nl/p/4QAWCYCZ/nestore-desk-lamp-or-floor-lamp-by-carlo-forcolini-for-artemide-1990s-h-max-127cm",
+          "image": "https://images.selency.com/0f0d45e8-41d9-44ae-bd85-ee79a8d5dfd8/nestore-desk-lamp-or-floor-lamp-by-carlo-forcolini-for-artemide-1990s-h-max-127cm?width=1200&height=630&func=fit&bg_colour=ffffff"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$714, shipping at checkout",
+          "notes": "desk lamp, 1990s, good, scuffs and faded finish, EU plug, 90 x 25 cm; ships from Linkebeek BE",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/28073122/nestore-desk-lamp-by-carlo-forcolini-for-artemide-1990s",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/b4ecea90-cee4-4423-a753-e60a4ad09ba5/nestore-desk-lamp-by-carlo-forcolini-for-artemide-1990s-3354?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$1,699, shipping at checkout",
+          "notes": "table lamp, 1980s, good with patina, 108 x 24 x 57 cm; ships from Hamburg DE",
+          "flag": "no",
+          "url": "https://chairish.com/product/8928628/vintage-postmodern-italian-nestore-table-lamp-by-carlo-forcolini-for-artemide-1980s",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/9a70db11-14d1-43d1-8313-04fda1ba701e/vintage-postmodern-italian-nestore-table-lamp-by-carlo-forcolini-for-artemide-1980s-1976?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$1,133, shipping at checkout",
+          "notes": "desk lamp, 1991, very good, 95 x 24 x 58 cm; ships from Torino IT",
+          "flag": "no",
+          "url": "https://www.chairish.com/product/15497115/desk-lamp-by-carlo-forcolinis-for-artemide-1991",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/428f12f4-6406-4c76-bc77-eea0fbe4a9a1/desk-lamp-by-carlo-forcolini-for-artemide-1991-8107?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Selency",
+          "price": "€585 (was €800)",
+          "notes": "Nestore Lettura table version, excellent, H46 x W84 x D25; status not explicit",
+          "flag": "possible",
+          "url": "https://www.selency.nl/p/A8R9PT2C/nestore-lettra-lamp-by-carlo-corcolini-for-artemide",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Selency",
+          "price": "€450 (was €780)",
+          "notes": "Nestore Lettura, 1991, excellent, working, EU plug, H46 x W84 x D25; status not explicit",
+          "flag": "possible",
+          "url": "https://www.selency.nl/p/FY5BY21F/nestore-lettura-lamp-by-carlo-forcolini-for-artemide-1991",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "Nestore Lettura cantilever table lamp, good, light scratches, shade insert missing, 46 x 24 x 84 cm",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/carlo-forcolini-artemide-nestore-lettura-lampe-de-bureau-cantilever-postmoderne/id-f_29838122",
+          "image": "https://a.1stdibscdn.com/carlo-forcolini-artemide-nestore-lettura-postmodern-cantilever-table-lamp-for-sale/f_66612/f_298381221659473600166/f_29838122_1659473601604_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Pousse-Cornet (auction)",
+          "price": "estimate €300-400",
+          "notes": "lot 414 'Nestor' counterweight lamp, H 60 x W 110 cm; sale date not shown, may be past",
+          "flag": "possible",
+          "url": "https://www.poussecornet.com/en/lot/148658/25783958-carlo-forcolini-b-1947-for-artemide-nestor-counterweight",
+          "image": ""
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Chairish",
+          "price": "$3,000, offers accepted, shipping at checkout",
+          "notes": "floor; Nestore Lettura cantilever floor lamp, good with scuffs, working, H 207 cm; Indianapolis US",
+          "flag": "no",
+          "url": "https://chairish.com/product/19184843/carlo-forcolini-artemide-nestore-lettura-postmodern-cantilever-floor-lamp",
+          "image": "https://chairish-prod.freetls.fastly.net/image/product/sized/15db463f-df9c-42a1-ad19-6a996b09d417/carlo-forcolini-artemide-nestore-lettura-postmodern-cantilever-floor-lamp-4572?aspect=fit&height=1600&width=1600"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "Proantic",
+          "price": "€950",
+          "notes": "floor; Nestor Terra XXL, very good, H 192, L 190 cm",
+          "flag": "no",
+          "url": "https://www.proantic.com/en/1566593-reading-lamp-by-carlo-forcoloni-for-artemide-model-nestor-terra.html",
+          "image": "https://www.proantic.com/galerie/aimerlart/img/1566593-main-684d6b4a02fa6.jpg"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor; Nestore floor lamp 1980, good, H 130 x W 109 cm; ships from Hannover DE",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampade-da-terra/artemide-nestore-lettura-di-carlo-forcolini/id-f_47051502",
+          "image": "https://a.1stdibscdn.com/artemide-nestore-lettura-by-carlo-forcolini-for-sale/f_104112/f_470515021760516385249/f_47051502_1760516386323_bg_processed.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor; black floor lamp 1989, good, H 133-200 cm; Vienna",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampade-da-terra/lampada-da-terra-postmoderna-vintage-nera-di-carlo-forcolini-1989-per-artemide-italia/id-f_20408522",
+          "image": "https://a.1stdibscdn.com/postmodern-vintage-black-floor-lamp-by-carlo-forcolini-1989-for-artemide-italy-for-sale/1121189/f_204085221599207273697/20408522_master.jpg?width=768"
+        },
+        {
+          "date": "2026-12-17",
+          "site": "1stDibs",
+          "price": "price not shown",
+          "notes": "floor; black Nestore floor lamp, 2000s, good; Vienna, same seller as 20408522",
+          "flag": "possible",
+          "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/artemide-nestore-floor-lamp-black/id-f_20526562",
+          "image": "https://a.1stdibscdn.com/artemide-nestore-floor-lamp-black-for-sale/1121189/f_205265621599899841993/20526562_master.jpeg?width=768"
+        }
+      ]
+    },
+    {
+      "name": "Space Age 'Saturn' plexiglass pendant lamp with red details",
+      "notion_url": "https://app.notion.com/p/43852df3489f81ac8d43f0411d0b3621",
+      "details": "Designer and maker unknown. 1970s, Europe. Central multi-layered white sphere (stacked white acrylic layers) diffusing the light, surrounded by a wide flat ring of clear acrylic/plexiglass, layers held by red plastic bolts. Blue textile suspension cord. About H 28 x Ø 55 cm. Reference listing (sold out): https://www.am-antwerp.com/products/space-age-saturn-plexiglass-pendant-lamp-with-red-details . Search descriptively in several languages: Saturn / Saturnus / Saturne pendant lamp, space age plexiglass hanglamp, acryl Hängelampe Saturn, plafonnier space age plexi, lampada sospensione plexiglass Saturno, UFO lamp, white sphere clear ring red screws. Match only if the listing shows a white layered sphere inside a clear flat ring with red bolts; similar Saturn lamps in metal, glass or other colours are not matches.",
+      "max_price": null,
+      "matches": []
+    },
+    {
+      "name": "Picasso \"L'Arène\" print (Braun / Louise Leiris, 1961)",
+      "notion_url": "https://app.notion.com/p/43852df3489f81beb06eedae298b50d4",
+      "details": "Reproduction lithograph of Picasso's ink drawing L'Arène (bullring/crowd scene, long horizontal format). Signature and date \"1.6.60\" printed in the plate, not hand-signed. Velin d'Arches paper, printed by Éditions Braun, Paris, for Galerie Louise Leiris, 1961. Image about 30 x 79.5 cm, sheet about 36-37 x 84-85 cm. Search terms: L'arène, L'arene, L'arena, Arène, Picasso Braun 1961, Picasso Leiris 1961, \"d'après Picasso\". Exclude: hand-signed or numbered original prints, the original ink drawing, Toros y Toreros book plates, Galleria CB Lugano listing (http://galleriacb.com/collection/picassoarena, CHF/€450). Reference sale: eBay FR, sold €65, worn condition.",
+      "max_price": null,
+      "matches": [
+        {
+          "date": "2026-12-16",
+          "site": "Drouot",
+          "price": "estimate not shown",
+          "notes": "lithograph signed and dated 1960 in plate, 38 x 83 cm; publisher, sale date and status not shown, verify it is the Braun edition and still upcoming",
+          "flag": "possible",
+          "url": "https://drouot.com/en/l/26111193-pablo-ruiz-picasso-malaga-1881",
+          "image": ""
+        },
+        {
+          "date": "2026-12-16",
+          "site": "FL Antiques (FR)",
+          "price": "€600, shipping not stated",
+          "notes": "'Les Arènes', Braun & Cie for Galerie Louise Leiris 1961, 83 x 37 cm, excellent, period frame, in stock",
+          "flag": "no",
+          "url": "https://www.fl-antiques.com/en/product-page/rare-reproduction-lithographie-pablo-picasso",
+          "image": ""
+        }
+      ]
+    }
+  ]
+}
