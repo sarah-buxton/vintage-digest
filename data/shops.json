@@ -1,5 +1,5 @@
 {
- "_comment": "Shop list from vntg.com/shops/netherlands (map data, 19 Nov 2026), plus the Design Icons Amsterdam dealers outside that list (added 16 Dec 2026, source per shop in 'source'). km_from_dam is straight-line distance from Dam Square, null where no address with coordinates was found. A shop with reader=null is listed but not scraped.",
+ "_comment": "Shop list from vntg.com/shops/netherlands (map data, 19 Nov 2026), plus the Design Icons Amsterdam dealers outside that list (added 16 Dec 2026, source per shop in 'source'), plus shops Sarah added by hand (17 Dec 2026). km_from_dam is straight-line distance from Dam Square, null where no address with coordinates was found. A shop with reader=null is listed but not scraped.",
  "shops": [
   {
    "id": "brocanteurs-amsterdam",
@@ -2550,6 +2550,42 @@
    "note": "Same owners and address as De Vreugde Design.",
    "design_icons": true,
    "source": "galeriegaudium.com contact page"
+  },
+  {
+   "id": "am-antwerp",
+   "name": "AM Antwerp",
+   "address": "Antwerp",
+   "town": "Antwerp",
+   "country": "Belgium",
+   "website": "https://www.am-antwerp.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "shopify",
+    "base": "https://www.am-antwerp.com"
+   },
+   "note": null,
+   "source": "Added by Sarah, 17 Dec 2026"
+  },
+  {
+   "id": "spazio-leone-london",
+   "name": "Spazio Leone",
+   "address": "London",
+   "town": "London",
+   "country": "United Kingdom",
+   "website": "https://www.spazioleone.com",
+   "lat": null,
+   "lng": null,
+   "km_from_dam": null,
+   "zone": "Further",
+   "reader": {
+    "type": "spazio_leone",
+    "base": "https://www.spazioleone.com"
+   },
+   "note": "Prices are in pounds, shown as listed and not converted.",
+   "source": "Added by Sarah, 17 Dec 2026; spazioleone.com about page (London)"
   }
  ]
 }

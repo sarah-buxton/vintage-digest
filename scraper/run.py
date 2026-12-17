@@ -169,7 +169,7 @@ def run(today, fetch):
                     continue  # already sold when we first saw it: not news
                 items[iid] = {
                     "shop": sid, "title": it.get("title") or "Untitled", "url": it["url"],
-                    "image": it.get("image"), "price": it.get("price"),
+                    "image": it.get("image"), "price": it.get("price"), "price_note": it.get("price_note"),
                     "type": classify(it.get("category"), it.get("title"), it.get("url")),
                     "first_seen": today, "last_seen": today, "status": "live",
                     "baseline": first_run, "price_history": [[today, it.get("price")]],
@@ -190,7 +190,8 @@ def run(today, fetch):
             prev.update(last_seen=today, url=it["url"],
                         title=prev["title"] if keep_title else (it.get("title") or prev["title"]),
                         image=it.get("image") or prev.get("image"),
-                        price=it.get("price") or prev.get("price"))
+                        price=it.get("price") or prev.get("price"),
+                        price_note=it.get("price_note") or prev.get("price_note"))
 
         # Items that have disappeared.
         last_count = sstate.get("last_count") or 0
@@ -239,7 +240,7 @@ def write_page_data(shops, state, today):
         hist = [p for _, p in it.get("price_history", []) if p]
         out_items.append({
             "id": iid, "shop": it["shop"], "title": it["title"], "url": it["url"], "image": bigger_image(it.get("image")), "thumb": it.get("image") if bigger_image(it.get("image")) != it.get("image") else None,
-            "price": it.get("price"), "type": it["type"], "first_seen": it["first_seen"],
+            "price": it.get("price"), "price_note": it.get("price_note"), "type": it["type"], "first_seen": it["first_seen"],
             "baseline": it.get("baseline", False), "status": it["status"], "sold_on": it.get("sold_on"),
             "was": max(hist) if len(hist) > 1 and it.get("price") and max(hist) > it["price"] else None,
             "price_changed": it["price_history"][-1][0] if len(it.get("price_history", [])) > 1 else None,

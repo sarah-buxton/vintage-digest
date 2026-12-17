@@ -432,6 +432,42 @@ def read_detail(url, fetch):
     return {k: v for k, v in out.items() if v not in (None, "")}
 
 
+# ---------------------------------------------------------------- Spazio Leone (London, prices in pounds)
+def read_spazio_leone(shop, fetch):
+    """The /products page lists every piece, sold ones included; each product page shows
+    the price in pounds and an add-to-cart button reading 'Sold' once it's gone.
+    Pound prices aren't converted: they go in price_note and price stays empty."""
+    base = shop["reader"]["base"].rstrip("/")
+    listing = f"{base}/products"
+    soup = BeautifulSoup(fetch(listing), "html.parser")
+    items, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        href = urljoin(listing, a["href"]).split("#")[0].split("?")[0].rstrip("/")
+        path = urlparse(href).path
+        if not re.fullmatch(r"/products/[^/:]+", path) or path in seen:
+            continue
+        seen.add(path)
+        img = a.find("img")
+        items.append({"key": path, "title": a.get_text(" ", strip=True), "url": href,
+                      "image": _img_src(img, listing), "price": None, "category": path, "available": True})
+    if not items:
+        raise RuntimeError("no product links found on /products")
+    for it in items:
+        try:
+            page = BeautifulSoup(fetch(it["url"]), "html.parser")
+        except Exception as e:
+            print(f"  detail failed {it['url']}: {e}")
+            continue
+        button = page.find("button", class_="add-to-cart")
+        if button and _sold_text(button.get_text()):
+            it["available"] = False
+            continue
+        m = re.search(r"£\s?(\d[\d,.]*)", page.get_text(" "))
+        if m and re.sub(r"\D", "", m.group(1)).strip("0"):
+            it["price_note"] = "£ " + m.group(1).rstrip(".,")
+    return items
+
+
 READERS = {
     "squarespace": read_squarespace,
     "shopify": read_shopify,
@@ -440,6 +476,7 @@ READERS = {
     "lightspeed": read_lightspeed,
     "instagram_embed": read_instagram_embed,
     "html": read_html,
+    "spazio_leone": read_spazio_leone,
 }
 
 
