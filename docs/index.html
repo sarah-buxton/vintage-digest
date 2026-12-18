@@ -148,7 +148,7 @@ const SINCE_DAYS = [1, 3, 7, 14, 30];
 function sinceFor(n) { const d = new Date(D.generated + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (n - 1)); return d.toISOString().slice(0, 10); }
 const DEFAULTS = { view: "new", since: 7, countries: [], zones: ["Amsterdam", "Within 20 km"], types: TYPES.slice(), pmin: "", pmax: "", noprice: true, shop: "", sort: "new", q: "", wpieces: [] };
 
-let D, W = null, shopById = {}, S = load();
+let D, W = null, WP = {}, shopById = {}, S = load();
 function load() {
   try { return Object.assign({}, DEFAULTS, JSON.parse(localStorage.getItem("vintageFilters") || "{}")); }
   catch (e) { return Object.assign({}, DEFAULTS); }
@@ -169,6 +169,8 @@ fetch("data.json?" + Date.now()).then(r => r.json()).then(data => {
   buildControls(); render(); renderShops();
   // Wanted: written each day by the Wanted watcher (Claude scheduled task) from the Notion "Wanted" database.
   fetch("wanted.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(w => { W = w; render(); }).catch(() => {});
+  // Photos found later by the "Wanted photos" GitHub job, for listings the watcher saved without one.
+  fetch("wanted_photos.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(p => { WP = (p && p.photos) || {}; if (W) render(); }).catch(() => {});
 }).catch(() => { $("sub").textContent = "No data yet. The first weekly run creates it."; });
 
 function chips(el, values, key) {
@@ -335,7 +337,8 @@ function wantedCard(m) {
   const flag = (m.flag || "").toLowerCase();
   const badge = /style/.test(flag) ? `<span class="badge style">Style only</span>` : /possible/.test(flag) ? `<span class="badge maybe">Possible</span>`
     : m.date === W.generated ? `<span class="badge">New</span>` : "";
-  const img = /^https:\/\//.test(m.image || "") ? `<div class="img"><img src="${esc(m.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">${badge}</div>`
+  const photo = /^https:\/\//.test(m.image || "") ? m.image : (WP[m.url] || "");
+  const img = /^https:\/\//.test(photo) ? `<div class="img"><img src="${esc(photo)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">${badge}</div>`
     : `<div class="img none">${badge}No photo</div>`;
   const href = /^https:\/\//.test(m.url || "") ? m.url : "#";
   return `<a class="card" href="${esc(href)}" target="_blank" rel="noopener">${img}
