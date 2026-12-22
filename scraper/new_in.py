@@ -1,0 +1,128 @@
+"""Daily "Design shops" run: what each design shop has listed in the last 30 days.
+
+These shops run on Shopify, whose public product feed is sorted newest first and dates every
+listing, so there is no need to read the whole shop. Prices are requested for the Netherlands:
+without that, Shopify can answer GitHub's servers (outside Europe) in another currency.
+"""
+import datetime as dt
+import json
+import re
+import sys
+import traceback
+
+import run
+from readers import http_status
+
+SHOPS_FILE = run.ROOT / "data" / "new_in_shops.json"
+STATE_FILE = run.ROOT / "data" / "new_in_state.json"   # {shop: {product id: date first listed}}
+OUT_FILE = run.ROOT / "docs" / "new_in.json"
+KEEP_DAYS = 30
+MAX_PAGES = 12              # 3,000 listings; reaching this is reported on the page
+RELISTED_AFTER_DAYS = 365   # made in the shop's system this long before going online = relisted
+
+NOT_HOMEWARE = re.compile(r"\bsocks?\b|loungewear|pyjama|pajama|\brobes?\b|slippers|gift ?card|cadeaubon", re.I)
+TYPES = [  # the shop's own product type is tried first, then the title; first match wins
+    ("Textiles & rugs", r"\brugs?\b|kilim|carpet|cushion|blanket|throw|towel|textile|linen|bedding|pillow|quilt|tablecloth|bedspread|tapestry"),
+    ("Tableware", r"glasses|tumbler|highball|decanter|pitcher|plate|serv(ing|eware)|cutlery|tableware|tea ?pot|coffee|napkin|"
+                  r"placemat|coaster|chopstick|cocktail|champagne|ice bucket|bottle|chopping|sauces|mug|\bcups?\b|dessert"),
+    ("Decor & art", r"desk (set|accessor)|vide.?poche|catchall|\bframes?\b|tissue|\bbox(es)?\b|basket|waste|humidor|candle|trays?\b|umbrella"),
+] + run.TYPES
+
+
+def day(stamp):
+    return dt.datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone(dt.timezone.utc)
+
+
+def classify(product_type, title):
+    for text in (product_type or "", title or ""):
+        for name, pattern in TYPES:
+            if re.search(pattern, text, re.I):
+                return name
+    return "Other"
+
+
+def merge_versions(items):
+    """Some shops list every colour or size-run as its own product: show one card, newest first."""
+    out = {}
+    for it in items:
+        key = it["id"] if it["vintage"] else (it["brand"], it["title"].lower())
+        first = out.setdefault(key, dict(it, versions=0))
+        first["versions"] += 1
+        prices = [p for p in (first["price"], it["price"]) if p is not None]
+        first["from"] = first["from"] or it["from"] or len(set(prices)) > 1
+        first["price"] = min(prices) if prices else None
+        first["available"] = first["available"] or it["available"]
+        first["relisted"] = first["relisted"] and it["relisted"]
+    return list(out.values())
+
+
+def read_shop(shop, fetch, cutoff, seen):
+    items, note = {}, None
+    for page in range(1, MAX_PAGES + 1):
+        products = json.loads(fetch(f"{shop['base']}/products.json?limit=250&page={page}&country=NL"))["products"]
+        if page == 1 and not products:
+            raise RuntimeError("the product feed was empty")
+        for p in products:
+            pid, published = str(p["id"]), day(p["published_at"])
+            first = min(seen.get(pid, "9999"), published.date().isoformat())
+            if published < cutoff:
+                continue
+            seen[pid] = first
+            tags = p.get("tags") or []
+            tags = tags if isinstance(tags, list) else tags.split(",")
+            title, kind, vendor = p["title"].strip(" |"), p.get("product_type") or "", p.get("vendor") or ""
+            if run.EXCLUDE.search(f"{title} {kind}") or NOT_HOMEWARE.search(f"{title} {kind}"):
+                continue
+            variants = p.get("variants") or []
+            prices = sorted({float(v["price"]) for v in variants if float(v.get("price") or 0) > 0})
+            images = p.get("images") or []
+            items[pid] = {
+                "id": f"{shop['id']}:{pid}", "shop": shop["id"], "title": title, "brand": vendor,
+                "url": f"{shop['base']}/products/{p['handle']}",
+                "image": run.bigger_image(images[0]["src"]) if images else None,
+                "price": prices[0] if prices else None, "from": len(prices) > 1,
+                "type": classify(kind, title),
+                "vintage": bool(re.search(r"\bvintage\b|antique", " ".join([kind, vendor] + tags), re.I)),
+                "listed": published.isoformat(),
+                "relisted": first < cutoff.date().isoformat() or (published - day(p["created_at"])).days > RELISTED_AFTER_DAYS,
+                "available": any(v.get("available", True) for v in variants) if variants else True,
+            }
+        if len(products) < 250 or day(products[-1]["published_at"]) < cutoff:
+            break
+    else:
+        note = f"Only the newest {MAX_PAGES * 250} listings were read"
+    return merge_versions(items.values()), note
+
+
+def main(fetch, now):
+    shops = run.load(SHOPS_FILE, {})["shops"]
+    state = run.load(STATE_FILE, {})
+    before = run.load(OUT_FILE, {"shops": [], "items": []})
+    old_rows = {s["id"]: s for s in before["shops"]}
+    cutoff = now - dt.timedelta(days=KEEP_DAYS)
+    rows, items, failed = [], [], 0
+    for shop in shops:
+        row = {"id": shop["id"], "name": shop["name"], "town": shop["town"], "website": shop["base"]}
+        try:
+            found, note = read_shop(shop, fetch, cutoff, state.setdefault(shop["id"], {}))
+            row.update(status="ok", last_ok=now.date().isoformat(), note=note)
+        except Exception as e:  # one broken shop must not stop the others: keep showing what we had
+            traceback.print_exc()
+            failed += 1
+            found = [i for i in before["items"] if i["shop"] == shop["id"] and day(i["listed"]) >= cutoff]
+            blocked = http_status(e) in (401, 403, 429)
+            row.update(status="error", last_ok=old_rows.get(shop["id"], {}).get("last_ok"),
+                       note="Blocked the check" if blocked else "Couldn't be read")
+        rows.append(row)
+        items += found
+        print(f"[{shop['id']}] {row['status']}: {len(found)} listed in the last {KEEP_DAYS} days {row['note'] or ''}")
+    items.sort(key=lambda i: i["listed"], reverse=True)
+    STATE_FILE.write_text(json.dumps(state, indent=0), encoding="utf8")
+    OUT_FILE.write_text(json.dumps({"generated": now.date().isoformat(), "shops": rows, "items": items},
+                                   ensure_ascii=False, indent=0), encoding="utf8")
+    return failed == len(shops)
+
+
+if __name__ == "__main__":
+    run.USER_AGENT = "Mozilla/5.0 (personal daily design digest; one visit per day)"
+    sys.exit(main(run.make_fetch(), dt.datetime.now(dt.timezone.utc)))

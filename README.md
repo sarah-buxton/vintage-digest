@@ -20,3 +20,7 @@ Give the shop a `reader` in `data/shops.json`. Shops on Shopify or WooCommerce n
 ## How "new" works
 
 Most shops don't date their stock, so an item counts as new on the first day it appears. A shop's first check only records what's there, so new items show from its second check.
+
+## Design shops tab
+
+`scraper/new_in.py` runs separately each morning (`.github/workflows/new-in.yml`) and lists everything the shops in `data/new_in_shops.json` put online in the last 30 days. New and vintage pieces are both included. To add a shop that runs on Shopify, add one line to that file. Prices are requested for the Netherlands. Pieces set up in the shop's system over a year before going online, or seen here earlier, are marked "Relisted". New Spazio Leone pieces come from the main daily check and appear in this tab too.
