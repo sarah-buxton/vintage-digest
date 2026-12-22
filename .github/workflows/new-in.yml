@@ -1,0 +1,37 @@
+name: Design shops new in
+
+on:
+  schedule:
+    - cron: "47 4 * * *"   # every day 04:47 UTC (05:47 Amsterdam in winter, 06:47 in summer)
+  workflow_dispatch:
+  push:                     # also runs when the shop list or the scraper changes
+    paths: ["data/new_in_shops.json", "scraper/new_in.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: new-in
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -u scraper/new_in.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "new-in"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data docs
+          git diff --cached --quiet && exit 0
+          git commit -m "Design shops $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1

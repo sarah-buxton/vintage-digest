@@ -78,6 +78,9 @@
   #wanted .none { color: var(--muted); font-size: 14px; }
   .badge.maybe { background: var(--warn); }
   .badge.style { background: var(--muted); }
+  body.design .bar .group:not(.keepd), body.design #coverage, body.design section.shops { display: none; }
+  body:not(.design) .donly { display: none; }
+  .badge.muted { background: var(--muted); }
   .empty { text-align: center; color: var(--muted); padding: 60px 0; }
   section.shops { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 24px; }
   section.shops h2 { font-family: Georgia, serif; font-weight: 400; font-size: 24px; margin: 0 0 12px; }
@@ -106,20 +109,23 @@
 
 <div class="bar"><div class="bar-inner">
   <div class="tabs" id="tabs"></div>
-  <div class="group" id="sinceGroup"><span class="label">New since</span><select id="since"></select></div>
+  <div class="group keepd" id="sinceGroup"><span class="label">New since</span><select id="since"></select></div>
   <div class="group"><span class="label">Country</span><span id="countries"></span></div>
   <div class="group"><span class="label">Area</span><span id="zones"></span></div>
   <div class="group"><span class="label">Type</span><span id="types"></span></div>
-  <div class="group"><span class="label">Price €</span>
+  <div class="group keepd donly"><span class="label">Shop</span><span id="dshops"></span></div>
+  <div class="group keepd donly"><span class="label">Type</span><span id="dtypes"></span></div>
+  <div class="group keepd donly"><span class="label">Age</span><span id="dages"></span></div>
+  <div class="group keepd"><span class="label">Price €</span>
     <input type="number" id="pmin" placeholder="min" min="0" step="50">
     <input type="number" id="pmax" placeholder="max" min="0" step="50">
     <label class="check"><input type="checkbox" id="noprice" checked> incl. no price</label></div>
   <div class="group"><select id="shop"><option value="">All shops</option></select></div>
-  <div class="group"><select id="sort">
+  <div class="group keepd"><select id="sort">
     <option value="new">Newest first</option><option value="plow">Price: low to high</option>
     <option value="phigh">Price: high to low</option><option value="near">Nearest shop</option></select></div>
   <div class="group keep" id="wantedGroup"><span class="label">Piece</span><span id="wpieces"></span></div>
-  <div class="group keep"><input type="search" id="q" placeholder="Search (e.g. teak, Bauhaus)"></div>
+  <div class="group keep keepd"><input type="search" id="q" placeholder="Search (e.g. teak, Bauhaus)"></div>
 </div></div>
 
 <main>
@@ -142,13 +148,13 @@ document.getElementById("totop").onclick = () => window.scrollTo({ top: 0, behav
 
 const ZONES = ["Amsterdam", "Within 20 km", "Further"];
 const TYPES = ["Seating", "Tables & desks", "Storage", "Lighting", "Decor & art", "Other"];
-const VIEWS = [["new", "New"], ["drops", "Price drops"], ["sold", "Sold"], ["all", "All in stock"], ["wanted", "Wanted"]];
+const VIEWS = [["new", "New"], ["design", "Design shops"], ["drops", "Price drops"], ["sold", "Sold"], ["all", "All in stock"], ["wanted", "Wanted"]];
 const SINCE_DAYS = [1, 3, 7, 14, 30];
 // first day of the window: the latest check counts as day 1
 function sinceFor(n) { const d = new Date(D.generated + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (n - 1)); return d.toISOString().slice(0, 10); }
-const DEFAULTS = { view: "new", since: 7, countries: [], zones: ["Amsterdam", "Within 20 km"], types: TYPES.slice(), pmin: "", pmax: "", noprice: true, shop: "", sort: "new", q: "", wpieces: [] };
+const DEFAULTS = { view: "new", since: 7, countries: [], zones: ["Amsterdam", "Within 20 km"], types: TYPES.slice(), pmin: "", pmax: "", noprice: true, shop: "", sort: "new", q: "", wpieces: [], dshops: [], dtypes: [], dages: [] };
 
-let D, W = null, WP = {}, shopById = {}, S = load();
+let D, N = null, W = null, WP = {}, shopById = {}, S = load();
 function load() {
   try { return Object.assign({}, DEFAULTS, JSON.parse(localStorage.getItem("vintageFilters") || "{}")); }
   catch (e) { return Object.assign({}, DEFAULTS); }
@@ -167,6 +173,8 @@ fetch("data.json?" + Date.now()).then(r => r.json()).then(data => {
   const anyNew = D.items.some(i => !i.baseline && i.status === "live");
   if (!anyNew && S.view === "new") S.view = "all";
   buildControls(); render(); renderShops();
+  // Design shops: written each day by scraper/new_in.py.
+  fetch("new_in.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(n => { N = n; render(); }).catch(() => {});
   // Wanted: written each day by the Wanted watcher (Claude scheduled task) from the Notion "Wanted" database.
   fetch("wanted.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(w => { W = w; render(); }).catch(() => {});
   // Photos found later by the "Wanted photos" GitHub job, for listings the watcher saved without one.
@@ -248,15 +256,17 @@ function render() {
   VIEWS.forEach(([v, label]) => {
     const b = document.createElement("button");
     b.className = "tab" + (S.view === v ? " on" : "");
-    if (v === "wanted" && !W) return;
-    b.innerHTML = `${label}<span class="n">${v === "wanted" ? wantedMatches().length : applyFilters(viewItems(v)).length}</span>`;
+    if ((v === "wanted" && !W) || (v === "design" && !N)) return;
+    b.innerHTML = `${label}<span class="n">${v === "wanted" ? wantedMatches().length : v === "design" ? designItems().length : applyFilters(viewItems(v)).length}</span>`;
     b.onclick = () => { S.view = v; save(); render(); };
     $("tabs").appendChild(b);
   });
   if (S.view === "wanted" && !W) S.view = "all";
   document.body.classList.toggle("wanted", S.view === "wanted");
+  document.body.classList.toggle("design", S.view === "design" && !!N);
   if (S.view === "wanted") { $("notice").innerHTML = ""; renderWanted(); return; }
   $("wanted").innerHTML = "";
+  if (S.view === "design") { $("notice").innerHTML = ""; $("sinceGroup").style.display = ""; if (N) renderDesign(); return; }
   $("sinceGroup").style.display = S.view === "all" ? "none" : "";
   renderCoverage();
 
@@ -293,6 +303,58 @@ function card(i) {
   return `<a class="card" href="${esc(i.url)}" target="_blank" rel="noopener">${img}
     <div class="body"><div class="title">${esc(i.title)}</div>
     <div class="meta">${esc(shop.name)} · ${esc(shop.town === "Unknown" ? "" : shop.town)}${shop.country && shop.country !== "Netherlands" ? (shop.town === "Unknown" ? "" : ", ") + esc(shop.country) : ""}${shop.zone === "Amsterdam" || shop.km == null ? "" : " · " + shop.km + " km"}${when} · ${esc(i.type)}</div>
+    <div class="price">${price}</div></div></a>`;
+}
+
+// Design shops tab: everything newly listed at a few contemporary design shops, plus new pieces at Spazio Leone.
+const SPAZIO = "spazio-leone-london";
+const DTYPES = ["Seating", "Tables & desks", "Storage", "Lighting", "Textiles & rugs", "Tableware", "Decor & art", "Other"];
+function designAll() {
+  const sl = D.items.filter(i => i.shop === SPAZIO && i.status === "live" && !i.baseline)
+    .map(i => Object.assign({}, i, { brand: "", vintage: true, available: true, listed: i.first_seen + "T00:00:00+00:00" }));
+  return N.items.concat(sl);
+}
+function designShops() { return N.shops.concat(D.shops.filter(s => s.id === SPAZIO)); }
+function designItems(skip) {
+  const q = S.q.trim().toLowerCase(), min = parseFloat(S.pmin), max = parseFloat(S.pmax), since = sinceFor(S.since);
+  const on = (key, v) => key === skip || !S[key].length || S[key].includes(v);
+  const name = {}; designShops().forEach(s => name[s.id] = s.name);
+  return designAll().filter(i => {
+    if (i.listed.slice(0, 10) < since || !on("dshops", i.shop) || !on("dtypes", i.type) || !on("dages", i.vintage ? "Vintage" : "New")) return false;
+    if (i.price == null) { if (!S.noprice) return false; }
+    else if ((!isNaN(min) && i.price < min) || (!isNaN(max) && i.price > max)) return false;
+    return !q || (i.title + " " + i.brand + " " + name[i.shop]).toLowerCase().includes(q);
+  });
+}
+// Chips where none selected means all.
+function designChips(key, options, valueOf) {
+  const el = $(key), pool = designItems(key); el.innerHTML = "";
+  const add = (label, on, click, title) => { const b = document.createElement("button"); b.className = "chip" + (on ? " on" : ""); b.textContent = label; if (title) b.title = title;
+    b.onclick = () => { click(); save(); render(); }; el.appendChild(b); el.append(" "); };
+  add("All", !S[key].length, () => S[key] = []);
+  options.forEach(([v, label, title]) => add(`${label} (${pool.filter(i => valueOf(i) === v).length})`, S[key].includes(v),
+    () => S[key] = S[key].includes(v) ? S[key].filter(x => x !== v) : S[key].concat(v), title));
+}
+function renderDesign() {
+  designChips("dshops", designShops().map(s => [s.id, s.name]), i => i.shop);
+  designChips("dtypes", DTYPES.map(t => [t, t]), i => i.type);
+  designChips("dages", [["New", "New"], ["Vintage", "Vintage"]], i => i.vintage ? "Vintage" : "New");
+  const trouble = N.shops.filter(s => s.status !== "ok" || s.note)
+    .map(s => `<b>${esc(s.name)}</b>: ${esc(s.note)}${s.status !== "ok" ? (s.last_ok ? `, showing what it had on ${fmtDate(s.last_ok)}` : ", nothing to show yet") : ""}.`);
+  if (trouble.length) $("notice").innerHTML = `<div class="notice">${trouble.join("<br>")}</div>`;
+  const list = designItems(), byDate = (a, b) => b.listed.localeCompare(a.listed);
+  list.sort(S.sort === "plow" ? (a, b) => (a.price ?? 1e9) - (b.price ?? 1e9) : S.sort === "phigh" ? (a, b) => (b.price ?? -1) - (a.price ?? -1) : byDate);
+  $("count").textContent = `${list.length} piece${list.length === 1 ? "" : "s"} · last checked ${fmtDate(N.generated)}`;
+  const name = {}; designShops().forEach(s => name[s.id] = s.name);
+  $("grid").innerHTML = list.length ? list.map(i => designCard(i, name[i.shop])).join("") : `<div class="empty">Nothing matches these filters.</div>`;
+}
+function designCard(i, shop) {
+  const badge = !i.available ? `<span class="badge sold">Sold out</span>` : i.relisted ? `<span class="badge muted">Relisted</span>` : "";
+  const img = i.image ? `<div class="img"><img src="${esc(i.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">${badge}</div>` : `<div class="img none">${badge}No photo</div>`;
+  const price = i.price != null ? (i.from ? "from " : "") + eur(i.price) : i.price_note ? esc(i.price_note) : `<span class="na">Price on request</span>`;
+  return `<a class="card" href="${esc(i.url)}" target="_blank" rel="noopener">${img}
+    <div class="body"><div class="title">${esc(i.title)}</div>
+    <div class="meta">${i.brand ? esc(i.brand) + " · " : ""}${esc(shop)} · listed ${fmtDate(i.listed.slice(0, 10))}${i.vintage ? " · Vintage" : ""}</div>
     <div class="price">${price}</div></div></a>`;
 }
 
