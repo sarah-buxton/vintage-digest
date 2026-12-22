@@ -22,9 +22,10 @@ RELISTED_AFTER_DAYS = 365   # made in the shop's system this long before going o
 
 NOT_HOMEWARE = re.compile(r"\bsocks?\b|loungewear|pyjama|pajama|\brobes?\b|slippers|gift ?card|cadeaubon", re.I)
 TYPES = [  # the shop's own product type is tried first, then the title; first match wins
-    ("Textiles & rugs", r"\brugs?\b|kilim|carpet|cushion|blanket|throw|towel|textile|linen|bedding|pillow|quilt"),
+    ("Textiles & rugs", r"\brugs?\b|kilim|carpet|cushion|blanket|throw|towel|textile|linen|bedding|pillow|quilt|tablecloth|bedspread|tapestry"),
     ("Tableware", r"glasses|tumbler|highball|decanter|pitcher|plate|serv(ing|eware)|cutlery|tableware|tea ?pot|coffee|napkin|"
                   r"placemat|coaster|chopstick|cocktail|champagne|ice bucket|bottle|chopping|sauces|mug|\bcups?\b|dessert"),
+    ("Decor & art", r"desk (set|accessor)|vide.?poche|catchall|\bframes?\b|tissue|\bbox(es)?\b|basket|waste|humidor|candle|trays?\b|umbrella"),
 ] + run.TYPES
 
 
@@ -38,6 +39,21 @@ def classify(product_type, title):
             if re.search(pattern, text, re.I):
                 return name
     return "Other"
+
+
+def merge_versions(items):
+    """Some shops list every colour or size-run as its own product: show one card, newest first."""
+    out = {}
+    for it in items:
+        key = it["id"] if it["vintage"] else (it["brand"], it["title"].lower())
+        first = out.setdefault(key, dict(it, versions=0))
+        first["versions"] += 1
+        prices = [p for p in (first["price"], it["price"]) if p is not None]
+        first["from"] = first["from"] or it["from"] or len(set(prices)) > 1
+        first["price"] = min(prices) if prices else None
+        first["available"] = first["available"] or it["available"]
+        first["relisted"] = first["relisted"] and it["relisted"]
+    return list(out.values())
 
 
 def read_shop(shop, fetch, cutoff, seen):
@@ -75,7 +91,7 @@ def read_shop(shop, fetch, cutoff, seen):
             break
     else:
         note = f"Only the newest {MAX_PAGES * 250} listings were read"
-    return list(items.values()), note
+    return merge_versions(items.values()), note
 
 
 def main(fetch, now):

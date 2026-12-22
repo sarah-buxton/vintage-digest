@@ -354,7 +354,7 @@ function designCard(i, shop) {
   const price = i.price != null ? (i.from ? "from " : "") + eur(i.price) : i.price_note ? esc(i.price_note) : `<span class="na">Price on request</span>`;
   return `<a class="card" href="${esc(i.url)}" target="_blank" rel="noopener">${img}
     <div class="body"><div class="title">${esc(i.title)}</div>
-    <div class="meta">${i.brand ? esc(i.brand) + " · " : ""}${esc(shop)} · listed ${fmtDate(i.listed.slice(0, 10))}${i.vintage ? " · Vintage" : ""}</div>
+    <div class="meta">${i.brand ? esc(i.brand) + " · " : ""}${esc(shop)} · listed ${fmtDate(i.listed.slice(0, 10))}${i.vintage ? " · Vintage" : ""}${i.versions > 1 ? ` · ${i.versions} versions` : ""}</div>
     <div class="price">${price}</div></div></a>`;
 }
 
