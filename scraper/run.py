@@ -12,9 +12,10 @@ import re
 import sys
 import time
 import traceback
+from urllib.parse import urlparse
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from readers import READERS, read_detail, is_junk_title  # noqa: E402
+from readers import READERS, Unreachable, http_status, read_detail, is_junk_title  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOPS_FILE = ROOT / "data" / "shops.json"
@@ -85,11 +86,31 @@ def make_fetch(fixtures=None, delay=1.0):
     session = requests.Session()
     session.headers["User-Agent"] = USER_AGENT
 
+    silent, limited = {}, {}  # per website: failed connections / "too many requests" answers in a row
+
     def fetch(url):
-        time.sleep(delay)
-        r = session.get(url, timeout=30)
+        """One page. A dropped connection gets a second try; a refusal (403, 429) never does.
+        A website that keeps failing is left alone for the rest of this pass."""
+        host = urlparse(url).netloc
+        if limited.get(host, 0) >= 3:
+            raise RuntimeError(f"429: {host} asked us to slow down, so it is left alone for today")
+        if silent.get(host, 0) >= 3:
+            raise Unreachable(f"{host} didn't answer")
+        for attempt in (1, 2):
+            time.sleep(delay if attempt == 1 else 10)
+            try:
+                r = session.get(url, timeout=30)
+                break
+            except (requests.ConnectionError, requests.Timeout) as e:
+                silent[host] = silent.get(host, 0) + 1
+                print(f"  no answer from {host} (try {attempt}): {type(e).__name__}: {str(e)[-160:]}")
+                if attempt == 2:
+                    raise Unreachable(f"{host} didn't answer ({type(e).__name__})") from e
+        silent[host] = 0
+        limited[host] = limited.get(host, 0) + 1 if r.status_code == 429 else 0
         r.raise_for_status()
         return r.text
+    fetch.forget = silent.clear
     return fetch
 
 
@@ -97,15 +118,20 @@ def load(path, default):
     return json.loads(path.read_text(encoding="utf8")) if path.exists() else default
 
 
-def run(today, fetch):
+def run(today, fetch, only=None):
     shops = load(SHOPS_FILE, {})["shops"]
     state = load(STATE_FILE, {"runs": [], "shops": {}, "items": {}})
     items = state["items"]
 
-    for shop in shops:
+    queue = [s for s in shops if not only or s["id"] in only]
+    second_try = set()
+    for shop in queue:  # shops that didn't answer are added to the end for one more try
         reader = shop.get("reader")
         if not reader:
             continue
+        if shop["id"] in second_try and hasattr(fetch, "forget"):
+            fetch.forget()
+            time.sleep(20)
         sid = shop["id"]
         sstate = state["shops"].setdefault(sid, {"baseline_done": False})
         first_run = not sstate["baseline_done"]
@@ -113,15 +139,26 @@ def run(today, fetch):
             if reader["type"] == "auto" and sstate.get("detected"):
                 try:
                     found = READERS[sstate["detected"]["type"]](dict(shop, reader=sstate["detected"]), fetch)
-                except Exception:
+                except Exception as e:
+                    if isinstance(e, Unreachable) or http_status(e) in (403, 429):
+                        raise  # the website itself is the problem, not our saved way of reading it
                     found = READERS["auto"](shop, fetch)
             else:
                 found = READERS[reader["type"]](shop, fetch)
             if shop.get("_detected"):
                 sstate["detected"] = shop.pop("_detected")
-            reader = sstate.get("detected", reader)
+            if reader["type"] == "auto":
+                reader = sstate.get("detected", reader)
         except Exception as e:  # one broken shop must not stop the others
-            sstate.update(status="error", error=f"{type(e).__name__}: {e}"[:300], last_run=today)
+            if isinstance(e, Unreachable) and sid not in second_try:
+                print(f"[{sid}] {e}; trying again at the end")
+                second_try.add(sid)
+                queue.append(shop)
+                continue
+            message = str(e) if isinstance(e, Unreachable) else f"{type(e).__name__}: {e}"
+            if isinstance(e, json.JSONDecodeError):
+                message = "The website sent a web page instead of its product list"
+            sstate.update(status="error", error=message[:300], unreachable=isinstance(e, Unreachable), last_run=today)
             print(f"[{sid}] ERROR {e}")
             traceback.print_exc()
             continue
@@ -154,6 +191,8 @@ def run(today, fetch):
         for it in found:
             if it.get("title"):
                 it["title"] = re.sub(r"\s*\(stock:\s*\d+\)", "", it["title"]).strip()
+                # "Teak lamp | Volt Design Gallery" -> "Teak lamp"
+                it["title"] = re.sub(rf"\s+[|–—-]\s+{re.escape(shop['name'])}(\s\w+)?$", "", it["title"], flags=re.I)
                 if re.match(r"(sold|verkocht)\b", it["title"], re.I):  # e.g. Tussenin names sold pieces "SOLD"
                     it["available"] = False
                 if OUT_OF_STOCK.search(it["title"]):  # e.g. Deja Vintage: "... Out of stock"
@@ -208,7 +247,7 @@ def run(today, fetch):
                 prev.update(status="gone")  # only partial listing: can't tell sold from moved
 
         sstate.update(baseline_done=True, status="ok", error=None, warning=warning,
-                      last_run=today, last_count=len(live_ids))
+                      unreachable=False, last_ok=today, last_run=today, last_count=len(live_ids))
         print(f"[{sid}] {len(live_ids)} live, detail pages fetched: {fetched}")
 
     if today not in state["runs"]:
@@ -225,12 +264,16 @@ def run(today, fetch):
 
 def write_page_data(shops, state, today):
     shop_rows = []
+    last_read = {}  # for shops last read before last_ok was recorded
+    for it in state["items"].values():
+        last_read[it["shop"]] = max(last_read.get(it["shop"], ""), it["last_seen"])
     for s in shops:
         st = state["shops"].get(s["id"], {})
         shop_rows.append({
             "id": s["id"], "name": s["name"], "town": s["town"], "country": s.get("country", "Netherlands"), "zone": s["zone"],
             "km": s["km_from_dam"], "website": s["website"], "covered": bool(s.get("reader")),
             "status": st.get("status"), "error": st.get("error"), "warning": st.get("warning"),
+            "unreachable": st.get("unreachable", False), "last_ok": st.get("last_ok") or last_read.get(s["id"]),
             "count": st.get("last_count"), "note": s.get("note"), "design_icons": bool(s.get("design_icons")),
         })
     out_items = []
@@ -255,5 +298,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--fixtures")
+    ap.add_argument("--only", default="", help="comma-separated shop ids; default is every shop")
     args = ap.parse_args()
-    run(args.date, make_fetch(args.fixtures, delay=0 if args.fixtures else 1.0))
+    run(args.date, make_fetch(args.fixtures, delay=0 if args.fixtures else 1.0),
+        only={x.strip() for x in args.only.split(",") if x.strip()})

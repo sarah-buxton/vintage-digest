@@ -13,6 +13,14 @@ from bs4 import BeautifulSoup
 PRICE_RE = re.compile(r"(?:€|EUR)\s?(\d[\d.,\s]*)")
 
 
+class Unreachable(Exception):
+    """The website didn't answer (as opposed to: answered, but we couldn't read it)."""
+
+
+def http_status(e):
+    return getattr(getattr(e, "response", None), "status_code", None)
+
+
 def parse_price_text(text):
     """Euro amount -> float. Handles '€ 1.250,00', '€1,250.00', '€ 2.500,-', '€ 950'."""
     if not text:
@@ -108,11 +116,11 @@ def read_wp_posts(shop, fetch):
     items = []
     for page in range(1, 31):
         try:
-            posts = json.loads(fetch(f"{api}/posts?per_page=100&page={page}&_embed=1{shop['reader'].get('params', '')}"))
-        except Exception:
-            if page > 1:  # WordPress answers past the last page with an error
+            posts = json.loads(fetch(f"{api}/{shop['reader'].get('post_type', 'posts')}?per_page=100&page={page}&_embed=1{shop['reader'].get('params', '')}"))
+        except Exception as e:
+            if page > 1 and http_status(e) in (400, 404):  # WordPress answers past the last page with an error
                 break
-            raise
+            raise  # anything else is a real failure, not the end of the list
         if not posts or not isinstance(posts, list):
             break
         for p in posts:
@@ -212,7 +220,7 @@ def read_html(shop, fetch):
     cfg = shop["reader"]
     pattern = re.compile(cfg["link_pattern"])
     key_re = re.compile(cfg["key_pattern"]) if cfg.get("key_pattern") else None
-    found = {}
+    found, failure = {}, None
     for listing in cfg["listings"]:
         pages = range(1, listing.get("max_pages", 1) + 1) if "{page}" in listing["url"] else [None]
         for page in pages:
@@ -221,6 +229,7 @@ def read_html(shop, fetch):
                 html = fetch(url)
             except Exception as e:
                 print(f"  listing page failed {url}: {type(e).__name__}: {str(e)[:150]}")
+                failure = e
                 if page and page > 1:
                     break
                 continue
@@ -256,6 +265,8 @@ def read_html(shop, fetch):
             if page and len(found) == before:
                 break  # this page added nothing new: past the last page
     if not found:
+        if failure:
+            raise failure  # the pages didn't load: say so, rather than blame their layout
         raise RuntimeError("no product links matched on the listing pages")
     return list(found.values())
 
@@ -468,7 +479,46 @@ def read_spazio_leone(shop, fetch):
     return items
 
 
+# ---------------------------------------------------------------- Gagarin (Stuttgart)
+def read_gagarin(shop, fetch):
+    """Four category pages list every piece, sold ones included. Only the product page says
+    'Price: 1400 Euro' or 'SOLD', so each one is opened."""
+    base = shop["reader"]["base"].rstrip("/")
+    items = {}
+    for path in shop["reader"]["listings"]:
+        soup = BeautifulSoup(fetch(base + path), "html.parser")
+        for card in soup.select(".qodef-pl-item"):
+            a = card.select_one('a[href*="/portfolio-item/"]')
+            if not a:
+                continue
+            href = urljoin(base + path, a["href"]).split("#")[0]
+            name = card.select_one('[class*="title"]')
+            key = urlparse(href).path.rstrip("/")
+            items.setdefault(key, {
+                "key": key, "title": name.get_text(" ", strip=True) if name else "", "url": href,
+                "image": _img_src(card.find("img"), base), "price": None,
+                "category": path.strip("/"), "available": True})
+    if not items:
+        raise RuntimeError("no products found on the category pages")
+    for it in items.values():
+        try:
+            page = BeautifulSoup(fetch(it["url"]), "html.parser")
+        except Unreachable:
+            raise
+        except Exception as e:
+            print(f"  detail failed {it['url']}: {e}")
+            continue
+        text = (page.select_one(".qodef-portfolio-single-holder") or page).get_text(" ").split("Related Posts")[0]
+        if re.search(r"\bsold\b", text, re.I):
+            it["available"] = False
+        m = re.search(r"\bprice:\s*(\d[\d.,]*)\s*(?:euro|€)", text, re.I)
+        if m:
+            it["price"] = parse_price_text("€" + m.group(1))
+    return list(items.values())
+
+
 READERS = {
+    "gagarin": read_gagarin,
     "squarespace": read_squarespace,
     "shopify": read_shopify,
     "woo": read_woo,
@@ -498,6 +548,8 @@ LISTING_PATHS = ["/", "/shop", "/shop/", "/collection", "/collectie", "/aanbod",
 def _json(fetch, url):
     try:
         return json.loads(fetch(url))
+    except Unreachable:
+        raise
     except Exception:
         return None
 
@@ -512,13 +564,17 @@ def detect(shop, fetch):
     if isinstance(d, list) and d and "prices" in d[0]:
         return {"type": "woo", "base": base}
     host = re.escape(urlparse(base).netloc.replace("www.", ""))
-    hits = {}  # family -> {listing urls, links}
+    hits, loaded, failure = {}, 0, None  # hits: family -> {listing urls, links}
     for path in LISTING_PATHS:
         url = base + path
         try:
             soup = BeautifulSoup(fetch(url), "html.parser")
-        except Exception:
+        except Unreachable:
+            raise
+        except Exception as e:
+            failure = e
             continue
+        loaded += 1
         for a in soup.find_all("a", href=True):
             href = urljoin(url, a["href"]).split("#")[0]
             if not re.search(rf"//(www\.)?{host}/", href):
@@ -534,6 +590,8 @@ def detect(shop, fetch):
         if fam in hits and len(hits[fam]["links"]) >= 4:
             return {"type": "html", "listings": [{"url": u} for u in sorted(hits[fam]["listings"])],
                     "link_pattern": rf"{host}" + r"[^?#]*" + fam}
+    if not loaded and failure:
+        raise failure
     raise RuntimeError("couldn't recognise this website's shop pages")
 
 

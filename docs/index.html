@@ -348,6 +348,9 @@ function wantedCard(m) {
 }
 
 function shopState(s) {
+  if (s.status === "error" && s.last_ok && s.count) {
+    return { cls: "empty", stale: true, label: `${s.unreachable ? "Didn't answer" : "Couldn't be read"} at the last check, showing its stock from ${fmtDate(s.last_ok)}`, detail: s.error };
+  }
   if (s.status === "error") {
     const blocked = /\b(401|403|429)\b/.test(s.error || "");
     return { cls: "err", label: blocked ? "Blocked the check" : "Couldn't be read", detail: s.error };
@@ -365,7 +368,7 @@ function renderCoverage() {
   $("coverage").innerHTML = `<div class="head"><b>${inFeed.length} of ${covered.length} shops in this feed.</b> ${missing ? missing + " missing at the last check (red or amber). " : ""}${rest} other shops aren't checked yet. Click a shop to show only its pieces.</div>
     <div class="pills">${covered.map(s => { const st = shopState(s);
       const out = !S.shop && (!S.zones.includes(s.zone) || !countryOk(s)) ? " out" : "";
-      return `<button class="pill ${st.cls}${out}${S.shop === s.id ? " sel" : ""}" data-id="${esc(s.id)}" title="${esc(s.name + ": " + st.label + (st.detail ? " · " + st.detail : ""))}"><span class="dot"></span>${esc(s.name)}<span class="n">${st.cls === "ok" ? s.count : st.cls === "err" ? (st.label === "Blocked the check" ? "blocked" : "error") : st.cls === "empty" ? "0" : "–"}</span></button>`; }).join("")}</div>`;
+      return `<button class="pill ${st.cls}${out}${S.shop === s.id ? " sel" : ""}" data-id="${esc(s.id)}" title="${esc(s.name + ": " + st.label + (st.detail ? " · " + st.detail : ""))}"><span class="dot"></span>${esc(s.name)}<span class="n">${st.cls === "ok" || st.stale ? s.count : st.cls === "err" ? (st.label === "Blocked the check" ? "blocked" : "error") : st.cls === "empty" ? "0" : "–"}</span></button>`; }).join("")}</div>`;
   $("coverage").querySelectorAll(".pill").forEach(b => b.onclick = () => {
     S.shop = S.shop === b.dataset.id ? "" : b.dataset.id; $("shop").value = S.shop; save(); render();
   });

@@ -2065,7 +2065,11 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "squarespace",
+    "base": "https://www.pauletteintstad.com",
+    "collections": [
+     "/shop-1TWbF/furniture"
+    ]
    },
    "note": null,
    "design_icons": true,
@@ -2082,10 +2086,8 @@
    "lng": null,
    "km_from_dam": null,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   },
-   "note": null,
+   "reader": null,
+   "note": "No product pages: a few pieces typed onto plain pages, so there is nothing to track.",
    "design_icons": true,
    "source": "brusselsdesignmarket.be exhibitor page"
   },
@@ -2116,10 +2118,8 @@
    "lng": null,
    "km_from_dam": null,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   },
-   "note": null,
+   "reader": null,
+   "note": "Website has no stock on it.",
    "design_icons": true,
    "source": "Google Maps listing"
   },
@@ -2224,10 +2224,8 @@
    "lng": null,
    "km_from_dam": null,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   },
-   "note": null,
+   "reader": null,
+   "note": "No website any more: 39design.nl goes to Instagram.",
    "design_icons": true,
    "source": "brusselsdesignmarket.be exhibitor page"
   },
@@ -2260,10 +2258,8 @@
    "lng": null,
    "km_from_dam": null,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   },
-   "note": null,
+   "reader": null,
+   "note": "Website address bel-etage.shop no longer exists.",
    "design_icons": true,
    "source": "brusselsdesignmarket.be exhibitor page"
   },
@@ -2279,7 +2275,13 @@
    "km_from_dam": 174.5,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.ritter-studio.com/20th-century-furniture/"
+     }
+    ],
+    "link_pattern": "ritter-studio\\.com/produit/[^/?#]+$"
    },
    "note": null,
    "design_icons": true,
@@ -2333,9 +2335,12 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "wp_posts",
+    "base": "https://www.objekt-vintage.nl",
+    "post_type": "portfolio",
+    "params": "&portfolio_category_exclude=62"
    },
-   "note": "Same business as SitonVintage.",
+   "note": "Same business as SitonVintage. Read from its portfolio pages, without the archive (category 62).",
    "design_icons": true,
    "source": "brusselsdesignmarket.be exhibitor page"
   },
@@ -2350,10 +2355,8 @@
    "lng": null,
    "km_from_dam": null,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   },
-   "note": "Country not confirmed; its phone number starts +42.",
+   "reader": null,
+   "note": "Website address is no longer connected to a site. Country not confirmed; its phone number starts +42.",
    "design_icons": true,
    "source": "mimosavintage.com"
   },
@@ -2387,7 +2390,14 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "gagarin",
+    "base": "https://www.gagarin2000.de",
+    "listings": [
+     "/seating/",
+     "/lighting/",
+     "/tables-sideboards/",
+     "/various/"
+    ]
    },
    "note": "Brussels Design Market lists it under Sweden; its own website gives a Stuttgart address.",
    "design_icons": true,
@@ -2422,10 +2432,8 @@
    "lng": null,
    "km_from_dam": null,
    "zone": "Further",
-   "reader": {
-    "type": "auto"
-   },
-   "note": null,
+   "reader": null,
+   "note": "No stock on the website: its Instagram feed there is empty.",
    "design_icons": true,
    "source": "denhaag.com"
   },
@@ -2509,7 +2517,43 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.voltdesigngallery.com/new"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/hanging-1"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/ceiling"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/wall/white"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/wall/other-1"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/desk/pre-1940"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/desk/post-1940"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/desk/post-1980"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/other/objects"
+     },
+     {
+      "url": "https://www.voltdesigngallery.com/other/furniture-1"
+     }
+    ],
+    "link_pattern": "voltdesigngallery\\.com/product/\\d+/",
+    "key_pattern": "/product/(\\d+)/",
+    "card_sold": true,
+    "detail_cap": 300
    },
    "note": "JouwWeb site.",
    "design_icons": true,
