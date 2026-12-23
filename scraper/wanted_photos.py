@@ -80,12 +80,16 @@ def read_listing(url, html):
     out["price"] = next((prices[c] for c in ("EUR", "GBP", "USD", *prices) if prices.get(c)), None)
 
     item = re.search(r"1stdibs\.\w+/.*id-(f_\d+)", url)
-    if item and re.search(r'"isSold":true', html):
-        out["sold"] = True
-        if not out["price"]:  # sold pieces have no offers, but the page data keeps the last list price
+    if item:
+        if re.search(r'"isSold":true', html):
+            out["sold"] = True
+        if not out["price"]:
+            # Sold pieces and the German, French and Italian pages have no offers, but the
+            # page's own item record holds the list price ("list price" / "item sold" = it's public).
             m = re.search(rf'"id":"{item.group(1)}","name":"(?:[^"\\]|\\.)*","price":[\d.]+,'
-                          r'"convertedAmounts":\{[^}]*"EUR":([\d.]+)', html)
-            out["price"] = money(m.group(1), "EUR") if m else None
+                          r'"convertedAmounts":\{[^}]*"EUR":([\d.]+)[^}]*\}([^}]*)\}', html)
+            if m and (out.get("sold") or '"list price"' in m.group(2)):
+                out["price"] = money(m.group(1), "EUR")
     return {k: v for k, v in out.items() if v}
 
 
