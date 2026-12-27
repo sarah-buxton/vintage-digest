@@ -342,6 +342,15 @@ def _img_src(img, page_url):
 
 
 # ---------------------------------------------------------------- Squarespace
+def squarespace_photo(p):
+    """The product's main photo. When a product has none set, Squarespace gives an address
+    ending in '/', which loads as an empty placeholder; use the first gallery photo instead."""
+    for url in [p.get("assetUrl")] + [g.get("assetUrl") for g in p.get("items") or []]:
+        if url and not url.endswith("/"):
+            return url
+    return None
+
+
 def read_squarespace(shop, fetch):
     """Squarespace shop pages give their products as JSON when '?format=json' is added."""
     cfg = shop["reader"]
@@ -363,7 +372,7 @@ def read_squarespace(shop, fetch):
                     "key": p["id"],
                     "title": (p.get("title") or "").strip(),
                     "url": base + p.get("fullUrl", ""),
-                    "image": p.get("assetUrl"),
+                    "image": squarespace_photo(p),
                     "price": min(prices) if prices else None,
                     "category": " ".join((p.get("categories") or []) + (p.get("tags") or [])),
                     "available": in_stock,
