@@ -1,4 +1,4 @@
-"""Daily "Design shops" run: what each design shop has listed in the last 30 days.
+"""Daily run for the separate design shops page (docs/design-shops/): what each design shop has listed in the last 30 days.
 
 These shops run on Shopify, whose public product feed is sorted newest first and dates every
 listing, so there is no need to read the whole shop. Prices are requested for the Netherlands:
@@ -17,6 +17,7 @@ SHOPS_FILE = run.ROOT / "data" / "new_in_shops.json"
 STATE_FILE = run.ROOT / "data" / "new_in_state.json"   # {shop: {product id: date first listed}}
 OUT_FILE = run.ROOT / "docs" / "new_in.json"
 KEEP_DAYS = 30
+SPAZIO = "spazio-leone-london"
 MAX_PAGES = 12              # 3,000 listings; reaching this is reported on the page
 RELISTED_AFTER_DAYS = 365   # made in the shop's system this long before going online = relisted
 
@@ -94,6 +95,24 @@ def read_shop(shop, fetch, cutoff, seen):
     return merge_versions(items.values()), note
 
 
+def spazio_leone(cutoff):
+    """New Spazio Leone pieces, copied from the vintage digest, which already checks that shop."""
+    data = run.load(run.OUT_FILE, {"shops": [], "items": []})
+    shop = next((s for s in data["shops"] if s["id"] == SPAZIO), None)
+    if not shop:
+        return None, []
+    items = [dict({k: i[k] for k in ("id", "shop", "title", "url", "image", "price", "price_note", "type")},
+                  brand="", vintage=True, available=True, relisted=False, versions=1,
+                  listed=i["first_seen"] + "T00:00:00+00:00", **{"from": False})
+             for i in data["items"]
+             if i["shop"] == SPAZIO and i["status"] == "live" and not i["baseline"]
+             and i["first_seen"] >= cutoff.date().isoformat()]
+    row = {"id": SPAZIO, "name": shop["name"], "town": shop["town"], "website": shop["website"],
+           "status": "ok" if shop["status"] == "ok" else "error", "last_ok": shop["last_ok"],
+           "note": None if shop["status"] == "ok" else "Couldn't be read"}
+    return row, items
+
+
 def main(fetch, now):
     shops = run.load(SHOPS_FILE, {})["shops"]
     state = run.load(STATE_FILE, {})
@@ -116,6 +135,11 @@ def main(fetch, now):
         rows.append(row)
         items += found
         print(f"[{shop['id']}] {row['status']}: {len(found)} listed in the last {KEEP_DAYS} days {row['note'] or ''}")
+    row, found = spazio_leone(cutoff)
+    if row:
+        rows.append(row)
+        items += found
+        print(f"[{SPAZIO}] {len(found)} copied from the vintage digest")
     items.sort(key=lambda i: i["listed"], reverse=True)
     STATE_FILE.write_text(json.dumps(state, indent=0), encoding="utf8")
     OUT_FILE.write_text(json.dumps({"generated": now.date().isoformat(), "shops": rows, "items": items},

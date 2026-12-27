@@ -27,6 +27,15 @@
 "status": "ok",
 "last_ok": "2026-12-22",
 "note": null
+},
+{
+"id": "spazio-leone-london",
+"name": "Spazio Leone",
+"town": "London",
+"website": "https://www.spazioleone.com",
+"status": "ok",
+"last_ok": "2026-12-26",
+"note": null
 }
 ],
 "items": [
