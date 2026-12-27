@@ -72,7 +72,7 @@
   .price .na { color: var(--muted); font-size: 13px; font-family: inherit; }
   .meta { font-size: 12px; color: var(--muted); }
   body.wanted .bar .group:not(.keep), body.wanted #coverage, body.wanted section.shops, body.wanted #grid { display: none; }
-  body:not(.wanted) #wantedGroup { display: none; }
+  body:not(.wanted) #wantedGroup, body:not(.wanted) #wantedPosted { display: none; }
   #wanted section { margin-bottom: 40px; }
   #wanted h2 { font-family: Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.2; margin: 0 0 4px; }
   #wanted h2 a { color: inherit; }
@@ -122,6 +122,7 @@
     <option value="new">Newest first</option><option value="plow">Price: low to high</option>
     <option value="phigh">Price: high to low</option><option value="near">Nearest shop</option></select></div>
   <div class="group keep" id="wantedGroup"><span class="label">Piece</span><span id="wpieces"></span></div>
+  <div class="group keep" id="wantedPosted"><span class="label">Posted online</span><span id="wposted"></span></div>
   <div class="group keep"><input type="search" id="q" placeholder="Search (e.g. teak, Bauhaus)"></div>
 </div></div>
 
@@ -149,7 +150,7 @@ const VIEWS = [["new", "New"], ["drops", "Price drops"], ["sold", "Sold"], ["all
 const SINCE_DAYS = [1, 3, 7, 14, 30];
 // first day of the window: the latest check counts as day 1
 function sinceFor(n) { const d = new Date(D.generated + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (n - 1)); return d.toISOString().slice(0, 10); }
-const DEFAULTS = { view: "new", since: 7, countries: [], zones: ["Amsterdam", "Within 20 km"], types: TYPES.slice(), pmin: "", pmax: "", noprice: true, shop: "", sort: "new", q: "", wpieces: [] };
+const DEFAULTS = { view: "new", since: 7, countries: [], zones: ["Amsterdam", "Within 20 km"], types: TYPES.slice(), pmin: "", pmax: "", noprice: true, shop: "", sort: "new", q: "", wpieces: [], wposted: 0 };
 
 let D, W = null, WP = {}, WL = {}, shopById = {}, S = load();
 function load() {
@@ -300,7 +301,25 @@ function card(i) {
 }
 
 // Wanted tab: long-term hunted pieces, one section per item, newest listing first.
-function wantedPass(m) {
+// Posting dates come from the listing pages (wanted_photos.json); only some sites state one.
+const WANTED_POSTED = [[0, "Any time"], [3, "Last 3 days"]];
+const postedOn = m => (WL[m.url] || {}).posted || "";
+function postedOk(m) {
+  if (!S.wposted) return true;
+  const d = new Date(); d.setDate(d.getDate() - S.wposted);
+  return postedOn(m) >= d.toLocaleDateString("sv-SE");  // sv-SE gives YYYY-MM-DD
+}
+function postedChips() {
+  const el = $("wposted"); el.innerHTML = "";
+  WANTED_POSTED.forEach(([n, label]) => {
+    const b = document.createElement("button");
+    b.className = "chip" + (S.wposted === n ? " on" : ""); b.textContent = label;
+    b.onclick = () => { S.wposted = n; save(); render(); };
+    el.appendChild(b);
+  });
+}
+const wantedPass = m => postedOk(m) && wantedSearch(m);
+function wantedSearch(m) {
   const q = S.q.trim().toLowerCase();
   return !q || (m.site + " " + m.price + " " + m.notes).toLowerCase().includes(q);
 }
@@ -317,23 +336,25 @@ function wantedChips() {
   W.items.slice().sort((a, b) => wantedLabel(a).localeCompare(wantedLabel(b))).forEach(it => {
     const b = document.createElement("button");
     b.className = "chip" + (S.wpieces.includes(it.name) ? " on" : "");
-    b.textContent = `${wantedLabel(it)} (${(it.matches || []).length})`; b.title = it.name;
+    b.textContent = `${wantedLabel(it)} (${(it.matches || []).filter(postedOk).length})`; b.title = it.name;
     b.onclick = () => { S.wpieces = S.wpieces.includes(it.name) ? S.wpieces.filter(x => x !== it.name) : S.wpieces.concat(it.name); save(); render(); };
     el.appendChild(b);
   });
 }
 function wantedMatches() { return W ? W.items.filter(wantedOn).flatMap(it => (it.matches || []).filter(wantedPass)) : []; }
 function renderWanted() {
-  wantedChips();
+  wantedChips(); postedChips();
   const n = wantedMatches().length, shown = W.items.filter(wantedOn);
   $("count").textContent = `${n} listing${n === 1 ? "" : "s"} for ${shown.length} wanted piece${shown.length === 1 ? "" : "s"} · updated ${fmtDate(W.generated)}`;
+  const undated = S.wposted ? shown.flatMap(it => it.matches || []).filter(m => wantedSearch(m) && !postedOn(m)).length : 0;
+  if (undated) $("count").textContent += ` · ${undated} hidden, posting date not known`;
   const items = W.items.filter(wantedOn).sort((a, b) => (b.matches || []).length - (a.matches || []).length || a.name.localeCompare(b.name));
   $("wanted").innerHTML = items.map(it => {
     const ms = (it.matches || []).filter(wantedPass).sort((a, b) => !!(WL[a.url] || {}).sold - !!(WL[b.url] || {}).sold || (b.date || "").localeCompare(a.date || ""));
     const head = /^https:\/\//.test(it.notion_url || "") ? `<a href="${esc(it.notion_url)}" target="_blank" rel="noopener">${esc(it.name)}</a>` : esc(it.name);
     return `<section><h2>${head}</h2>
       <details class="det"><summary>What I'm looking for</summary><p>${esc(it.details)}</p></details>
-      ${ms.length ? `<div class="grid">${ms.map(wantedCard).join("")}</div>` : `<p class="none">${(it.matches || []).length ? "Nothing matches this search." : "Nothing found yet."}</p>`}</section>`;
+      ${ms.length ? `<div class="grid">${ms.map(wantedCard).join("")}</div>` : `<p class="none">${(it.matches || []).length ? S.wposted ? `Nothing posted in the last ${S.wposted} days.` : "Nothing matches this search." : "Nothing found yet."}</p>`}</section>`;
   }).join("");
 }
 function wantedCard(m) {
@@ -348,7 +369,7 @@ function wantedCard(m) {
   const href = /^https:\/\//.test(m.url || "") ? m.url : "#";
   return `<a class="card" href="${esc(href)}" target="_blank" rel="noopener">${img}
     <div class="body"><div class="title">${esc(m.notes)}</div>
-    <div class="meta">${esc(m.site)} · found ${esc(fmtDate(m.date))}</div>
+    <div class="meta">${esc(m.site)} ${x.posted ? ` · posted ${esc(fmtDate(x.posted))}${x.posted.slice(0, 4) === W.generated.slice(0, 4) ? "" : " " + esc(x.posted.slice(0, 4))}` : ""} · found ${esc(fmtDate(m.date))}</div>
     <div class="price">${price ? esc(price) : `<span class="na">Price not shown</span>`}</div></div></a>`;
 }
 
