@@ -1,0 +1,7 @@
+{
+ "shops": [
+  {"id": "frozen-fountain", "name": "Frozen Fountain", "town": "Amsterdam", "base": "https://frozenfountain.com"},
+  {"id": "oblist", "name": "The Oblist", "town": "Online", "base": "https://oblist.com"},
+  {"id": "abask", "name": "Abask", "town": "Online", "base": "https://www.abask.com"}
+ ]
+}
