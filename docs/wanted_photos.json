@@ -657,7 +657,9 @@
       "gone": true,
       "checked": "2026-12-28"
     },
-    "https://www.incollect.com/listings/furniture/lighting/winkelman-van-der-bijl-amsterdam-school-of-design-metal-cut-out-table-lamp-winkelman-van-der-bijl-824022": {},
+    "https://www.incollect.com/listings/furniture/lighting/winkelman-van-der-bijl-amsterdam-school-of-design-metal-cut-out-table-lamp-winkelman-van-der-bijl-824022": {
+      "checked": "2026-12-28"
+    },
     "https://www.catawiki.com/en/l/105431995-chandelier-metal-copper-amsterdam-school-lamp": {
       "gone": true,
       "checked": "2026-12-28"
@@ -1160,7 +1162,8 @@
       "checked": "2026-12-27"
     },
     "https://www.chairish.com/product/26072271/lampampe-lamp-by-ingo-maurer-1980s": {
-      "price": "$11,246"
+      "price": "$11,246",
+      "checked": "2026-12-28"
     },
     "https://www.1stdibs.com/furniture/lighting/table-lamps/lampampe-table-lamp-ingo-maurer/id-f_1347728": {
       "price": "€1,432",
@@ -1382,13 +1385,17 @@
       "checked": "2026-12-28"
     },
     "https://www.chairish.com/product/37265190/uranus-table-lamp-by-max-sauze-france-1970s": {
-      "price": "$439"
+      "price": "$439",
+      "checked": "2026-12-28"
     },
     "https://www.chairish.com/product/6984256/sirius-lamp-by-max-sauze-1970s": {
-      "price": "$1,350"
+      "price": "$1,350",
+      "checked": "2026-12-28"
     },
     "https://www.chairish.com/product/27981114/mid-century-modern-table-lamp-by-max-suaze-1970": {
-      "price": "$1,872"
+      "price": "$1,872",
+      "gone": true,
+      "checked": "2026-12-28"
     },
     "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-de-bureau-uranus-par-max-sauze-vers-1970/id-f_44349102": {
       "price": "€476",
@@ -1514,13 +1521,17 @@
       "checked": "2026-12-27"
     },
     "https://www.chairish.com/product/31477930/vintage-nestore-tabel-lamp-from-artemide-1990s": {
-      "price": "$535"
+      "price": "$535",
+      "checked": "2026-12-28"
     },
     "https://catawiki.com/en/l/89302065-artemide-carlo-forcolini-desk-lamp-nestor-metal-plastic-nestor-lamp": {
       "gone": true,
       "checked": "2026-12-28"
     },
-    "https://www.pamono.com/xxl-nestore-terra-floor-lamp-by-carlo-forcolini-for-artemide-1980s": {},
+    "https://www.pamono.com/xxl-nestore-terra-floor-lamp-by-carlo-forcolini-for-artemide-1980s": {
+      "price": "$4,380",
+      "checked": "2026-12-28"
+    },
     "https://www.chairish.com/product/35454242/nestore-floor-lamp-by-carlo-forcolini-for-artemide-1991": {
       "gone": true,
       "checked": "2026-12-28"
@@ -2163,8 +2174,14 @@
       "checked": "2026-12-28"
     },
     "https://www.vinterior.co/lighting/table-lamps/ingo-maurer-lampampe-table-lamp-germany-1980-sku44447569": {},
-    "https://www.proantic.com/en/1302144-vintage-lamp-60s-70s-max-sauze-space-age.html": {},
-    "https://www.proantic.com/en/1079040-aluminum-lamp-by-max-sauze-design-1960-70.html": {},
+    "https://www.proantic.com/en/1302144-vintage-lamp-60s-70s-max-sauze-space-age.html": {
+      "price": "€270",
+      "checked": "2026-12-28"
+    },
+    "https://www.proantic.com/en/1079040-aluminum-lamp-by-max-sauze-design-1960-70.html": {
+      "price": "€170",
+      "checked": "2026-12-28"
+    },
     "https://www.proantic.com/en/1487413-max-sauze-vintage-table-lamp.html": {
       "gone": true,
       "checked": "2026-12-28"
@@ -2440,22 +2457,28 @@
     },
     "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2452611690-artemide-nestore-balanslamp-tavola-terra-en-terra-xl": {
       "price": "€175",
-      "posted": "2026-10-11"
+      "posted": "2026-10-11",
+      "checked": "2026-12-28"
     },
     "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2446989201-artemide-nestore-lettura-zwart-design-dimbare-lamp": {
       "price": "€350",
-      "posted": "2026-09-26"
+      "posted": "2026-09-26",
+      "checked": "2026-12-28"
     },
     "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2474230461-artemide-design-vloerlamp-nestore-terra": {
       "price": "€350",
-      "posted": "2026-12-06"
+      "posted": "2026-12-06",
+      "checked": "2026-12-28"
     },
     "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2458547242-artemide-nestore-xxl": {
-      "posted": "2026-10-27"
+      "posted": "2026-10-27",
+      "checked": "2026-12-28"
     },
     "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2466188582-artemide-nestore-terra-design-vloerlamp-dimmer": {
       "price": "€350",
-      "posted": "2026-11-15"
+      "posted": "2026-11-15",
+      "gone": true,
+      "checked": "2026-12-28"
     },
     "https://www.whoppah.com/products/art-deco-model-259-spider-table-by-jindrich-halabala-for-up-zavody-1930s-XZ5ZUDRW88SC": {},
     "https://www.whoppah.com/products/vintage-spider-coffee-table-by-jindrich-halabala-czechoslovakia-1930-N3LI5PWUYQFS": {},
@@ -2879,6 +2902,165 @@
       "checked": "2026-12-28"
     },
     "https://www.incollect.com/listings/furniture/lighting/amsterdam-school-table-lamp-with-carved-foliate-decoration-netherlands-1920s-851834": {
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/26866226/art-deco-spider-table-in-walnut-attributed-to-jindrich-halabala-czechoslovakia-1940s": {
+      "price": "$2,128",
+      "checked": "2026-12-28"
+    },
+    "https://chairish.com/product/6479929/amsterdam-school-clock-1920s": {
+      "price": "$3,856",
+      "checked": "2026-12-28"
+    },
+    "https://ikones-interior.com/products/vintage-nestore-lettura-floor-lamp-by-carlo-forcolini-for-artemide-1988": {
+      "price": "€950",
+      "checked": "2026-12-28"
+    },
+    "https://www.yestersen.com/en/p/side-table-spider-h-259-brown-wood-by-j-halabala-czechoslovakia-1940s-6897": {
+      "price": "PLN 3,950",
+      "checked": "2026-12-28"
+    },
+    "https://www.fl-antiques.com/en/product-page/rare-reproduction-lithographie-pablo-picasso": {
+      "price": "€600",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/34040230/amsterdamse-school-table-lamp-by-h-steinpatz": {
+      "price": "$2,362",
+      "checked": "2026-12-28"
+    },
+    "https://chairish.com/product/10985656/amsterdamse-school-side-table-by-piet-kramer-1890s": {
+      "price": "$1,406",
+      "checked": "2026-12-28"
+    },
+    "https://www.yestersen.com/en/p/coffee-table-h-259-brown-beech-oak-by-j-halabala-up-zavody-czech-republic-1960s-29195": {
+      "price": "PLN 2,366",
+      "checked": "2026-12-28"
+    },
+    "https://www.incollect.com/node/834639": {
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/26210533/amsterdamse-school-table-lamp-by-h-steinpatz-1920s": {
+      "price": "$2,227",
+      "checked": "2026-12-28"
+    },
+    "https://chairish.com/product/8928628/vintage-postmodern-italian-nestore-table-lamp-by-carlo-forcolini-for-artemide-1980s": {
+      "price": "$1,687",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/28532469/naive-amsterdam-school-standing-lamp-1920s": {
+      "price": "$4,049",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/25658795/art-deco-amsterdamse-school-wood-rocket-shaped-table-lamp-1920s": {
+      "price": "$3,320",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/28832899/art-deco-amsterdam-school-table-lamp-by-piet-kramer-1920s": {
+      "price": "$3,481",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/35293901/amsterdam-school-table-lamp-with-carved-foliate-decoration-netherlands-1920s": {
+      "price": "$857",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/31909262/art-deco-amsterdam-school-desk-by-hildo-krop-for-the-brothers-monsieur-steenwijk-1920s": {
+      "price": "$13,388",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/34027526/art-deco-amsterdam-school-armoire-by-hildo-krop-for-gebroeders-monsieur-1920s": {
+      "price": "$12,317",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/16474891/art-deco-amsterdam-school-oak-cabinet-by-hildo-krop-1920s": {
+      "price": "$5,891",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/3727998/art-deco-amsterdam-school-walnut-tea-cabinet-by-hildo-krop-for-t-woonhuys": {
+      "price": "$4,231",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/25662596/art-deco-amsterdam-school-serving-cabinet-attributed-to-hildo-krop-1920s": {
+      "price": "$2,410",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/22280890/art-deco-extendable-dining-room-table-by-piet-kramer-1920s": {
+      "price": "$15,529",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/24723200/piet-kramer-art-deco-amsterdam-school-cabinet-with-drawers-1930s-by-piet-kramer-1920s": {
+      "price": "$5,891",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/31707757/amsterdam-school-standing-lamp-1920s": {
+      "price": "$3,711",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/35323243/art-deco-amsterdam-school-floor-lamp-from-amsterdamsche-kunstsmederij-1920s": {
+      "price": "$5,302",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/35529732/amsterdam-school-table-lamp-in-wrought-iron-with-parchment-shade-1930s": {
+      "price": "$3,160",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/31890603/amsterdam-school-hanging-lamp-in-copper-and-linen-from-johanna-van-eijbergen-1920s": {
+      "price": "$1,472",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/36660385/amsterdam-school-stained-glass-floor-light-1920s": {
+      "price": "$2,812",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/31818027/modernist-spider-table-by-jindrich-halabala-former-czechoslovakia-1940s": {
+      "price": "$810",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/26746363/art-deco-spider-table-in-oak-by-j-halabala-for-up-zavody-1940s": {
+      "price": "$643",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/26745935/czech-art-deco-spider-table-in-oak-attributed-to-j-halabala-for-up-zavody-1940s": {
+      "price": "$590",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/24170955/h-259-spider-coffee-table-by-jindrich-halabala-1940s": {
+      "price": "$731",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/18465240/vintage-h-259-coffee-table-by-jindrich-halabala-for-up-zavody-1950s": {
+      "price": "$557",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/35137946/art-deco-amsterdam-school-table-lamp-by-amsterdamsche-kunstsmederij-1920s": {
+      "price": "$2,946",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/36691709/spider-side-table-by-jindrich-halabala-1950s": {
+      "price": "$622",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/25632143/mid-century-table-lamp-in-goatskin-and-wrought-iron-1950s": {
+      "price": "$3,168",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/37264899/sirius-table-lamp-by-max-sauze-france-1970s": {
+      "price": "$788",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/28073122/nestore-desk-lamp-by-carlo-forcolini-for-artemide-1990s": {
+      "price": "$709",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/15497115/desk-lamp-by-carlo-forcolinis-for-artemide-1991": {
+      "price": "$1,125",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/25647097/nestore-lettura-floor-lamp-by-carlo-forcolini-for-artemide-1988": {
+      "price": "$2,047",
+      "checked": "2026-12-28"
+    },
+    "https://www.chairish.com/product/3891621/antique-amsterdam-school-table-lamp": {
+      "price": "$1,344",
       "checked": "2026-12-28"
     }
   },
