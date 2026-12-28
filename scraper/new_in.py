@@ -1,6 +1,7 @@
 """Daily run for the separate design shops page (docs/design-shops/): what each design shop has listed in the last 30 days.
 
-These shops run on Shopify, whose public product feed is sorted newest first and dates every
+A shop marked "paused" in data/new_in_shops.json is skipped and left off the page. Béton Brut runs on
+WordPress and has its own reader below. The other shops run on Shopify, whose public product feed is sorted newest first and dates every
 listing, so there is no need to read the whole shop. Prices are requested for the Netherlands:
 without that, Shopify can answer GitHub's servers (outside Europe) in another currency.
 """
@@ -9,6 +10,8 @@ import json
 import re
 import sys
 import traceback
+
+from bs4 import BeautifulSoup
 
 import run
 from readers import http_status
@@ -24,7 +27,7 @@ RELISTED_AFTER_DAYS = 365   # made in the shop's system this long before going o
 NOT_HOMEWARE = re.compile(r"\bsocks?\b|loungewear|pyjama|pajama|\brobes?\b|slippers|gift ?card|cadeaubon", re.I)
 TYPES = [  # the shop's own product type is tried first, then the title; first match wins
     ("Textiles & rugs", r"\brugs?\b|kilim|carpet|cushion|blanket|throw|towel|textile|linen|bedding|pillow|quilt|tablecloth|bedspread|tapestry"),
-    ("Tableware", r"glasses|tumbler|highball|decanter|pitcher|plate|serv(ing|eware)|cutlery|tableware|tea ?pot|coffee|napkin|"
+    ("Tableware", r"glasses|tumbler|highball|decanter|pitcher|plate|serv(ing|eware)|cutlery|tableware|tea ?pot|coffee(?! ?table)|napkin|"
                   r"placemat|coaster|chopstick|cocktail|champagne|ice bucket|bottle|chopping|sauces|mug|\bcups?\b|dessert"),
     ("Decor & art", r"desk (set|accessor)|vide.?poche|catchall|\bframes?\b|tissue|\bbox(es)?\b|basket|waste|humidor|candle|trays?\b|umbrella"),
 ] + run.TYPES
@@ -95,6 +98,45 @@ def read_shop(shop, fetch, cutoff, seen):
     return merge_versions(items.values()), note
 
 
+def read_beton_brut(shop, fetch, cutoff, old):
+    """Béton Brut (London): dated WordPress posts. Sold pieces move to the "archive" category.
+    The price is only on the piece's own page, which is read again only when the shop has changed it.
+    Prices are in pounds, shown as the shop writes them and not converted."""
+    api = f"{shop['base']}/wp-json/wp/v2"
+    names = {c["id"]: c["slug"] for c in json.loads(fetch(f"{api}/categories?per_page=100"))}
+    after = cutoff.strftime("%Y-%m-%dT%H:%M:%S")
+    items = []
+    for page in range(1, 6):
+        posts = json.loads(fetch(f"{api}/posts?per_page=100&page={page}&after={after}"))
+        for p in posts:
+            cats = {names.get(c, "") for c in p.get("categories") or []}
+            if not cats & {"products", "archive"} or cats <= {"products", "hire"}:
+                continue  # shop news, or a piece only for hire
+            iid = f"{shop['id']}:{p['id']}"
+            title = BeautifulSoup(p["title"]["rendered"], "html.parser").get_text().strip()
+            if run.EXCLUDE.search(title) or NOT_HOMEWARE.search(title):
+                continue
+            known = old.get(iid)
+            if known and known.get("modified") == p["modified_gmt"]:
+                image, price_note = known["image"], known["price_note"]
+            else:
+                soup = BeautifulSoup(fetch(p["link"]), "html.parser")
+                img = soup.select_one("#single_images img[src]")
+                image = run.bigger_image(img["src"]) if img else None
+                price_note = next((h.get_text(" ", strip=True) for h in soup.select("#single_info h2") if "£" in h.get_text()), None)
+            kind = "Seating" if "seating" in cats else "Lighting" if "lighting" in cats else classify("", title)
+            items.append({
+                "id": iid, "shop": shop["id"], "title": title, "brand": "", "url": p["link"], "image": image,
+                "price": None, "price_note": price_note, "from": False, "versions": 1,
+                "type": "Decor & art" if kind == "Other" and "art" in cats else kind,
+                "vintage": "contemporary" not in cats, "listed": p["date_gmt"] + "+00:00", "modified": p["modified_gmt"],
+                "relisted": False, "available": "archive" not in cats,
+            })
+        if len(posts) < 100:
+            break
+    return items, None
+
+
 def spazio_leone(cutoff):
     """New Spazio Leone pieces, copied from the vintage digest, which already checks that shop."""
     data = run.load(run.OUT_FILE, {"shops": [], "items": []})
@@ -114,7 +156,7 @@ def spazio_leone(cutoff):
 
 
 def main(fetch, now):
-    shops = run.load(SHOPS_FILE, {})["shops"]
+    shops = [s for s in run.load(SHOPS_FILE, {})["shops"] if not s.get("paused")]
     state = run.load(STATE_FILE, {})
     before = run.load(OUT_FILE, {"shops": [], "items": []})
     old_rows = {s["id"]: s for s in before["shops"]}
@@ -123,7 +165,10 @@ def main(fetch, now):
     for shop in shops:
         row = {"id": shop["id"], "name": shop["name"], "town": shop["town"], "website": shop["base"]}
         try:
-            found, note = read_shop(shop, fetch, cutoff, state.setdefault(shop["id"], {}))
+            if shop.get("reader") == "beton_brut":
+                found, note = read_beton_brut(shop, fetch, cutoff, {i["id"]: i for i in before["items"]})
+            else:
+                found, note = read_shop(shop, fetch, cutoff, state.setdefault(shop["id"], {}))
             row.update(status="ok", last_ok=now.date().isoformat(), note=note)
         except Exception as e:  # one broken shop must not stop the others: keep showing what we had
             traceback.print_exc()
