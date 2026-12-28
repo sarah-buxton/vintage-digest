@@ -1,0 +1,12 @@
+name: diag
+on:
+  push:
+    branches: [self-check]
+    paths: ["scraper/diag.py"]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -r requirements.txt && python -u scraper/diag.py
