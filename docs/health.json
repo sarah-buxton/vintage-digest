@@ -1,24 +1,15 @@
 {
  "generated": "2026-12-28",
  "totals": {
-  "pieces": 19626,
-  "photos_tested": 1068,
+  "pieces": 19712,
+  "photos_tested": 1065,
   "photos_broken": 0,
-  "no_photo": 1,
-  "no_price": 2530,
-  "price_not_read_yet": 826,
+  "no_photo": 0,
+  "no_price": 2019,
+  "price_not_read_yet": 530,
   "photos_repaired": 0
  },
- "problems": [
-  {
-   "shop": "pled-maarheeze",
-   "kind": "photo",
-   "text": "1 pieces have no photo",
-   "examples": [
-    "https://pledvintage.nl/product/oude-schoolprent-met-flamingos/"
-   ]
-  }
- ],
+ "problems": [],
  "shops": [
   {
    "id": "brocanteurs-amsterdam",
@@ -454,11 +445,11 @@
   },
   {
    "id": "redesignable-bergen-op-zoom",
-   "pieces": 64,
-   "photos_tested": 11,
+   "pieces": 60,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 4,
+   "no_price": 1,
    "price_not_read_yet": 0
   },
   {
@@ -652,11 +643,11 @@
   },
   {
    "id": "veenbrink-design-den-bosch",
-   "pieces": 9,
-   "photos_tested": 8,
+   "pieces": 6,
+   "photos_tested": 6,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 3,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -711,15 +702,6 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 19,
-   "price_not_read_yet": 0
-  },
-  {
-   "id": "room-light-design",
-   "pieces": 9,
-   "photos_tested": 8,
-   "photos_broken": 0,
-   "no_photo": 0,
-   "no_price": 9,
    "price_not_read_yet": 0
   },
   {
@@ -782,7 +764,7 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 12,
+   "no_price": 9,
    "price_not_read_yet": 0
   },
   {
@@ -796,11 +778,11 @@
   },
   {
    "id": "amsterdam-modernism-cruquius",
-   "pieces": 411,
+   "pieces": 326,
    "photos_tested": 18,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 89,
+   "no_price": 4,
    "price_not_read_yet": 0
   },
   {
@@ -823,11 +805,11 @@
   },
   {
    "id": "smuk-collectables-roosendaal",
-   "pieces": 80,
+   "pieces": 70,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 12,
+   "no_price": 2,
    "price_not_read_yet": 0
   },
   {
@@ -881,7 +863,7 @@
    "photos_tested": 13,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 96,
+   "no_price": 2,
    "price_not_read_yet": 0
   },
   {
@@ -922,11 +904,11 @@
   },
   {
    "id": "pled-maarheeze",
-   "pieces": 342,
+   "pieces": 336,
    "photos_tested": 10,
    "photos_broken": 0,
-   "no_photo": 1,
-   "no_price": 8,
+   "no_photo": 0,
+   "no_price": 2,
    "price_not_read_yet": 0
   },
   {
@@ -940,7 +922,7 @@
   },
   {
    "id": "howaboutout-zuidbroek",
-   "pieces": 134,
+   "pieces": 130,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -953,8 +935,8 @@
    "photos_tested": 16,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 659,
-   "price_not_read_yet": 648
+   "no_price": 361,
+   "price_not_read_yet": 352
   },
   {
    "id": "the-house-of-cool-tilburg",
@@ -1026,6 +1008,15 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 13,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "room-light-design",
+   "pieces": 207,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
    "price_not_read_yet": 0
   }
  ]
