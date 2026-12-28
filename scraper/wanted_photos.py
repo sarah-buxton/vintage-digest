@@ -81,9 +81,7 @@ def read_listing(url, html):
                 o = node.get("offers") or []
                 offers += [x for x in (o if isinstance(o, list) else [o]) if isinstance(x, dict)]
     out = {}
-    # The offers decide; a page without them may still state its stock elsewhere (e.g. KADER design)
-    stock = [str(o.get("availability")) for o in offers] or re.findall(r"schema\.org\\?/(\w*Stock|SoldOut)\b", html)
-    if stock and all(re.search("OutOfStock|SoldOut", a) for a in stock):
+    if offers and all(re.search("OutOfStock|SoldOut", str(o.get("availability"))) for o in offers):
         out["sold"] = True
     prices = {}
     for o in offers:
