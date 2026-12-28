@@ -93,6 +93,13 @@ def read_listing(url, html):
     # 1stDibs lists one offer per currency: take euros where there are any
     out["price"] = next((prices[c] for c in ("EUR", "GBP", "USD", *prices) if prices.get(c)), None)
 
+    if not out["price"]:  # e.g. Pamono, Squarespace shops
+        def meta(name):
+            t = re.search(rf'<meta[^>]+property="{name}"[^>]+content="([^"]+)"', html)
+            return t and t.group(1)
+        for prefix in ("og:price", "product:price"):
+            out["price"] = out["price"] or money(meta(f"{prefix}:amount") or 0, meta(f"{prefix}:currency"))
+
     item = re.search(r"1stdibs\.\w+/.*id-(f_\d+)", url)
     if item:
         if re.search(r'"isSold":true', html):
@@ -218,6 +225,8 @@ def main():
             r = session.get(url, timeout=30)
             status = r.status_code
             r.raise_for_status()
+            if status != 200 or len(r.text) < 3000:  # e.g. Selency's "prove you're a browser" page
+                raise RuntimeError("an empty page instead of the listing")
             page_ok = True
             refused[host] = 0
             info = read_listing(url, r.text)
@@ -228,11 +237,6 @@ def main():
                 info["posted"] = posted
                 dated += 1
             listings[url] = {**info, "checked": today.isoformat()}
-            if not info.get("price") or "selency" in url:  # DEBUG
-                t = r.text
-                print("DBG", url[:90], r.status_code, len(t), re.findall(r"<title[^>]*>([^<]{0,80})", t)[:1],
-                      [t[max(0, x.start() - 50):x.end() + 60].replace("\n", " ") for x in re.finditer(r'(?i)[^a-z]price[^a-z]|[€$£]\\s?\\d', t)][:4],
-                      re.findall(r'https?://[^"\'\\\\ ]+?\\.(?:jpe?g|webp|png)', t)[:4])
             print(f"  {info.get('price', 'no price'):10} {'SOLD' if info.get('sold') else '    '} {url}")
             image = read_detail(url, lambda _u, text=r.text: text).get("image")
         except Exception as e:  # blocked, gone, timed out
