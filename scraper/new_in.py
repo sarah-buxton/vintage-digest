@@ -1,7 +1,7 @@
 """Daily run for the separate design shops page (docs/design-shops/): what each design shop has listed in the last 30 days.
 
 A shop marked "paused" in data/new_in_shops.json is skipped and left off the page. Béton Brut runs on
-WordPress and has its own reader below. The other shops run on Shopify, whose public product feed is sorted newest first and dates every
+WordPress and 8 Holland Street on a custom site; both have their own reader below. The other shops run on Shopify, whose public product feed is sorted newest first and dates every
 listing, so there is no need to read the whole shop. Prices are requested for the Netherlands:
 without that, Shopify can answer GitHub's servers (outside Europe) in another currency.
 """
@@ -10,6 +10,7 @@ import json
 import re
 import sys
 import traceback
+from urllib.parse import quote_plus
 
 from bs4 import BeautifulSoup
 
@@ -137,6 +138,70 @@ def read_beton_brut(shop, fetch, cutoff, old):
     return items, None
 
 
+HOLLAND_CATEGORIES = ["Artwork", "Ceramics, Glass & Objects", "Furniture", "Lighting", "Mirrors", "Rugs & Textiles", "Homeware"]
+HOLLAND_TYPES = {"Artwork": "Decor & art", "Mirrors": "Decor & art", "Lighting": "Lighting", "Rugs & Textiles": "Textiles & rugs"}
+OLD_PERIOD = re.compile(r"\b1[0-9]\d\d(?:'?s)?\b|\b200[0-5]\b|\b1?\d(?:st|nd|rd|th)[ -]c(?:entury|\b)|\b20th[ -]c|"
+                        r"mid[ -]century|antique|vintage|art deco|art nouveau|georgian|victorian|edwardian", re.I)
+
+
+def page_data(html):
+    """The data a Next.js page carries in its script tags, joined into one text."""
+    parts = re.findall(r"<script[^>]*>self\.__next_f\.push\((\[1,.*?\])\)</script>", html, re.S)
+    return "".join(json.loads(p)[1] for p in parts)
+
+
+def is_old(period, description):
+    """The shop's own period decides; its description only when it gives no period."""
+    period = "" if (period or "").lower() in ("", "$undefined", "unknown") else period
+    return bool(OLD_PERIOD.search(period or description or ""))
+
+
+def read_holland_street(shop, fetch, cutoff, old):
+    """8 Holland Street (London): each category page carries its 40 newest pieces, with the date they went online.
+    The site's robots.txt closes /api/, so only the public pages are read. The period (new or vintage) is only on
+    the piece's own page, which is read again only when the shop has changed it.
+    Prices are in pounds, shown as the shop writes them and not converted."""
+    items, full = {}, {}
+    for category in HOLLAND_CATEGORIES:
+        data = page_data(fetch(f"{shop['base']}/catalogue?category={quote_plus(category)}"))
+        listing = json.JSONDecoder().raw_decode(data, data.index("{", data.index('"initialPage":')))[0]
+        pieces = listing["objects"]
+        if listing["hasMore"] and pieces and day(pieces[-1]["publishedAt"]) >= cutoff:
+            full[category] = pieces[-1]["publishedAt"]  # more than 40 new pieces: older ones have dropped off this page
+        for p in pieces:
+            iid, kind, title = f"{shop['id']}:{p['id'].removeprefix('engine-item-')}", p["category"], p["name"].strip()
+            if iid in items or day(p["publishedAt"]) < cutoff:
+                continue
+            if kind != "Artwork" and (run.EXCLUDE.search(title) or NOT_HOMEWARE.search(title)):
+                continue
+            url, changed = f"{shop['base']}/{p['slug']}", p["updatedAt"]
+            known = old.get(iid)
+            if known and known.get("modified") == changed:
+                vintage = known["vintage"]
+            else:
+                try:
+                    detail = page_data(fetch(url))
+                    field = lambda k: json.loads((re.search(rf'"{k}":\s*("(?:[^"\\]|\\.)*")', detail) or [0, '""'])[1])
+                    vintage = is_old(field("period"), field("description"))
+                except Exception as e:  # try this piece again tomorrow
+                    print(f"  {url}: {type(e).__name__}: {e}")
+                    vintage, changed = known["vintage"] if known else False, None
+            images = p.get("cdnImages") or p.get("images") or []
+            price = p.get("price") if p.get("showPrice") else None
+            subs = p.get("subcategory") or []
+            items[iid] = {
+                "id": iid, "shop": shop["id"], "title": title, "brand": p.get("designer") or "", "url": url,
+                "image": images[0] if images else None, "price": None, "price_note": f"£{price:,.0f}" if price else None,
+                "from": False, "versions": 1, "type": HOLLAND_TYPES.get(kind) or classify(" ".join(subs), title),
+                "category": kind, "vintage": vintage, "listed": p["publishedAt"], "modified": changed,
+                "relisted": False, "available": p.get("availability") == "Available",
+            }
+    for iid, it in old.items():  # keep pieces that only dropped off a full category page
+        if it["shop"] == shop["id"] and iid not in items and day(it["listed"]) >= cutoff and it["listed"] < full.get(it.get("category"), ""):
+            items[iid] = it
+    return list(items.values()), None
+
+
 def spazio_leone(cutoff):
     """New Spazio Leone pieces, copied from the vintage digest, which already checks that shop."""
     data = run.load(run.OUT_FILE, {"shops": [], "items": []})
@@ -155,6 +220,9 @@ def spazio_leone(cutoff):
     return row, items
 
 
+OWN_READERS = {"beton_brut": read_beton_brut, "holland_street": read_holland_street}
+
+
 def main(fetch, now):
     shops = [s for s in run.load(SHOPS_FILE, {})["shops"] if not s.get("paused")]
     state = run.load(STATE_FILE, {})
@@ -165,8 +233,8 @@ def main(fetch, now):
     for shop in shops:
         row = {"id": shop["id"], "name": shop["name"], "town": shop["town"], "website": shop["base"]}
         try:
-            if shop.get("reader") == "beton_brut":
-                found, note = read_beton_brut(shop, fetch, cutoff, {i["id"]: i for i in before["items"]})
+            if shop.get("reader") in OWN_READERS:
+                found, note = OWN_READERS[shop["reader"]](shop, fetch, cutoff, {i["id"]: i for i in before["items"]})
             else:
                 found, note = read_shop(shop, fetch, cutoff, state.setdefault(shop["id"], {}))
             row.update(status="ok", last_ok=now.date().isoformat(), note=note)
