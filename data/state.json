@@ -1060,10 +1060,10 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-28",
-"last_count": 64,
+"last_count": 60,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 3
+"sold_rules": 4
 },
 "hervinter-dedemsvaart": {
 "baseline_done": true,
@@ -1524,7 +1524,7 @@
 "last_count": 41,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 3
+"sold_rules": 4
 },
 "puttenaers-diest": {
 "baseline_done": true,
@@ -1564,10 +1564,10 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-28",
-"last_count": 9,
+"last_count": 6,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 3
+"sold_rules": 4
 },
 "tijdperk-tubbergen": {
 "baseline_done": true,
@@ -164117,7 +164117,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -164125,7 +164125,9 @@ null
 2000.0
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false,
+"sold_on": "2026-12-28"
 },
 "redesignable-bergen-op-zoom:17159": {
 "shop": "redesignable-bergen-op-zoom",
@@ -164611,7 +164613,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -164620,7 +164622,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": false
 },
 "redesignable-bergen-op-zoom:16673": {
 "shop": "redesignable-bergen-op-zoom",
@@ -164859,7 +164862,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -164868,7 +164871,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": false
 },
 "redesignable-bergen-op-zoom:16396": {
 "shop": "redesignable-bergen-op-zoom",
@@ -213391,7 +213395,7 @@ null
 "title": "Amanta modular sofa by Mario Bellini for B&B Italia. 1978 €4750 incl. BTW",
 "url": "https://studio-rafe.com/products/amanta-modular-sofa-by-mario-bellini-for-bb-italia-1978/",
 "image": "https://studio-rafe.com/wp-content/uploads/2026/07/Amanta-sofa-modules-by-Mario-Bellini-for-BB-Italia.-1978-75.jpg",
-"price": 1978.0,
+"price": 4750.0,
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
@@ -213399,7 +213403,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-16",
+"2026-12-28",
 null
 ]
 ],
@@ -213439,7 +213443,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-16",
+"2026-12-28",
 null
 ]
 ],
@@ -213451,7 +213455,7 @@ null
 "title": "Spazio series Sideboard by Studio BBPR for Olivetti. Circa 1960 €3800 incl. BTW",
 "url": "https://studio-rafe.com/products/spazio-series-sideboard-by-studio-bbpr-for-olivetti-circa-1960/",
 "image": "https://studio-rafe.com/wp-content/uploads/2026/05/Spazio-series-Sideboard-by-Studio-BBPR-for-Olivetti.-Circa-1960-28.jpg",
-"price": 1960.0,
+"price": 3800.0,
 "type": "Storage",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
@@ -213459,7 +213463,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-16",
+"2026-12-28",
 null
 ]
 ],
@@ -213471,7 +213475,7 @@ null
 "title": "Spazio series storage cabinet by Studio BBPR for Olivetti. Circa 1960 €1250 incl. BTW",
 "url": "https://studio-rafe.com/products/spazio-series-storage-cabinet-by-studio-bbpr-for-olivetti-circa-1960/",
 "image": "https://studio-rafe.com/wp-content/uploads/2026/05/Spazio-series-storage-cabinet-by-Studio-BBPR-for-Olivetti.-Circa-1960-13.jpg",
-"price": 1960.0,
+"price": 1250.0,
 "type": "Storage",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
@@ -213479,7 +213483,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-16",
+"2026-12-28",
 null
 ]
 ],
@@ -213707,7 +213711,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -213716,7 +213720,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "veenbrink-design-den-bosch:/product/hans-agne-jakobsson-design-pendant-light-sweden-1960s": {
 "shop": "veenbrink-design-den-bosch",
@@ -213727,7 +213732,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -213736,7 +213741,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "veenbrink-design-den-bosch:/product/wilhelm-vest-dynamic-pendant-light-for-vest-leuchten-austria-60s": {
 "shop": "veenbrink-design-den-bosch",
@@ -213766,7 +213772,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -213775,7 +213781,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "kristof-de-sy:233884": {
 "shop": "kristof-de-sy",
@@ -219741,7 +219748,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219761,7 +219768,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219781,7 +219788,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219801,7 +219808,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219821,7 +219828,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219841,7 +219848,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219861,7 +219868,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219881,7 +219888,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219901,7 +219908,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219921,7 +219928,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219941,7 +219948,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219961,7 +219968,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -219981,7 +219988,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220001,7 +220008,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220021,7 +220028,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220041,7 +220048,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220061,7 +220068,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220081,7 +220088,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220101,7 +220108,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220121,7 +220128,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220141,7 +220148,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220161,7 +220168,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220181,7 +220188,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220201,7 +220208,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220221,7 +220228,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220241,7 +220248,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220261,7 +220268,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220281,7 +220288,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220301,7 +220308,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220321,7 +220328,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220341,7 +220348,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220361,7 +220368,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220381,7 +220388,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220401,7 +220408,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220421,7 +220428,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220441,7 +220448,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220461,7 +220468,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220481,7 +220488,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220501,7 +220508,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220521,7 +220528,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220541,7 +220548,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220561,7 +220568,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220581,7 +220588,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220601,7 +220608,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220621,7 +220628,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220641,7 +220648,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220661,7 +220668,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220681,7 +220688,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220701,7 +220708,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220721,7 +220728,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220741,7 +220748,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220761,7 +220768,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220781,7 +220788,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220801,7 +220808,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220821,7 +220828,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220841,7 +220848,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220861,7 +220868,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220881,7 +220888,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220901,7 +220908,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220921,7 +220928,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220941,7 +220948,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220961,7 +220968,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -220981,7 +220988,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221001,7 +221008,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221021,7 +221028,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221041,7 +221048,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221061,7 +221068,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221081,7 +221088,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221101,7 +221108,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221121,7 +221128,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221141,7 +221148,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221161,7 +221168,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221181,7 +221188,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221201,7 +221208,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221221,7 +221228,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221241,7 +221248,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221261,7 +221268,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221281,7 +221288,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221301,7 +221308,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221321,7 +221328,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221341,7 +221348,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221361,7 +221368,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221381,7 +221388,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221401,7 +221408,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221421,7 +221428,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221441,7 +221448,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221461,7 +221468,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221481,7 +221488,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221501,7 +221508,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221521,7 +221528,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221541,7 +221548,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221561,7 +221568,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221581,7 +221588,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221601,7 +221608,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221621,7 +221628,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221641,7 +221648,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221661,7 +221668,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221681,7 +221688,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221701,7 +221708,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221721,7 +221728,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221741,7 +221748,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221761,7 +221768,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221781,7 +221788,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221801,7 +221808,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221821,7 +221828,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221841,7 +221848,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221861,7 +221868,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221881,7 +221888,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221901,7 +221908,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221921,7 +221928,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221941,7 +221948,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221961,7 +221968,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -221981,7 +221988,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222001,7 +222008,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222021,7 +222028,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222041,7 +222048,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222061,7 +222068,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222081,7 +222088,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222101,7 +222108,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222121,7 +222128,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222141,7 +222148,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222161,7 +222168,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222181,7 +222188,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222201,7 +222208,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222221,7 +222228,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222241,7 +222248,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222261,7 +222268,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222281,7 +222288,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222301,7 +222308,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222321,7 +222328,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222341,7 +222348,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222361,7 +222368,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222381,7 +222388,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222401,7 +222408,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222421,7 +222428,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222441,7 +222448,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222461,7 +222468,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222481,7 +222488,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222501,7 +222508,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222521,7 +222528,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222541,7 +222548,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222561,7 +222568,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222581,7 +222588,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222601,7 +222608,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222621,7 +222628,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222641,7 +222648,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222661,7 +222668,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222681,7 +222688,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222701,7 +222708,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222721,7 +222728,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222741,7 +222748,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222761,7 +222768,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222781,7 +222788,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222801,7 +222808,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222821,7 +222828,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222841,7 +222848,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222861,7 +222868,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222881,7 +222888,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222901,7 +222908,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222921,7 +222928,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222941,7 +222948,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222961,7 +222968,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -222981,7 +222988,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223001,7 +223008,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223021,7 +223028,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223041,7 +223048,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223061,7 +223068,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223081,7 +223088,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223101,7 +223108,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223121,7 +223128,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223141,7 +223148,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223161,7 +223168,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223181,7 +223188,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223201,7 +223208,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223221,7 +223228,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223241,7 +223248,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223261,7 +223268,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223281,7 +223288,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223301,7 +223308,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223321,7 +223328,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223341,7 +223348,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223361,7 +223368,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223381,7 +223388,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223401,7 +223408,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223421,7 +223428,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223441,7 +223448,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223461,7 +223468,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223481,7 +223488,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223501,7 +223508,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223521,7 +223528,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223541,7 +223548,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223561,7 +223568,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223581,7 +223588,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223601,7 +223608,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223621,7 +223628,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223641,7 +223648,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223661,7 +223668,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223681,7 +223688,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223701,7 +223708,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223721,7 +223728,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223741,7 +223748,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223761,7 +223768,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -223781,7 +223788,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "sold",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -271886,7 +271893,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-21",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": false,
 "price_history": [
 [
@@ -271894,7 +271901,9 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": false,
+"sold_on": "2026-12-28"
 },
 "hervinter-dedemsvaart:25325289": {
 "shop": "hervinter-dedemsvaart",
@@ -277693,7 +277702,7 @@ null
 "url": "https://www.gagarin2000.de/portfolio-item/original-fun-lamps-by-verner-panton-for-luber-ch/",
 "image": "https://www.gagarin2000.de/wp-content/uploads/2020/12/ED641341-B50B-4BE2-8740-6BE87C6A04FB-550x550.jpeg",
 "price": null,
-"price_note": null,
+"price_note": "€ 800 to 2000",
 "type": "Lighting",
 "first_seen": "2026-12-22",
 "last_seen": "2026-12-28",
@@ -278053,7 +278062,7 @@ null
 "title": "French table lamp by Maison Charles",
 "url": "https://www.gagarin2000.de/portfolio-item/table-lamp-maison-charles/",
 "image": "https://www.gagarin2000.de/wp-content/uploads/2019/11/01-19-550x550.jpg",
-"price": null,
+"price": 3800.0,
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
@@ -278091,7 +278100,7 @@ null
 "title": "Large Ingo Maurer floorlamp with cristal glass base and Marimekko shade",
 "url": "https://www.gagarin2000.de/portfolio-item/lampe-mit-bemalung/",
 "image": "https://www.gagarin2000.de/wp-content/uploads/2019/11/01-18-550x550.jpg",
-"price": null,
+"price": 900.0,
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",

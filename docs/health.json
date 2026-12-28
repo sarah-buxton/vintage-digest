@@ -1,11 +1,11 @@
 {
  "generated": "2026-12-28",
  "totals": {
-  "pieces": 19626,
-  "photos_tested": 1068,
+  "pieces": 19619,
+  "photos_tested": 1065,
   "photos_broken": 0,
   "no_photo": 1,
-  "no_price": 2530,
+  "no_price": 2521,
   "price_not_read_yet": 826,
   "photos_repaired": 0
  },
@@ -454,11 +454,11 @@
   },
   {
    "id": "redesignable-bergen-op-zoom",
-   "pieces": 64,
-   "photos_tested": 11,
+   "pieces": 60,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 4,
+   "no_price": 1,
    "price_not_read_yet": 0
   },
   {
@@ -652,11 +652,11 @@
   },
   {
    "id": "veenbrink-design-den-bosch",
-   "pieces": 9,
-   "photos_tested": 8,
+   "pieces": 6,
+   "photos_tested": 6,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 3,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -782,7 +782,7 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 12,
+   "no_price": 9,
    "price_not_read_yet": 0
   },
   {
