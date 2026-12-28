@@ -35,8 +35,9 @@ SOLD_RULES = 3              # raise when sold-detection improves: the shop's old
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
 
-# Never show these: clothes, accessories, paper ephemera.
+# Never show these: clothes, accessories, paper ephemera, paint samples.
 EXCLUDE = re.compile(
+    r"little greene|farbmuster|paint sample|"
     r"sun ?glasses|zonnebril|eyewear|t-?shirt|longsleeve|sweater|hoodie|cardigan|jumper|knitwear|"
     r"\bdress\b|\bjurk\b|trousers|\bjeans\b|\bskirt\b|blouse|\bjacket\b|\bscarf\b|\bsjaal\b|"
     r"handbag|\bpurse\b|sneakers|\bshoes\b|schoenen|jewel(le)?ry(?!\s*(box|cabinet|chest|case|stand|kist|kast|doos))|sieraden(?!kist|kast|doos)|earrings|necklace|bracelet|"
