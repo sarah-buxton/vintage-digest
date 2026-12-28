@@ -71,6 +71,7 @@
   .price s { color: var(--muted); font-size: 13px; margin-left: 6px; }
   .price .na { color: var(--muted); font-size: 13px; font-family: inherit; }
   .meta { font-size: 12px; color: var(--muted); }
+  .meta.unsure { color: var(--warn); }
   body.wanted .bar .group:not(.keep), body.wanted #coverage, body.wanted section.shops, body.wanted #grid { display: none; }
   body:not(.wanted) #wantedGroup, body:not(.wanted) #wantedPosted { display: none; }
   #wanted section { margin-bottom: 40px; }
@@ -356,6 +357,8 @@ function postedChips() {
     el.appendChild(b);
   });
 }
+// Its page was read in the last 10 days and didn't say it had ended. Some websites refuse the check, so this can stay false.
+const confirmed = m => { const c = (WL[m.url] || {}).checked; return !!c && (Date.now() - new Date(c)) / 864e5 <= 10; };
 const ended = m => { const x = WL[m.url] || {}; return x.sold || x.gone ? 1 : 0; };
 const wantedPass = m => postedOk(m) && wantedSearch(m);
 function wantedSearch(m) {
@@ -400,7 +403,7 @@ function wantedCard(m) {
   const flag = (m.flag || "").toLowerCase();
   const x = WL[m.url] || {};
   const price = x.price && (!/\d/.test(m.price || "") || /^price (not|on|upon|unclear)/i.test(m.price)) ? x.price : m.price;
-  const badge = x.sold ? `<span class="badge sold">Sold</span>` : x.gone ? `<span class="badge sold">No longer listed</span>` : /style/.test(flag) ? `<span class="badge style">Style only</span>` : /possible/.test(flag) ? `<span class="badge maybe">Possible</span>`
+  const badge = x.sold ? `<span class="badge sold">Sold</span>` : x.gone ? `<span class="badge sold">No longer for sale</span>` : /style/.test(flag) ? `<span class="badge style">Style only</span>` : /possible/.test(flag) ? `<span class="badge maybe">Possible</span>`
     : m.date === W.generated ? `<span class="badge">New</span>` : "";
   // A photo from the checking job wins: it was opened there. One it found broken is never used.
   const photo = WP[m.url] || (/^https:\/\//.test(m.image || "") && !WB.has(m.image) ? m.image : "");
@@ -410,6 +413,7 @@ function wantedCard(m) {
   return `<a class="card" href="${esc(href)}" target="_blank" rel="noopener">${img}
     <div class="body"><div class="title">${esc(m.notes)}</div>
     <div class="meta">${esc(m.site)} ${x.posted ? ` · posted ${esc(fmtDate(x.posted))}${x.posted.slice(0, 4) === W.generated.slice(0, 4) ? "" : " " + esc(x.posted.slice(0, 4))}` : ""} · found ${esc(fmtDate(m.date))}</div>
+    ${ended(m) || confirmed(m) ? "" : `<div class="meta unsure">Not confirmed for sale</div>`}
     <div class="price">${price ? esc(price) : `<span class="na">Price not shown</span>`}</div></div></a>`;
 }
 

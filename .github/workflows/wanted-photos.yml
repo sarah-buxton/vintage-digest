@@ -18,14 +18,14 @@ concurrency:
 jobs:
   photos:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python scraper/wanted_photos.py
+      - run: python -u scraper/wanted_photos.py
       - name: Save results
         run: |
           git config user.name "wanted-photos"

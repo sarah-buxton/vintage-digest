@@ -11,7 +11,7 @@ Every morning GitHub runs `scraper/run.py`. It reads each shop's website, compar
 - `scraper/readers.py`: how each kind of shop website is read.
 - `scraper/run.py`: the daily run: read shops, compare with the previous check, write `docs/data.json`.
 - `scraper/check.py`: runs straight after `run.py`, before anything is published. Opens photos in real Chrome, tries other addresses for ones that don't show, looks for suspicious or missing prices, and writes what's left to `docs/health.json`.
-- `scraper/wanted_photos.py`: the same for the Wanted tab; what's left goes to `docs/wanted_health.json`.
+- `scraper/wanted_photos.py`: opens every listing on the Wanted tab every 3 days until it has ended: still for sale, photo, price. What's left goes to `docs/wanted_health.json`. Listings on websites that refuse automatic visits show "Not confirmed for sale".
 - `docs/index.html`: the digest page.
 - `.github/workflows/weekly.yml`: the daily schedule (05:17 UTC, though GitHub often starts it hours later).
 
