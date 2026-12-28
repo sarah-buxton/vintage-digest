@@ -374,7 +374,8 @@
     ],
     "link_pattern": "amsterdammodernism\\.com/products/[^/?#]+$"
    },
-   "country": "Netherlands"
+   "country": "Netherlands",
+   "rules": 4
   },
   {
    "id": "de-vreugde-design-wilnis",
@@ -540,7 +541,8 @@
     "link_pattern": "hgallery\\.com/[a-z-]+/[a-z0-9-]+-\\d{7,8}$",
     "key_pattern": "-(\\d{7,8})$"
    },
-   "country": "Netherlands"
+   "country": "Netherlands",
+   "rules": 4
   },
   {
    "id": "found-icons-utrecht",
@@ -935,7 +937,8 @@
    "reader": {
     "type": "auto"
    },
-   "country": "Netherlands"
+   "country": "Netherlands",
+   "rules": 4
   },
   {
    "id": "tussen-cor-kitsch-maassluis",
@@ -1423,7 +1426,8 @@
     "card_sold": true
    },
    "design_icons": true,
-   "country": "Netherlands"
+   "country": "Netherlands",
+   "rules": 4
   },
   {
    "id": "oker-vintage-interior-sint-oedenrode",
@@ -1481,7 +1485,8 @@
    "reader": {
     "type": "auto"
    },
-   "country": "Netherlands"
+   "country": "Netherlands",
+   "rules": 4
   },
   {
    "id": "hervinter-dedemsvaart",
@@ -1674,7 +1679,8 @@
    "reader": {
     "type": "auto"
    },
-   "country": "Netherlands"
+   "country": "Netherlands",
+   "rules": 4
   },
   {
    "id": "studio1900-grijpskerk",
@@ -1828,7 +1834,16 @@
    "km_from_dam": 159.5,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.howaboutout.com/"
+     },
+     {
+      "url": "https://www.howaboutout.com/shop"
+     }
+    ],
+    "link_pattern": "howaboutout\\.com/shop/p/[^/?#]+$"
    },
    "country": "Netherlands"
   },
@@ -2140,7 +2155,8 @@
    },
    "note": null,
    "design_icons": true,
-   "source": "studio-rafe.com; brusselsdesignmarket.be exhibitor page"
+   "source": "studio-rafe.com; brusselsdesignmarket.be exhibitor page",
+   "rules": 4
   },
   {
    "id": "puttenaers-diest",
@@ -2176,7 +2192,8 @@
    },
    "note": "Registered with the Chamber of Commerce in 's-Hertogenbosch; street address not found.",
    "design_icons": true,
-   "source": "veenbrinkdesign.com terms page"
+   "source": "veenbrinkdesign.com terms page",
+   "rules": 4
   },
   {
    "id": "tijdperk-tubbergen",
@@ -2572,11 +2589,21 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://www.roomlightdesign.com/shop?page={page}",
+      "max_pages": 20
+     }
+    ],
+    "link_pattern": "roomlightdesign\\.com/listing/\\d+/[^/?#]+$",
+    "key_pattern": "/listing/(\\d+)/",
+    "card_price": ".price"
    },
    "note": null,
    "design_icons": true,
-   "source": "brusselsdesignmarket.be exhibitor page"
+   "source": "brusselsdesignmarket.be exhibitor page",
+   "rules": 4
   },
   {
    "id": "galerie-gaudium-wilnis",
