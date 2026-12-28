@@ -147,12 +147,12 @@ OLD_PERIOD = re.compile(r"\b1[0-9]\d\d(?:'?s)?\b|\b200[0-5]\b|\b1?\d(?:st|nd|rd|
 def page_data(html):
     """The data a Next.js page carries in its script tags, joined into one text."""
     parts = re.findall(r"<script[^>]*>self\.__next_f\.push\((\[1,.*?\])\)</script>", html, re.S)
-    return "".join(json.loads(p)[1] for p in parts)
+    return "".join(json.loads(p)[1] for p in parts).replace('"$undefined"', "null")
 
 
 def is_old(period, description):
     """The shop's own period decides; its description only when it gives no period."""
-    period = "" if (period or "").lower() in ("", "$undefined", "unknown") else period
+    period = "" if (period or "").lower() == "unknown" else period
     return bool(OLD_PERIOD.search(period or description or ""))
 
 
@@ -181,7 +181,7 @@ def read_holland_street(shop, fetch, cutoff, old):
             else:
                 try:
                     detail = page_data(fetch(url))
-                    field = lambda k: json.loads((re.search(rf'"{k}":\s*("(?:[^"\\]|\\.)*")', detail) or [0, '""'])[1])
+                    field = lambda k: json.loads((re.search(rf'"{k}":\s*(null|"(?:[^"\\]|\\.)*")', detail) or [0, "null"])[1])
                     vintage = is_old(field("period"), field("description"))
                 except Exception as e:  # try this piece again tomorrow
                     print(f"  {url}: {type(e).__name__}: {e}")
