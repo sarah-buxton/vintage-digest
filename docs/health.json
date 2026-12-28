@@ -1,0 +1,1077 @@
+{
+ "generated": "2026-12-28",
+ "totals": {
+  "pieces": 20112,
+  "photos_tested": 978,
+  "photos_broken": 4,
+  "no_photo": 1,
+  "no_price": 3613,
+  "price_not_read_yet": 1760,
+  "photos_repaired": 0
+ },
+ "problems": [
+  {
+   "shop": "van-ons-nederhemert",
+   "kind": "photo",
+   "text": "1 of 8 tested photos don't load and no other address worked",
+   "examples": [
+    "https://vanons.eu/2026/02/04/set-van-2-bamboo-en-rotan-fauteuils-met-bordeaux-rood-mohair/"
+   ]
+  },
+  {
+   "shop": "atkris-haaften",
+   "kind": "price",
+   "text": "11 pieces all cost € 150: probably not the price",
+   "examples": [
+    "https://www.atkris.com/items/riccio-vase-by-gae-aulenti-in-green-for-venini-italy-2006",
+    "https://www.atkris.com/items/gae-aulenti-table-lamp-poveglia-in-murano-glass-for-vistosi-italy-1969",
+    "https://www.atkris.com/items/carlo-nason-table-lamp-lt-361-in-murano-glass-for-av-mazzega-italy-1970s"
+   ]
+  },
+  {
+   "shop": "timeless-art-oirlo",
+   "kind": "photo",
+   "text": "1 of 11 tested photos don't load and no other address worked",
+   "examples": [
+    "https://www.timeless-art.com/products/wandschapen-syteem"
+   ]
+  },
+  {
+   "shop": "pled-maarheeze",
+   "kind": "photo",
+   "text": "1 pieces have no photo",
+   "examples": [
+    "https://pledvintage.nl/product/oude-schoolprent-met-flamingos/"
+   ]
+  },
+  {
+   "shop": "h-gallery-utrecht",
+   "kind": "photo",
+   "text": "2 of 16 tested photos don't load and no other address worked",
+   "examples": [
+    "https://hgallery.com/newarrivals/geometric-patinated-brass-table-lamp-europe-second-half-of-the-20th-century-20264246",
+    "https://hgallery.com/newarrivals/pair-of-model-80116-opal-glass-ceiling-lights-for-idman-finland-ca-1950s-20264326"
+   ]
+  },
+  {
+   "shop": "patina-berlin-berlin",
+   "kind": "price",
+   "text": "203 pieces all cost € 9.5: probably not the price",
+   "examples": [
+    "https://patinaberlin.de/products/little-greene-affogato™",
+    "https://patinaberlin.de/products/little-greene-air-force-blue™",
+    "https://patinaberlin.de/products/little-greene-apple™"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "brocanteurs-amsterdam",
+   "pieces": 12,
+   "photos_tested": 9,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 5,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "kollect-zaandam",
+   "pieces": 18,
+   "photos_tested": 9,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "mister-parker-amstelveen",
+   "pieces": 20,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 1
+  },
+  {
+   "id": "de-machinekamer-zaandam",
+   "pieces": 103,
+   "photos_tested": 16,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "kunstconsult-amstelveen",
+   "pieces": 9,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "studio-1-nes-aan-de-amstel",
+   "pieces": 113,
+   "photos_tested": 11,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 1
+  },
+  {
+   "id": "vintage-boutique-abcoude-abcoude",
+   "pieces": 90,
+   "photos_tested": 13,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "papadante-de-kwakel",
+   "pieces": 95,
+   "photos_tested": 11,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 2,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "modern-artifacts-hoofddorp",
+   "pieces": 100,
+   "photos_tested": 0,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vintage-asylum-haarlem",
+   "pieces": 183,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "amsterdam-modernism-cruquius",
+   "pieces": 411,
+   "photos_tested": 18,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 86,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "de-vreugde-design-wilnis",
+   "pieces": 441,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "treasure-depot-amsterdam",
+   "pieces": 159,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 1
+  },
+  {
+   "id": "fussy-people-amsterdam",
+   "pieces": 15,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "just-design-classics-amsterdam",
+   "pieces": 5,
+   "photos_tested": 5,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "calm-shapes-heiloo",
+   "pieces": 196,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 1
+  },
+  {
+   "id": "joink-eemnes",
+   "pieces": 77,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 22,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vount-de-meern",
+   "pieces": 597,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 285,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "deja-vintage-den-haag",
+   "pieces": 27,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "atelier-uma-breda",
+   "pieces": 419,
+   "photos_tested": 9,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "jean-michel-store-venlo",
+   "pieces": 165,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "juki-amsterdam",
+   "pieces": 115,
+   "photos_tested": 9,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "bij-de-tijd-groningen",
+   "pieces": 518,
+   "photos_tested": 2,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 5,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "the-great-apple-appeltern",
+   "pieces": 4,
+   "photos_tested": 4,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "studio-nine-design-roosendaal",
+   "pieces": 126,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "smuk-collectables-roosendaal",
+   "pieces": 80,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 8,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "lev-lifestyle",
+   "pieces": 27,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "van-ons-nederhemert",
+   "pieces": 156,
+   "photos_tested": 8,
+   "photos_broken": 1,
+   "no_photo": 0,
+   "no_price": 12,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "retro-studio-purmerend",
+   "pieces": 57,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "novac-vintage-steenwijk",
+   "pieces": 338,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 15,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vintage-haarlem-ijmuiden",
+   "pieces": 138,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 84,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "cocoon-collectables-hilversum",
+   "pieces": 340,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 45,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "royal-crown-obdam",
+   "pieces": 220,
+   "photos_tested": 15,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "found-icons-utrecht",
+   "pieces": 124,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "studiotout-bilthoven",
+   "pieces": 133,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 39,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "het-item-zeist",
+   "pieces": 24,
+   "photos_tested": 0,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 4,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "wereldspul-landsmeer",
+   "pieces": 447,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 7,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "entourage-finds-berkel-en-rodenrijs",
+   "pieces": 192,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "residentie-interieur-den-haag",
+   "pieces": 13,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "oldenbeuving-vintage-design-den-haag",
+   "pieces": 1088,
+   "photos_tested": 17,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 9,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "ztijl-nl-berkel-en-rodenrijs",
+   "pieces": 314,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "jalabala-den-haag",
+   "pieces": 57,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 38,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vangee-studio-dronten",
+   "pieces": 43,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "de-gravintage-buren",
+   "pieces": 246,
+   "photos_tested": 0,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "bespoke-vintage-design-gorinchem",
+   "pieces": 23,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "atkris-haaften",
+   "pieces": 108,
+   "photos_tested": 13,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 66,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "tussen-cor-kitsch-maassluis",
+   "pieces": 40,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "finevintage-apeldoorn",
+   "pieces": 34,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "tim-tom-lemmer",
+   "pieces": 202,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "rijp-vintage-haren",
+   "pieces": 57,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 29,
+   "price_not_read_yet": 29
+  },
+  {
+   "id": "mippies-arnhem",
+   "pieces": 91,
+   "photos_tested": 9,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vintage-venue-furniture-oosterhout",
+   "pieces": 27,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vintage-design-store-breda",
+   "pieces": 182,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 9,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "55concept-wilp",
+   "pieces": 173,
+   "photos_tested": 11,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vonvintage-eu-udenhout",
+   "pieces": 70,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "huisraadvantoen-oldemarkt",
+   "pieces": 179,
+   "photos_tested": 10,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "indubio-gendt",
+   "pieces": 308,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 297,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "decennia-design-tilburg",
+   "pieces": 1051,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 3,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "svenska-fynd-zutphen",
+   "pieces": 68,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 4,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "huis-van-geluk-zierikzee",
+   "pieces": 25,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "redesignable-bergen-op-zoom",
+   "pieces": 64,
+   "photos_tested": 11,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 5,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vintage-design-co-eindhoven",
+   "pieces": 16,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 13,
+   "price_not_read_yet": 13
+  },
+  {
+   "id": "thiele-holland-silvolde",
+   "pieces": 200,
+   "photos_tested": 10,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "retrohuis-nl-stiens",
+   "pieces": 25,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "holder-interiors-gytsjerk",
+   "pieces": 6,
+   "photos_tested": 6,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vandevintage-leende",
+   "pieces": 204,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 3,
+   "price_not_read_yet": 2
+  },
+  {
+   "id": "timeless-art-oirlo",
+   "pieces": 537,
+   "photos_tested": 11,
+   "photos_broken": 1,
+   "no_photo": 0,
+   "no_price": 13,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "tussenin-asten-heusden",
+   "pieces": 221,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 4,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "pled-maarheeze",
+   "pieces": 342,
+   "photos_tested": 10,
+   "photos_broken": 0,
+   "no_photo": 1,
+   "no_price": 8,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "studio1900-grijpskerk",
+   "pieces": 12,
+   "photos_tested": 9,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "studio-cadmium-echt",
+   "pieces": 126,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 126,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "retrospect-echt",
+   "pieces": 34,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 34,
+   "price_not_read_yet": 34
+  },
+  {
+   "id": "howaboutout-zuidbroek",
+   "pieces": 134,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "lattico-sittard",
+   "pieces": 36,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "studio-alium-sittard",
+   "pieces": 20,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "bestwelhip-nl-geleen",
+   "pieces": 749,
+   "photos_tested": 11,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 66,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "urban-modern-landgraaf",
+   "pieces": 65,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 64,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "h-gallery-utrecht",
+   "pieces": 1247,
+   "photos_tested": 16,
+   "photos_broken": 2,
+   "no_photo": 0,
+   "no_price": 950,
+   "price_not_read_yet": 948
+  },
+  {
+   "id": "meneer-en-mevrouw-de-boer-utrecht",
+   "pieces": 47,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 4,
+   "price_not_read_yet": 4
+  },
+  {
+   "id": "retrorevolution-nl-woudenberg",
+   "pieces": 17,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 17,
+   "price_not_read_yet": 17
+  },
+  {
+   "id": "the-house-of-cool-tilburg",
+   "pieces": 50,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "dezaak-deluxe-tilburg",
+   "pieces": 74,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "massmoderndesign-roosendaal",
+   "pieces": 799,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 465,
+   "price_not_read_yet": 454
+  },
+  {
+   "id": "oker-vintage-interior-sint-oedenrode",
+   "pieces": 71,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "hervinter-dedemsvaart",
+   "pieces": 36,
+   "photos_tested": 16,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "jac-ard-castenray",
+   "pieces": 36,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 5,
+   "price_not_read_yet": 5
+  },
+  {
+   "id": "tm-s-maasbree",
+   "pieces": 183,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "fr-mel-baarlo",
+   "pieces": 53,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "vintage-hoarder",
+   "pieces": 25,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 11,
+   "price_not_read_yet": 11
+  },
+  {
+   "id": "re-approved-antwerp",
+   "pieces": 129,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "studio-rafe",
+   "pieces": 45,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 8,
+   "price_not_read_yet": 8
+  },
+  {
+   "id": "puttenaers-diest",
+   "pieces": 2,
+   "photos_tested": 2,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "veenbrink-design-den-bosch",
+   "pieces": 9,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 3,
+   "price_not_read_yet": 3
+  },
+  {
+   "id": "tijdperk-tubbergen",
+   "pieces": 128,
+   "photos_tested": 0,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "kristof-de-sy",
+   "pieces": 33,
+   "photos_tested": 10,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 8,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "modern-living-antwerp",
+   "pieces": 133,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 36,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "room-of-art",
+   "pieces": 24,
+   "photos_tested": 12,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "7th-sense-furniture-essen",
+   "pieces": 6,
+   "photos_tested": 6,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 6,
+   "price_not_read_yet": 6
+  },
+  {
+   "id": "sitonvintage-asperen",
+   "pieces": 144,
+   "photos_tested": 11,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 144,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "patina-berlin-berlin",
+   "pieces": 439,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "modern-antiques-nijlen",
+   "pieces": 31,
+   "photos_tested": 9,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 11,
+   "price_not_read_yet": 11
+  },
+  {
+   "id": "nuvintage-delft",
+   "pieces": 1059,
+   "photos_tested": 11,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 20,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "room-light-design",
+   "pieces": 9,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 9,
+   "price_not_read_yet": 9
+  },
+  {
+   "id": "galerie-gaudium-wilnis",
+   "pieces": 236,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 1,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "am-antwerp",
+   "pieces": 777,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 63,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "spazio-leone-london",
+   "pieces": 71,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 12,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "the-millen-house-amsterdam",
+   "pieces": 80,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 61,
+   "price_not_read_yet": 61
+  },
+  {
+   "id": "paulette-in-t-stad-antwerp",
+   "pieces": 94,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "ritter-studio-brussels",
+   "pieces": 141,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 141,
+   "price_not_read_yet": 141
+  },
+  {
+   "id": "objekt-asperen",
+   "pieces": 206,
+   "photos_tested": 10,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 205,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "gagarin-stuttgart",
+   "pieces": 53,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 12,
+   "price_not_read_yet": 0
+  },
+  {
+   "id": "volt-design-doorwerth",
+   "pieces": 141,
+   "photos_tested": 8,
+   "photos_broken": 0,
+   "no_photo": 0,
+   "no_price": 0,
+   "price_not_read_yet": 0
+  }
+ ]
+}
