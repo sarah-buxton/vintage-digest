@@ -1,4 +1,4 @@
-"""Daily run for the separate design shops page (docs/design-shops/): what each design shop has listed in the last 30 days.
+"""Daily run for the design shops: what each has listed in the last 30 days. The digest page shows these with the vintage shops.
 
 A shop marked "paused" in data/new_in_shops.json is skipped and left off the page. Béton Brut runs on
 WordPress and 8 Holland Street on a custom site; both have their own reader below. The other shops run on Shopify, whose public product feed is sorted newest first and dates every
@@ -6,6 +6,7 @@ listing, so there is no need to read the whole shop. Prices are requested for th
 without that, Shopify can answer GitHub's servers (outside Europe) in another currency.
 """
 import datetime as dt
+import difflib
 import json
 import re
 import sys
@@ -21,7 +22,6 @@ SHOPS_FILE = run.ROOT / "data" / "new_in_shops.json"
 STATE_FILE = run.ROOT / "data" / "new_in_state.json"   # {shop: {product id: date first listed}}
 OUT_FILE = run.ROOT / "docs" / "new_in.json"
 KEEP_DAYS = 30
-SPAZIO = "spazio-leone-london"
 MAX_PAGES = 12              # 3,000 listings; reaching this is reported on the page
 RELISTED_AFTER_DAYS = 365   # made in the shop's system this long before going online = relisted
 
@@ -202,25 +202,28 @@ def read_holland_street(shop, fetch, cutoff, old):
     return list(items.values()), None
 
 
-def spazio_leone(cutoff):
-    """New Spazio Leone pieces, copied from the vintage digest, which already checks that shop."""
-    data = run.load(run.OUT_FILE, {"shops": [], "items": []})
-    shop = next((s for s in data["shops"] if s["id"] == SPAZIO), None)
-    if not shop:
-        return None, []
-    items = [dict({k: i[k] for k in ("id", "shop", "title", "url", "image", "price", "price_note", "type")},
-                  brand="", vintage=True, available=True, relisted=False, versions=1,
-                  listed=i["first_seen"] + "T00:00:00+00:00", **{"from": False})
-             for i in data["items"]
-             if i["shop"] == SPAZIO and i["status"] == "live" and not i["baseline"]
-             and i["first_seen"] >= cutoff.date().isoformat()]
-    row = {"id": SPAZIO, "name": shop["name"], "town": shop["town"], "website": shop["website"],
-           "status": "ok" if shop["status"] == "ok" else "error", "last_ok": shop["last_ok"],
-           "note": None if shop["status"] == "ok" else "Couldn't be read"}
-    return row, items
-
-
 OWN_READERS = {"beton_brut": read_beton_brut, "holland_street": read_holland_street}
+
+
+def squash(name):
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def drop_doubles(items):
+    """The Oblist resells for dealers the digest also reads directly: keep the dealer's own listing of the same piece."""
+    data = run.load(run.OUT_FILE, {"shops": [], "items": []})
+    dealer = {squash(s["name"]): s["id"] for s in data["shops"] if s["covered"]}
+    own = {}
+    for i in data["items"]:
+        if i["status"] == "live":
+            own.setdefault(i["shop"], []).append(i["title"].lower())
+
+    def double(it):
+        titles = own.get(dealer.get(squash(it["brand"])), []) if it["shop"] == "oblist" else []
+        return any(difflib.SequenceMatcher(None, t, it["title"].lower()).ratio() >= 0.85 for t in titles)
+    kept = [i for i in items if not double(i)]
+    print(f"{len(items) - len(kept)} pieces left out: also listed by the dealer itself")
+    return kept
 
 
 def main(fetch, now):
@@ -231,7 +234,8 @@ def main(fetch, now):
     cutoff = now - dt.timedelta(days=KEEP_DAYS)
     rows, items, failed = [], [], 0
     for shop in shops:
-        row = {"id": shop["id"], "name": shop["name"], "town": shop["town"], "website": shop["base"]}
+        row = {"id": shop["id"], "name": shop["name"], "town": shop["town"], "website": shop["base"],
+               "country": shop["country"], "zone": shop["zone"]}
         try:
             if shop.get("reader") in OWN_READERS:
                 found, note = OWN_READERS[shop["reader"]](shop, fetch, cutoff, {i["id"]: i for i in before["items"]})
@@ -248,11 +252,7 @@ def main(fetch, now):
         rows.append(row)
         items += found
         print(f"[{shop['id']}] {row['status']}: {len(found)} listed in the last {KEEP_DAYS} days {row['note'] or ''}")
-    row, found = spazio_leone(cutoff)
-    if row:
-        rows.append(row)
-        items += found
-        print(f"[{SPAZIO}] {len(found)} copied from the vintage digest")
+    items = drop_doubles(items)
     items.sort(key=lambda i: i["listed"], reverse=True)
     STATE_FILE.write_text(json.dumps(state, indent=0), encoding="utf8")
     OUT_FILE.write_text(json.dumps({"generated": now.date().isoformat(), "shops": rows, "items": items},
