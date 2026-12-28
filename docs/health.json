@@ -1,25 +1,15 @@
 {
  "generated": "2026-12-28",
  "totals": {
-  "pieces": 19847,
-  "photos_tested": 1069,
+  "pieces": 19626,
+  "photos_tested": 1068,
   "photos_broken": 0,
   "no_photo": 1,
-  "no_price": 3616,
-  "price_not_read_yet": 2837,
-  "photos_repaired": 16
+  "no_price": 2530,
+  "price_not_read_yet": 826,
+  "photos_repaired": 0
  },
  "problems": [
-  {
-   "shop": "atkris-haaften",
-   "kind": "price",
-   "text": "96 of 108 pieces have no price, last time 66 of 108",
-   "examples": [
-    "https://www.atkris.com/items/riccio-vase-by-gae-aulenti-in-green-for-venini-italy-2006",
-    "https://www.atkris.com/items/bodil-kjaer-desk-in-rosewood-and-chrome-denmark-1960s",
-    "https://www.atkris.com/items/set-of-eight-italian-dining-room-chairs-attri-to-filippo-monti-1960s"
-   ]
-  },
   {
    "shop": "pled-maarheeze",
    "kind": "photo",
@@ -27,38 +17,6 @@
    "examples": [
     "https://pledvintage.nl/product/oude-schoolprent-met-flamingos/"
    ]
-  },
-  {
-   "shop": "modern-artifacts-hoofddorp",
-   "kind": "shop",
-   "examples": [
-    "https://www.modernartifacts.nl"
-   ],
-   "text": "Not read since 2026-12-27: The website sent a web page instead of its product list"
-  },
-  {
-   "shop": "het-item-zeist",
-   "kind": "shop",
-   "examples": [
-    "https://www.hetitem.com"
-   ],
-   "text": "Not read since 2026-12-27: RuntimeError: couldn't recognise this website's shop pages"
-  },
-  {
-   "shop": "de-gravintage-buren",
-   "kind": "shop",
-   "examples": [
-    "https://www.degravintage.nl"
-   ],
-   "text": "Not read since 2026-12-27: RuntimeError: couldn't recognise this website's shop pages"
-  },
-  {
-   "shop": "bij-de-tijd-groningen",
-   "kind": "shop",
-   "examples": [
-    "https://www.winkelbijdetijd.nl"
-   ],
-   "text": "Not read since 2026-12-27: RuntimeError: couldn't recognise this website's shop pages"
   }
  ],
  "shops": [
@@ -82,12 +40,12 @@
   },
   {
    "id": "mister-parker-amstelveen",
-   "pieces": 20,
+   "pieces": 19,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
-   "price_not_read_yet": 1
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "de-machinekamer-zaandam",
@@ -100,7 +58,7 @@
   },
   {
    "id": "kunstconsult-amstelveen",
-   "pieces": 9,
+   "pieces": 8,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -113,8 +71,8 @@
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
-   "price_not_read_yet": 1
+   "no_price": 3,
+   "price_not_read_yet": 0
   },
   {
    "id": "vintage-boutique-abcoude-abcoude",
@@ -127,12 +85,12 @@
   },
   {
    "id": "papadante-de-kwakel",
-   "pieces": 94,
+   "pieces": 92,
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 2,
-   "price_not_read_yet": 2
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "modern-artifacts-hoofddorp",
@@ -159,16 +117,16 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
-   "price_not_read_yet": 1
+   "price_not_read_yet": 0
   },
   {
    "id": "treasure-depot-amsterdam",
-   "pieces": 159,
+   "pieces": 158,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
-   "price_not_read_yet": 1
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "fussy-people-amsterdam",
@@ -195,7 +153,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
-   "price_not_read_yet": 1
+   "price_not_read_yet": 0
   },
   {
    "id": "deja-vintage-den-haag",
@@ -217,7 +175,7 @@
   },
   {
    "id": "jean-michel-store-venlo",
-   "pieces": 153,
+   "pieces": 151,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -235,12 +193,12 @@
   },
   {
    "id": "bij-de-tijd-groningen",
-   "pieces": 518,
+   "pieces": 514,
    "photos_tested": 25,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 5,
-   "price_not_read_yet": 5
+   "no_price": 3,
+   "price_not_read_yet": 0
   },
   {
    "id": "the-great-apple-appeltern",
@@ -271,21 +229,21 @@
   },
   {
    "id": "vintage-haarlem-ijmuiden",
-   "pieces": 138,
+   "pieces": 52,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 84,
-   "price_not_read_yet": 84
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "cocoon-collectables-hilversum",
-   "pieces": 340,
+   "pieces": 339,
    "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 45,
-   "price_not_read_yet": 45
+   "no_price": 37,
+   "price_not_read_yet": 0
   },
   {
    "id": "royal-crown-obdam",
@@ -312,7 +270,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
-   "price_not_read_yet": 4
+   "price_not_read_yet": 0
   },
   {
    "id": "entourage-finds-berkel-en-rodenrijs",
@@ -339,25 +297,25 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
-   "price_not_read_yet": 9
+   "price_not_read_yet": 0
   },
   {
    "id": "ztijl-nl-berkel-en-rodenrijs",
-   "pieces": 314,
+   "pieces": 313,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
-   "price_not_read_yet": 1
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "jalabala-den-haag",
-   "pieces": 57,
+   "pieces": 19,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 38,
-   "price_not_read_yet": 38
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "vangee-studio-dronten",
@@ -397,7 +355,7 @@
   },
   {
    "id": "tim-tom-lemmer",
-   "pieces": 202,
+   "pieces": 194,
    "photos_tested": 13,
    "photos_broken": 0,
    "no_photo": 0,
@@ -424,12 +382,12 @@
   },
   {
    "id": "vintage-design-store-breda",
-   "pieces": 182,
+   "pieces": 172,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 9,
-   "price_not_read_yet": 9
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "55concept-wilp",
@@ -442,7 +400,7 @@
   },
   {
    "id": "vonvintage-eu-udenhout",
-   "pieces": 70,
+   "pieces": 69,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -473,8 +431,8 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 3,
-   "price_not_read_yet": 3
+   "no_price": 2,
+   "price_not_read_yet": 0
   },
   {
    "id": "svenska-fynd-zutphen",
@@ -483,7 +441,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
-   "price_not_read_yet": 4
+   "price_not_read_yet": 0
   },
   {
    "id": "huis-van-geluk-zierikzee",
@@ -500,8 +458,8 @@
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 5,
-   "price_not_read_yet": 5
+   "no_price": 4,
+   "price_not_read_yet": 0
   },
   {
    "id": "vintage-design-co-eindhoven",
@@ -509,8 +467,8 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 13,
-   "price_not_read_yet": 13
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "thiele-holland-silvolde",
@@ -546,7 +504,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
-   "price_not_read_yet": 4
+   "price_not_read_yet": 0
   },
   {
    "id": "studio1900-grijpskerk",
@@ -564,7 +522,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 34,
-   "price_not_read_yet": 34
+   "price_not_read_yet": 12
   },
   {
    "id": "lattico-sittard",
@@ -586,21 +544,21 @@
   },
   {
    "id": "bestwelhip-nl-geleen",
-   "pieces": 749,
+   "pieces": 699,
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 66,
-   "price_not_read_yet": 66
+   "no_price": 10,
+   "price_not_read_yet": 0
   },
   {
    "id": "urban-modern-landgraaf",
-   "pieces": 65,
+   "pieces": 58,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 64,
-   "price_not_read_yet": 64
+   "no_price": 57,
+   "price_not_read_yet": 0
   },
   {
    "id": "meneer-en-mevrouw-de-boer-utrecht",
@@ -608,8 +566,8 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 4,
-   "price_not_read_yet": 4
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "retrorevolution-nl-woudenberg",
@@ -617,8 +575,8 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 17,
-   "price_not_read_yet": 17
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "dezaak-deluxe-tilburg",
@@ -645,11 +603,11 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 5,
-   "price_not_read_yet": 5
+   "price_not_read_yet": 0
   },
   {
    "id": "tm-s-maasbree",
-   "pieces": 183,
+   "pieces": 182,
    "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
@@ -671,22 +629,22 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 11,
-   "price_not_read_yet": 11
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "studio-rafe",
-   "pieces": 43,
-   "photos_tested": 12,
+   "pieces": 41,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 8,
-   "price_not_read_yet": 8
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "puttenaers-diest",
-   "pieces": 2,
-   "photos_tested": 2,
+   "pieces": 3,
+   "photos_tested": 3,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -699,7 +657,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 3,
-   "price_not_read_yet": 3
+   "price_not_read_yet": 0
   },
   {
    "id": "kristof-de-sy",
@@ -708,7 +666,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 8,
-   "price_not_read_yet": 8
+   "price_not_read_yet": 0
   },
   {
    "id": "modern-living-antwerp",
@@ -735,7 +693,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 6,
-   "price_not_read_yet": 6
+   "price_not_read_yet": 0
   },
   {
    "id": "patina-berlin-berlin",
@@ -752,8 +710,8 @@
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 20,
-   "price_not_read_yet": 20
+   "no_price": 19,
+   "price_not_read_yet": 0
   },
   {
    "id": "room-light-design",
@@ -762,7 +720,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
-   "price_not_read_yet": 9
+   "price_not_read_yet": 0
   },
   {
    "id": "galerie-gaudium-wilnis",
@@ -771,7 +729,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
-   "price_not_read_yet": 1
+   "price_not_read_yet": 0
   },
   {
    "id": "am-antwerp",
@@ -797,8 +755,8 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 61,
-   "price_not_read_yet": 61
+   "no_price": 41,
+   "price_not_read_yet": 0
   },
   {
    "id": "paulette-in-t-stad-antwerp",
@@ -816,7 +774,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 141,
-   "price_not_read_yet": 141
+   "price_not_read_yet": 0
   },
   {
    "id": "gagarin-stuttgart",
@@ -847,11 +805,11 @@
   },
   {
    "id": "joink-eemnes",
-   "pieces": 77,
+   "pieces": 74,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 22,
+   "no_price": 23,
    "price_not_read_yet": 0
   },
   {
@@ -861,7 +819,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 285,
-   "price_not_read_yet": 285
+   "price_not_read_yet": 1
   },
   {
    "id": "smuk-collectables-roosendaal",
@@ -897,7 +855,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 15,
-   "price_not_read_yet": 15
+   "price_not_read_yet": 0
   },
   {
    "id": "studiotout-bilthoven",
@@ -906,7 +864,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 39,
-   "price_not_read_yet": 39
+   "price_not_read_yet": 0
   },
   {
    "id": "wereldspul-landsmeer",
@@ -915,7 +873,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 7,
-   "price_not_read_yet": 7
+   "price_not_read_yet": 0
   },
   {
    "id": "atkris-haaften",
@@ -937,12 +895,12 @@
   },
   {
    "id": "rijp-vintage-haren",
-   "pieces": 57,
+   "pieces": 55,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 29,
-   "price_not_read_yet": 29
+   "no_price": 9,
+   "price_not_read_yet": 9
   },
   {
    "id": "retrohuis-nl-stiens",
@@ -951,7 +909,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
-   "price_not_read_yet": 1
+   "price_not_read_yet": 0
   },
   {
    "id": "vandevintage-leende",
@@ -969,7 +927,7 @@
    "photos_broken": 0,
    "no_photo": 1,
    "no_price": 8,
-   "price_not_read_yet": 7
+   "price_not_read_yet": 0
   },
   {
    "id": "studio-cadmium-echt",
@@ -995,8 +953,8 @@
    "photos_tested": 16,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 950,
-   "price_not_read_yet": 948
+   "no_price": 659,
+   "price_not_read_yet": 648
   },
   {
    "id": "the-house-of-cool-tilburg",
@@ -1013,8 +971,8 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 465,
-   "price_not_read_yet": 454
+   "no_price": 176,
+   "price_not_read_yet": 154
   },
   {
    "id": "oker-vintage-interior-sint-oedenrode",
@@ -1050,7 +1008,7 @@
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 144,
-   "price_not_read_yet": 144
+   "price_not_read_yet": 0
   },
   {
    "id": "modern-antiques-nijlen",
@@ -1058,17 +1016,17 @@
    "photos_tested": 9,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 11,
-   "price_not_read_yet": 11
+   "no_price": 0,
+   "price_not_read_yet": 0
   },
   {
    "id": "objekt-asperen",
-   "pieces": 207,
+   "pieces": 206,
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 206,
-   "price_not_read_yet": 206
+   "no_price": 13,
+   "price_not_read_yet": 0
   }
  ]
 }
