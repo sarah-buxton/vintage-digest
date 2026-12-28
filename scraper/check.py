@@ -25,6 +25,7 @@ import random
 import re
 import sys
 import pathlib
+import time
 
 import requests
 
@@ -63,40 +64,61 @@ def loads(url):
 PAGE = "https://sarah-buxton.github.io/vintage-digest/none"  # the digest's address, but an empty page
 IN_BROWSER = """async urls => { const out = {}; let n = 0;
   const one = u => new Promise(done => { const i = new Image(); i.referrerPolicy = "no-referrer";
-    const t = setTimeout(() => done(null), 20000);
+    const t = setTimeout(() => { i.src = ""; done(null); }, 10000);
     i.onload = () => { clearTimeout(t); done(i.naturalWidth >= 40); }; i.onerror = () => { clearTimeout(t); done(false); }; i.src = u; });
   const worker = async () => { while (n < urls.length) { const u = urls[n++]; out[u] = await one(u); } };
-  await Promise.all(Array.from({ length: 12 }, worker)); return out; }"""
+  await Promise.all(Array.from({ length: 20 }, worker)); return out; }"""
 
 
-def in_chrome(urls):
-    """What Chrome shows, or None if Chrome isn't available here."""
-    try:
-        from playwright.sync_api import sync_playwright
-        out = {}
-        with sync_playwright() as p:
-            browser = p.chromium.launch(channel="chrome")
-            page = browser.new_page()
-            page.goto(PAGE)
-            for i in range(0, len(urls), 120):
-                out.update(page.evaluate(IN_BROWSER, urls[i:i + 120]))
-            browser.close()
-        return out
-    except Exception as e:
-        print(f"Chrome not used: {type(e).__name__}: {str(e)[:200]}")
-        return None
+CHROME = {}          # one browser for the whole check
+STARTED = time.time()
+BUDGET = 20 * 60     # seconds; after this, stop repairing and report what is known
+
+
+def chrome_page():
+    if "page" not in CHROME:
+        CHROME["page"] = None
+        try:
+            from playwright.sync_api import sync_playwright
+            CHROME["play"] = sync_playwright().start()
+            CHROME["browser"] = CHROME["play"].chromium.launch(channel="chrome")
+            CHROME["page"] = CHROME["browser"].new_page()
+            CHROME["page"].goto(PAGE, wait_until="commit", timeout=30000)
+        except Exception as e:
+            print(f"Chrome not available: {type(e).__name__}: {str(e)[:200]}")
+            CHROME["page"] = None
+    return CHROME["page"]
+
+
+def close_chrome():
+    if CHROME.get("browser"):
+        CHROME["browser"].close()
+        CHROME["play"].stop()
+    CHROME.clear()
 
 
 def test_all(urls):
+    """{address: True / False / None} as Chrome shows them; None = can't tell."""
     urls = [u for u in dict.fromkeys(urls) if u]
-    seen = in_chrome(urls) if urls else {}
-    if seen is not None:
-        # A photo Chrome couldn't show may be the shop's server being busy: only a clear answer counts.
-        doubt = [u for u, ok in seen.items() if ok is False]
+    page, out = chrome_page() if urls else None, {}
+    if page:
+        for i in range(0, len(urls), 60):
+            if time.time() - STARTED > BUDGET:
+                break
+            begin = time.time()
+            try:
+                out.update(page.evaluate(IN_BROWSER, urls[i:i + 60]))
+            except Exception as e:
+                print(f"Chrome stopped: {type(e).__name__}: {str(e)[:150]}")
+                break
+            if len(urls) > 60:
+                print(f"  {min(i + 60, len(urls))} of {len(urls)} photos opened, {time.time() - begin:.0f}s", flush=True)
+        # A photo Chrome couldn't show may be the shop's server being busy: ask it directly before blaming the photo.
+        doubt = [u for u, ok in out.items() if ok is False]
         with cf.ThreadPoolExecutor(8) as pool:
             for u, ok in zip(doubt, pool.map(loads, doubt)):
-                seen[u] = None if ok is None else False
-        return seen
+                out[u] = None if ok is None else False
+        return out
     with cf.ThreadPoolExecutor(12) as pool:
         return dict(zip(urls, pool.map(loads, urls)))
 
@@ -141,7 +163,7 @@ def main():
                     bad = []
                     break
         still = []
-        for it in bad[:20]:  # one piece: its photo moved, so ask its own page
+        for it in (bad[:10] if time.time() - STARTED < BUDGET else []):  # one piece: its photo moved, so ask its own page
             try:
                 found = read_detail(it["url"], fetch).get("image")
             except Exception:
@@ -153,7 +175,7 @@ def main():
                 fixed += 1
             else:
                 still.append(it)
-        still += bad[20:]
+        still += [i for i in bad if i not in still and not i.get("image_fix")]
         total = len(live[sid])
         no_photo = [i for i in live[sid] if not i.get("image")]
         no_price = [i for i in live[sid] if not i.get("price") and not i.get("price_note")]
@@ -197,4 +219,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        close_chrome()

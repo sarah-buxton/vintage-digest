@@ -30,6 +30,8 @@ jobs:
         env:
           ONLY: ${{ inputs.only }}
       - name: Check photos and prices, repair what's broken
+        timeout-minutes: 30
+        continue-on-error: true   # a check that fails must never hold back the day's update
         run: python -u scraper/check.py
       - name: Save results
         run: |

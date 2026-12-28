@@ -36,7 +36,7 @@ import requests
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from check import test_all  # noqa: E402
+from check import close_chrome, test_all  # noqa: E402
 from readers import read_detail  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -292,4 +292,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        close_chrome()
