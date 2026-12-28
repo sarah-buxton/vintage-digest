@@ -163,6 +163,8 @@ def run(today, fetch, only=None, full=None):
         sid = shop["id"]
         sstate = state["shops"].setdefault(sid, {"baseline_done": False})
         first_run = not sstate["baseline_done"]
+        rules = shop.get("rules", SOLD_RULES)  # raised for one shop when the way it is read improves
+        new_rules = sstate.get("sold_rules") != rules
         actual = sstate.get("detected") or reader
         shop.pop("_known", None)
         light = not full and not first_run and newest_first(actual)
@@ -196,12 +198,13 @@ def run(today, fetch, only=None, full=None):
             traceback.print_exc()
             continue
 
-        if reader["type"] == "html" and sstate.get("sold_rules") != SOLD_RULES:
+        if reader["type"] == "html" and new_rules:
             # Older versions could read a delivery cost as the price: one amount on many pieces. Read those again.
             mine = [v for v in items.values() if v["shop"] == sid and v["status"] == "live" and v.get("price")]
             count = collections.Counter(v["price"] for v in mine)
             for v in mine:
-                if count[v["price"]] >= max(5, 0.08 * len(mine)):
+                year = 1800 <= v["price"] < 2100 and re.search(rf"\b{v['price']:.0f}\b", v["title"])  # "Italy 1977" once read as € 1977
+                if year or count[v["price"]] >= max(5, 0.08 * len(mine)):
                     v.update(price=None, price_checked=None, price_history=[[today, None]])
 
         # Fetch product pages for items we have not seen before, then for known ones still without a price.
@@ -238,8 +241,11 @@ def run(today, fetch, only=None, full=None):
                 if known.get("sold_page"):
                     return False
                 last = known.get("price_checked")
+                if it.get("price_note"):
+                    return False
+                again = new_rules and not known.get("price_note")
                 return not (it.get("price") or known.get("price") or it.get("_read")) and it.get("available", True) \
-                    and (not last or (dt.date.fromisoformat(today) - dt.date.fromisoformat(last)).days >= PRICE_RECHECK_DAYS)
+                    and (not last or again or (dt.date.fromisoformat(today) - dt.date.fromisoformat(last)).days >= PRICE_RECHECK_DAYS)
             queue_price = [it for it in found if due(it)]
             if light:  # only the newest pieces were read: older ones still waiting for a price come from our own list
                 have = {it["key"] for it in found}
@@ -282,7 +288,6 @@ def run(today, fetch, only=None, full=None):
                     it["title"] = OUT_OF_STOCK.sub("", it["title"]).strip(" -|·")
         found = [it for it in found if not EXCLUDE.search(f"{it.get('title', '')} {it.get('category', '')}")]
         live_ids = set()
-        new_rules = sstate.get("sold_rules") != SOLD_RULES
         for it in found:
             iid = f"{sid}:{it['key']}"
             prev = items.get(iid)
@@ -294,7 +299,7 @@ def run(today, fetch, only=None, full=None):
                     "image": it.get("image"), "price": it.get("price"), "price_note": it.get("price_note"),
                     "type": classify(it.get("category"), it.get("title"), it.get("url")),
                     "first_seen": today, "last_seen": today, "status": "live",
-                    "baseline": first_run, "price_history": [[today, it.get("price")]],
+                    "baseline": first_run or new_rules, "price_history": [[today, it.get("price")]],
                     "price_checked": today if it.get("_read") else None,
                 }
                 live_ids.add(iid)
@@ -343,9 +348,13 @@ def run(today, fetch, only=None, full=None):
             else:
                 prev.update(status="gone")  # only partial listing: can't tell sold from moved
 
-        sstate.update(sold_rules=SOLD_RULES, baseline_done=True, status="ok", error=None, warning=warning,
+        sstate.update(sold_rules=rules, baseline_done=True, status="ok", error=None, warning=warning,
                       unreachable=False, last_ok=today, last_run=today, last_count=len(live_ids))
         print(f"[{sid}] {len(live_ids)} live, detail pages fetched: {fetched}")
+
+    for v in items.values():  # e.g. paint samples stored before they were left out: not stock, and not sold either
+        if v["status"] != "gone" and EXCLUDE.search(v.get("title") or ""):
+            v["status"] = "gone"
 
     if full and not only:
         state["last_full"] = today

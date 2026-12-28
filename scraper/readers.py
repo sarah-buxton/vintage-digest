@@ -50,6 +50,8 @@ def parse_price_text(text):
         value = _amount(m.group(1))
         if not value:
             continue
+        if re.fullmatch(r"(1[89]|20)\d\d", m.group(1)) and re.match(r"\s*\d[\d.,]{2}", text[m.end():]):
+            continue  # "Italy 1977 € 6950": the year the piece was made, not its price
         if DELIVERY.search(text[max(0, start - 60):start]):
             return None
         return value
@@ -57,7 +59,11 @@ def parse_price_text(text):
 
 
 SOLD_PAGE = re.compile(r"\b(price|prijs)\s*:?\s*(sold|verkocht)\b|this item is sold|"
+                       r"\b(this|these) (items?|pieces?|products?) (has|have) been sold\b|"
                        r"\bsold\s*/\s*verkocht\b|\bverkocht\s*/\s*sold\b|\b0[.,]00\s+sold\b", re.I)
+# A sold notice where the price would be, right before the shop's own product details: "SOLD OUT Category Desks"
+SOLD_BEFORE_DETAILS = re.compile(r"\b(sold|verkocht)( out)?\W+(category|categories|categorie|categorieën|sku)\b", re.I)
+INVISIBLE = re.compile(r"[\u200b-\u200f\ufeff]")
 SOLD_GROUP = re.compile(r"\b(sold|verkocht|archief|archive)\b", re.I)
 
 
@@ -304,16 +310,22 @@ def read_html(shop, fetch):
                     continue
                 img = a.find("img") or _card_image(a, pattern)
                 text = _clean_title(a.get_text(" ", strip=True))
+                amount = a.select_one(cfg["card_price"]) if cfg.get("card_price") else None
+                amount = amount.get_text(" ", strip=True) if amount else ""
+                if amount and img and img.get("alt"):
+                    text = _clean_title(img["alt"])  # the link's own text holds the price too
                 sold = bool(cfg.get("card_sold")) and _sold_text(_card_text(a, pattern, url))
                 found[key] = {
                     "key": key,
                     "title": text or _clean_title(img.get("alt") if img else "") or "",
                     "url": href,
                     "image": _img_src(img, url),
-                    "price": None,
+                    "price": parse_price_text(amount),
+                    # Not in euros: shown as the shop writes it, never converted.
+                    "price_note": amount if re.search(r"[1-9]", amount) and "€" not in amount else None,
                     "category": urlparse(href).path,
                     "available": not sold,
-                    "_needs_detail": not sold,  # no need to open a product page we already know is sold
+                    "_needs_detail": not sold and not amount,  # no need to open a page the card already tells us about
                 }
             if page and len(found) == before:
                 break  # this page added nothing new: past the last page
@@ -455,6 +467,38 @@ def _piece_text(soup, h1):
     return text[:cut.start()] if cut else text
 
 
+def _beside_title(soup, title):
+    """(price, sold) as written directly after the piece's own name, before any related pieces:
+    'Coffee Table, Italy 1975 € 8500 € 8500 €' or 'Art Deco armstoel, Nederland 1930 SOLD'."""
+    text = INVISIBLE.sub("", (soup.body or soup).get_text(" ", strip=True))
+    for name in dict.fromkeys((title or "", re.sub(r"\s+[|–—-]\s+[^|–—]*$", "", title or ""))):
+        words = re.findall(r"\w+", name)
+        if len(words) < 3:
+            continue
+        hits = list(re.finditer(r"\W*".join(map(re.escape, words)) + r"(?!\w)", text, re.I))
+        cut = RELATED.search(text, hits[0].end()) if hits else None
+        for m in hits:
+            if cut and m.start() > cut.start():
+                break
+            tail = text[m.end():m.end() + 60]
+            price = re.match(rf"[^\w€]{{0,4}}€\s?{AMOUNT}(?:\s*€\s?{AMOUNT})?", tail)
+            amounts = [v for v in map(_amount, filter(None, price.groups())) if v] if price else []
+            if amounts:
+                return min(amounts), False  # two amounts: the old price and the reduced one
+            if re.match(r"\W{0,8}(sold|verkocht)\b(?! (as|per|by|in|with|individually|separately))", tail, re.I):
+                return None, True
+    return None, False
+
+
+def _only_sold_above(soup, h1):
+    """A 'Sold!' badge as the only text between the page's menu and the piece's name."""
+    if h1 is None:
+        return False
+    main = soup.find("main") or soup.body or soup
+    head, text = h1.get_text(" ", strip=True), main.get_text(" ", strip=True)
+    return bool(head and head in text and re.fullmatch(r"\W*(sold|verkocht)\W*", text[:text.index(head)], re.I))
+
+
 def read_detail(url, fetch, strict=False):
     """Fill title, image, price and sold status from a product page.
     strict: only trust a price that is labelled as one, for shops whose feed already gave no price
@@ -504,7 +548,13 @@ def read_detail(url, fetch, strict=False):
                 out["price"] = float(amount.replace(",", ".")) or None
             except ValueError:
                 pass
-    body = _piece_text(soup, h1)
+    for tag in soup(["script", "style", "noscript"]):
+        tag.extract()
+    beside, sold_beside = _beside_title(soup, out["title"])
+    if beside and not strict and not out.get("price"):
+        out["price"] = beside
+    body = INVISIBLE.sub("", _piece_text(soup, h1))
+    sold_beside = sold_beside or _only_sold_above(soup, h1)
     if not out.get("price"):
         asked = ON_REQUEST.search(body)
         text = body[:asked.start()] if asked else body
@@ -512,12 +562,13 @@ def read_detail(url, fetch, strict=False):
             label = LABEL_RE.search(text)
             text = label.group(0) if label else ""
         out["price"] = parse_price_text(text)
-        band = re.search(r"price category:?\s*([\d.,]+)\s*[-–]\s*([\d.,]+)[^€\n]{0,12}eur", body[:600], re.I)
+        band = re.search(r"price\s*category\s*:?\s*([\d.,]+)\s*[-–]\s*([\d.,]+)[^€\n]{0,12}eu", body[:600], re.I)
         if band and not out["price"]:  # H Gallery gives a price range instead of a price
             out["price_note"] = f"€ {band.group(1).rstrip('.,')} to {band.group(2).rstrip('.,')}"
     if "available" not in out:
         out["available"] = not (_sold_text((h1.get_text() if h1 else "") + " " + (out.get("title") or ""))
-                                or (not out.get("price") and (page_says_sold(body[:3000], whole=False) or "SOLD OUT" in body[:400])))
+                                or (not out.get("price") and (sold_beside or page_says_sold(body[:3000], whole=False)
+                                                                  or SOLD_BEFORE_DETAILS.search(body) or "SOLD OUT" in body[:400])))
     return {k: v for k, v in out.items() if v not in (None, "")}
 
 
@@ -593,9 +644,11 @@ def read_gagarin(shop, fetch):
         text = (page.select_one(".qodef-portfolio-single-holder") or page).get_text(" ").split("Related Posts")[0]
         if re.search(r"\bsold\b", text, re.I):
             it["available"] = False
-        m = re.search(r"\bprice:\s*(\d[\d.,]*)\s*(?:euro|€)", text, re.I)
-        if m:
-            it["price"] = parse_price_text("€" + m.group(1))
+        amounts = [v for v in map(_amount, re.findall(r"(\d[\d.,]*)\s*(?:euro\b|€)", text, re.I)) if v]
+        if len(set(amounts)) == 1:
+            it["price"] = amounts[0]
+        elif amounts:  # several versions, each with its own price
+            it["price_note"] = f"€ {min(amounts):g} to {max(amounts):g}"
     return list(items.values())
 
 
