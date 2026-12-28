@@ -1,9 +1,16 @@
 {
  "generated": "2026-12-28",
- "listings": 648,
- "without_photo": 72,
- "without_price": 96,
+ "listings": 670,
+ "without_photo": 8,
+ "without_price": 89,
  "missing": [
+  {
+   "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
+   "photo": false,
+   "price": true,
+   "sold": false,
+   "why": "selency.nl didn't let us read the page (202)"
+  },
   {
    "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-dining-chair-michel-de-klerk-1916/id-f_2620852/",
    "photo": true,
@@ -17,27 +24,6 @@
    "price": false,
    "sold": false,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/103730280-eskaf-hildo-krop-vase-pottery",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/103767947-eskaf-hildo-krop-platter-2-pottery",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/103471024-wendingen-1918-no-6-1918",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/seating/michel-de-klerk-michel-de-klerk-garden-chair-circa-1905-720119",
@@ -54,32 +40,11 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.catawiki.com/en/l/103469420-wendingen-1918-nummer-2-1918",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com didn't let us read the page (403)"
-  },
-  {
    "url": "https://www.1stdibs.com/fr/meubles/tables/tables-basses/table-moderniste-de-l%C3%A9cole-damsterdam-par-hildo-krop-pays-bas-1928/id-f_23513732",
    "photo": true,
    "price": false,
    "sold": false,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/104600701-chair-oak-coromandel-dutch-art-deco",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/103470063-wendingen-1919-nummer-12-1919",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com didn't let us read the page (403)"
   },
   {
    "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-armchairs-hildo-krop-netherlands-1920s/id-f_41351022",
@@ -103,32 +68,11 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.catawiki.com/en/l/107603935",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
    "url": "https://www.catawiki.com/en/l/106742238",
-   "photo": false,
+   "photo": true,
    "price": false,
    "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/103288675-wall-lamp-metal-silk-amsterdamse-school",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/103656560-wall-lamp-stained-amsterdamse-school",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
+   "why": "catawiki.com didn't let us read the page (403)"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/winkelman-van-der-bijl-amsterdam-school-of-design-metal-cut-out-table-lamp-winkelman-van-der-bijl-824022",
@@ -138,32 +82,11 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.catawiki.com/en/l/104088333-wall-lamp-copper-textile-amsterdam-school-sconce",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/104534708-lantern-glass-metal-amsterdam-school",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/102955080-table-lamp-bronze-the-amsterdam-school",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
    "url": "https://www.catawiki.com/en/l/105431995-chandelier-metal-copper-amsterdam-school-lamp",
-   "photo": false,
+   "photo": true,
    "price": false,
    "sold": false,
-   "why": "catawiki.com refuses automatic visits"
+   "why": "catawiki.com didn't let us read the page (403)"
   },
   {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/tischlampen/amsterdamse-school-table-lamp-in-copper-and-silk/id-f_44852782",
@@ -222,13 +145,6 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.catawiki.com/en/l/101391371-table-lamp-art-deco-amsterdam-school-brass-table-lamp-biltmore-brass",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
    "url": "https://www.incollect.com/node/835292",
    "photo": true,
    "price": false,
@@ -248,20 +164,6 @@
    "price": false,
    "sold": false,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/104498660-ceiling-lamp-glass-brass",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/100572401-lamp-glass-metal",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
   },
   {
    "url": "https://www.marktplaats.nl/v/antiek-en-kunst/antiek-lampen/m2478674173-vintage-amsterdamse-school-wandlamp-lantaarn",
@@ -516,41 +418,6 @@
    "why": "its page states none"
   },
   {
-   "url": "https://whoppah.com/products/vintage-spider-coffee-table-in-oakwood-and-walnut-by-jindrich-halabala-czechoslovakia-1930-GFUH2L0JPCDM",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://whoppah.com/products/h-259-coffee-table-designed-by-j-halabala-zavody-brno-czechoslovakia-1960s-PT8ZFSQBXT6Z",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://whoppah.com/products/vintage-table-model-h-259-by-jindrich-halabala-for-up-zavody-czechoslovakia-1940-F0V3B8LYVCCL",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.design-mkt.com/en/305927-vintage-table-model-h-259-by-jindrich-halabala-for-up-zavody-czechoslovakia-1940.html",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "design-mkt.com didn't let us read the page (429)"
-  },
-  {
-   "url": "https://www.design-mkt.com/154193-vintage-walnut-spider-table-by-jindrich-halabala-czechoslovakia-1950s.html",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "design-mkt.com didn't let us read the page (429)"
-  },
-  {
    "url": "https://www.selency.nl/p/SQRY8584/contact",
    "photo": true,
    "price": false,
@@ -563,13 +430,6 @@
    "price": true,
    "sold": false,
    "why": "merchantandfound.com didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/99655747-art-deco-armchairs-bistro-dining-table-h-259-salon-armchair-table-by-jindrich-halabala-walnut-beech-veneer-restored-pieces",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/tables/tables-dappoint/table-dappoint-spider-de-jindrich-halabala/id-f_37946642",
@@ -600,46 +460,11 @@
    "why": "galerie22.cz didn't let us read the page (401)"
   },
   {
-   "url": "https://www.whoppah.com/products/vintage-spider-table-h259-in-walnut-by-jindrich-halabala-czechoslovakia-1950-I6TJT6K9IOBP",
-   "photo": false,
-   "price": false,
-   "sold": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.whoppah.com/products/vintage-walnut-spider-side-table-h-259-by-jindrich-halabala-czechoslovakia-1950s-WJ8WHFPD3DTI",
-   "photo": false,
-   "price": false,
-   "sold": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.selency.nl/p/U7CK9CFB/vintage-spider-table",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/beistelltische/jindrich-halabala-spider-beistelltische/id-f_27097682",
    "photo": true,
    "price": false,
    "sold": false,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.whoppah.com/products/vintage-spider-h-259-coffee-table-in-beech-wood-by-jindrich-halabala-1930-YBXU8SES3UWP",
-   "photo": false,
-   "price": false,
-   "sold": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.leboncoin.fr/ad/ameublement/3034997711",
-   "photo": false,
-   "price": false,
-   "sold": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
   },
   {
    "url": "https://www.leboncoin.fr/ad/ameublement/2972242710",
@@ -653,7 +478,7 @@
    "photo": false,
    "price": false,
    "sold": false,
-   "why": "leboncoin.fr refuses automatic visits"
+   "why": "leboncoin.fr didn't let us read the page (403)"
   },
   {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/couch-und-cocktailtische/1940-jindrich-halabala-spider-couchtisch-tschechoslowakei/id-f_45973592",
@@ -670,55 +495,6 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.whoppah.com/products/spider-coffee-table-h-259-by-jindrich-halabala-for-up-zavody-mid-century-modern-design-1960s-czechoslovakia",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "whoppah.com didn't let us read the page (429)"
-  },
-  {
-   "url": "https://www.whoppah.com/products/spider-coffee-table-h259-functionalist-table-by-jindrich-halabala-1930s",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.ebay.de/itm/267606312503",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "ebay.de didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.de/itm/166469876792",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "ebay.de didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.de/itm/376123764598",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "ebay.de didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.selency.nl/p/US6BFR44/table-spider-1930-s-by-halabala-model-h-259-stylized",
-   "photo": false,
-   "price": false,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.ebay.de/itm/156452944475",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
    "url": "https://www.morentz.com/products/jindrich-halabala-spider-side-table-1",
    "photo": true,
    "price": false,
@@ -726,25 +502,11 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.whoppah.com/products/vintage-walnut-spider-table-h-259-by-jindrich-halabala-czechoslovakia-1950-RRTSNITUA6XA",
-   "photo": false,
-   "price": false,
-   "sold": false,
-   "why": "whoppah.com didn't let us read the page (429)"
-  },
-  {
    "url": "https://incollect.com/listings/furniture/lighting/conrad-fehn-amsterdamse-school-pendant-lamp-by-conrad-fehn-436478",
    "photo": true,
    "price": false,
    "sold": false,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.vinterior.co/lighting/table-lamps/ingo-maurer-lampampe-table-lamp-germany-1980-sku44447569",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "vinterior.co didn't let us read the page (403)"
   },
   {
    "url": "https://www.kleinanzeigen.de/s-anzeige/lampampe-ingo-maurer-papierlampe/3078223189-82-6426",
@@ -787,20 +549,6 @@
    "price": false,
    "sold": false,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/99582285-atrow-max-sauze-table-lamp-uranus-aluminium-max-sauze-uranus-lamp",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/101881722-max-sauze-lamp-aluminium",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "catawiki.com refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/pendentif-cassiop%C3%A9e-de-max-sauze/id-f_43991002",
@@ -866,13 +614,6 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.selency.nl/p/RCC77HFC/space-age-whirlwind-suspension",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/superbe-lampe-%C3%A0-suspension-de-l%C3%A8re-spatiale-des-ann%C3%A9es-1960-par-max-sauze-pour-sciolari-fabriqu%C3%A9-en-italie/id-f_34304142",
    "photo": true,
    "price": false,
@@ -880,134 +621,8 @@
    "why": "its page states none"
   },
   {
-   "url": "https://www.selency.co.uk/p/YTPBH6HB/aluminum-suspension-by-max-sauze-around-1970",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/5TVGC4C4/vintage-1970-max-sauze-aluminium-suspension-37-cm",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/64KY8XJ3/brushed-chrome-metal-wall-light-max-sauze",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/XFBCUAGB/french-aluminium-sculptural-pendant-from-the-mid-century-by-max-sauze-1960s",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/TEXDDSGZ/orion-model-aluminium-suspension-by-max-sauze-france-circa-1970",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/DTPG4PJY/vintage-suspension-max-sauze-in-brushed-aluminium",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/6E91E3BZ/suspension-max-sauze-years-70",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/QTJS1ZBF/modern-mid-century-chandelier-orion-48-by-french-sculptor-max-sauze",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/Z6JZQDSJ/vintage-pendant-lamp-mars-max-sauze",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/BJE58W54/orion-model-suspension-by-max-sauze-reissue-of-2017",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/ZJQZXQHK/suspension-max-sauze-1",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/31FWHAVJ/rare-desk-lamp-uranus-max-sauze-vintage-design-1970",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/FRSJQGPS/ceiling-light-max-sauze",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/YR3K5EJ4/auriga-suspension",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/RC4FQSUF/max-sauze-aluminum-suspension-from-the-70s-space-age",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/B8ZE6A14/max-sauze-1970-s-vintage-retro-design-lamp",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/ATPW6HWX/max-sauze-pendant-light",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.co.uk/p/4F5T524G/max-sauze-big-uranus-champagne-spage-age-flos-starck",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
    "url": "https://www.whoppah.com/products/vintage-suspension-by-max-sauze-1970s-OSDRCLJ28YM1",
-   "photo": false,
+   "photo": true,
    "price": false,
    "sold": false,
    "why": "whoppah.com didn't let us read the page (429)"
@@ -1020,18 +635,11 @@
    "why": "leboncoin.fr didn't let us read the page (403)"
   },
   {
-   "url": "https://www.ebay.de/itm/176387378300",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "ebay.de refuses automatic visits"
-  },
-  {
    "url": "https://catawiki.com/en/l/89302065-artemide-carlo-forcolini-desk-lamp-nestor-metal-plastic-nestor-lamp",
-   "photo": false,
+   "photo": true,
    "price": false,
    "sold": false,
-   "why": "catawiki.com refuses automatic visits"
+   "why": "catawiki.com didn't let us read the page (403)"
   },
   {
    "url": "https://www.pamono.com/xxl-nestore-terra-floor-lamp-by-carlo-forcolini-for-artemide-1980s",
@@ -1039,34 +647,6 @@
    "price": false,
    "sold": false,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.deesup.com/en/shop/nestore-floor-lamp-by-carlo-forcolini-artemide-324674",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "deesup.com didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.selency.nl/p/A8R9PT2C/nestore-lettra-lamp-by-carlo-corcolini-for-artemide",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.selency.nl/p/FY5BY21F/nestore-lettura-lamp-by-carlo-forcolini-for-artemide-1991",
-   "photo": false,
-   "price": true,
-   "sold": false,
-   "why": "no photo found on its page"
-  },
-  {
-   "url": "https://www.ebay.de/itm/235460839190",
-   "photo": false,
-   "price": false,
-   "sold": false,
-   "why": "ebay.de didn't let us read the page (403)"
   },
   {
    "url": "https://drouot.com/en/l/26111193-pablo-ruiz-picasso-malaga-1881",
