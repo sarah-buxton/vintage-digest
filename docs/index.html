@@ -152,7 +152,12 @@ const SINCE_DAYS = [1, 3, 7, 14, 30];
 function sinceFor(n) { const d = new Date(D.generated + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - (n - 1)); return d.toISOString().slice(0, 10); }
 const DEFAULTS = { view: "new", since: 7, countries: [], zones: ["Amsterdam", "Within 20 km"], types: TYPES.slice(), pmin: "", pmax: "", noprice: true, shop: "", sort: "new", q: "", wpieces: [], wposted: 0 };
 
-let D, W = null, WP = {}, WL = {}, shopById = {}, S = load();
+// A photo that fails: try its smaller version, then say so instead of leaving a blank square.
+function noPhoto(img) {
+  if (img.dataset.t) { img.src = img.dataset.t; img.dataset.t = ""; return; }
+  const box = img.parentNode; img.remove(); box.classList.add("none"); box.append("No photo");
+}
+let D, W = null, WP = {}, WL = {}, WB = new Set(), shopById = {}, S = load();
 function load() {
   try { return Object.assign({}, DEFAULTS, JSON.parse(localStorage.getItem("vintageFilters") || "{}")); }
   catch (e) { return Object.assign({}, DEFAULTS); }
@@ -174,7 +179,7 @@ fetch("data.json?" + Date.now()).then(r => r.json()).then(data => {
   // Wanted: written each day by the Wanted watcher (Claude scheduled task) from the Notion "Wanted" database.
   fetch("wanted.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(w => { W = w; render(); }).catch(() => {});
   // Photos found later by the "Wanted photos" GitHub job, for listings the watcher saved without one.
-  fetch("wanted_photos.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(p => { WP = (p && p.photos) || {}; WL = (p && p.listings) || {}; if (W) render(); }).catch(() => {});
+  fetch("wanted_photos.json?" + Date.now()).then(r => r.ok ? r.json() : null).then(p => { WP = (p && p.photos) || {}; WL = (p && p.listings) || {}; WB = new Set((p && p.broken) || []); if (W) render(); }).catch(() => {});
 }).catch(() => { $("sub").textContent = "No data yet. The first weekly run creates it."; });
 
 function chips(el, values, key) {
@@ -290,9 +295,9 @@ function card(i) {
   const badge = i.status === "sold" ? `<span class="badge sold">Sold ${fmtDate(i.sold_on)}</span>`
     : i.was ? `<span class="badge drop">Price drop</span>`
     : (!i.baseline && i.first_seen >= sinceFor(S.since)) ? `<span class="badge">New</span>` : "";
-  const img = i.image ? `<div class="img"><img src="${esc(i.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${i.thumb ? ` data-t="${esc(i.thumb)}" onerror="if(this.dataset.t){this.src=this.dataset.t;this.dataset.t=''}"` : ""}>${badge}</div>`
+  const img = i.image ? `<div class="img"><img src="${esc(i.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${i.thumb ? ` data-t="${esc(i.thumb)}"` : ""} onerror="noPhoto(this)">${badge}</div>`
                       : `<div class="img none">${badge}No photo</div>`;
-  const price = i.price != null ? `${eur(i.price)}${i.was ? `<s>${eur(i.was)}</s>` : ""}` : i.price_note ? esc(i.price_note) : `<span class="na">Price on request</span>`;
+  const price = i.price != null ? `${eur(i.price)}${i.was ? `<s>${eur(i.was)}</s>` : ""}` : i.price_note ? esc(i.price_note) : `<span class="na">${i.price_read === false ? "Price not read yet" : "Price on request"}</span>`;
   const when = i.status === "sold" ? "" : ` · listed ${i.baseline ? "before " : ""}${fmtDate(i.first_seen)}`;
   return `<a class="card" href="${esc(i.url)}" target="_blank" rel="noopener">${img}
     <div class="body"><div class="title">${esc(i.title)}</div>
@@ -318,6 +323,7 @@ function postedChips() {
     el.appendChild(b);
   });
 }
+const ended = m => { const x = WL[m.url] || {}; return x.sold || x.gone ? 1 : 0; };
 const wantedPass = m => postedOk(m) && wantedSearch(m);
 function wantedSearch(m) {
   const q = S.q.trim().toLowerCase();
@@ -350,7 +356,7 @@ function renderWanted() {
   if (undated) $("count").textContent += ` · ${undated} hidden, posting date not known`;
   const items = W.items.filter(wantedOn).sort((a, b) => (b.matches || []).length - (a.matches || []).length || a.name.localeCompare(b.name));
   $("wanted").innerHTML = items.map(it => {
-    const ms = (it.matches || []).filter(wantedPass).sort((a, b) => !!(WL[a.url] || {}).sold - !!(WL[b.url] || {}).sold || (b.date || "").localeCompare(a.date || ""));
+    const ms = (it.matches || []).filter(wantedPass).sort((a, b) => ended(a) - ended(b) || (b.date || "").localeCompare(a.date || ""));
     const head = /^https:\/\//.test(it.notion_url || "") ? `<a href="${esc(it.notion_url)}" target="_blank" rel="noopener">${esc(it.name)}</a>` : esc(it.name);
     return `<section><h2>${head}</h2>
       <details class="det"><summary>What I'm looking for</summary><p>${esc(it.details)}</p></details>
@@ -361,10 +367,11 @@ function wantedCard(m) {
   const flag = (m.flag || "").toLowerCase();
   const x = WL[m.url] || {};
   const price = x.price && (!/\d/.test(m.price || "") || /^price (not|on|upon|unclear)/i.test(m.price)) ? x.price : m.price;
-  const badge = x.sold ? `<span class="badge sold">Sold</span>` : /style/.test(flag) ? `<span class="badge style">Style only</span>` : /possible/.test(flag) ? `<span class="badge maybe">Possible</span>`
+  const badge = x.sold ? `<span class="badge sold">Sold</span>` : x.gone ? `<span class="badge sold">No longer listed</span>` : /style/.test(flag) ? `<span class="badge style">Style only</span>` : /possible/.test(flag) ? `<span class="badge maybe">Possible</span>`
     : m.date === W.generated ? `<span class="badge">New</span>` : "";
-  const photo = /^https:\/\//.test(m.image || "") ? m.image : (WP[m.url] || "");
-  const img = /^https:\/\//.test(photo) ? `<div class="img"><img src="${esc(photo)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">${badge}</div>`
+  // A photo from the checking job wins: it was opened there. One it found broken is never used.
+  const photo = WP[m.url] || (/^https:\/\//.test(m.image || "") && !WB.has(m.image) ? m.image : "");
+  const img = /^https:\/\//.test(photo) ? `<div class="img"><img src="${esc(photo)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="noPhoto(this)">${badge}</div>`
     : `<div class="img none">${badge}No photo</div>`;
   const href = /^https:\/\//.test(m.url || "") ? m.url : "#";
   return `<a class="card" href="${esc(href)}" target="_blank" rel="noopener">${img}

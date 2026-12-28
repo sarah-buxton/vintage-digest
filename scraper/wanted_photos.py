@@ -5,7 +5,13 @@ with no photo and takes its main image. Results go to docs/wanted_photos.json,
 a separate file, so the watcher's daily rewrite of wanted.json never wipes them.
 The page uses a photo from wanted.json first and falls back to this file.
 
-Listings whose page gave no photo are retried after RETRY_DAYS.
+Listings whose page gave no photo are retried after RETRY_DAYS; ones whose website was
+busy or refused us are tried again on the next run.
+
+Every photo is opened before it counts, and again every VERIFY_DAYS ("verified"). One that
+no longer loads is dropped and looked up again on the listing's page; "broken" lists photos
+from wanted.json the page must not use. A listing whose page is gone is marked "gone".
+What couldn't be filled goes to docs/wanted_health.json with the reason.
 
 Prices and sold status go in "listings" in the same file. They are read from the
 data inside each page (many sites only draw the price once a browser runs), for
@@ -24,18 +30,22 @@ import pathlib
 import re
 import sys
 import time
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from check import test_all  # noqa: E402
 from readers import read_detail  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WANTED = ROOT / "docs" / "wanted.json"
 PHOTOS = ROOT / "docs" / "wanted_photos.json"
+HEALTH = ROOT / "docs" / "wanted_health.json"
 RETRY_DAYS = 7
+VERIFY_DAYS = 7
+SLOW = {"whoppah.com": 20}  # seconds between pages, for websites that limit how fast they are read
 RECHECK_DAYS = 3
 MAX_PER_RUN = 300
 POSTED_SITES = re.compile(r"//(?:[\w-]+\.)*(?:1stdibs|marktplaats|kleinanzeigen|whoppah)\.")
@@ -137,6 +147,30 @@ def main():
     store = json.loads(PHOTOS.read_text(encoding="utf8")) if PHOTOS.exists() else {}
     photos, tried = store.get("photos", {}), store.get("tried", {})
     listings = store.get("listings", {})
+    verified, broken, reason = store.get("verified", {}), set(store.get("broken", [])), {}
+
+    def https(u):
+        return (u or "").startswith("https://")
+
+    def old(last, days):
+        return not last or (today - dt.date.fromisoformat(last)).days >= days
+
+    # Photos first: does each one still load?
+    matches = {m["url"].strip(): m for i in wanted.get("items", []) for m in i.get("matches", []) if m.get("url")}
+    using = {u: photos.get(u) or (m["image"] if https(m.get("image")) and m["image"] not in broken else None)
+             for u, m in matches.items()}
+    checked = test_all(p for p in using.values() if p and old(verified.get(p), VERIFY_DAYS))
+    for u, p in using.items():
+        if p in checked and checked[p]:
+            verified[p] = today.isoformat()
+        elif p in checked and checked[p] is False:
+            print(f"  photo no longer loads: {p[:110]}")
+            photos.pop(u, None)
+            tried.pop(u, None)
+            verified.pop(p, None)
+            if p == matches[u].get("image"):
+                broken.add(p)
+    print(f"Photos opened: {len(checked)}, {sum(v is False for v in checked.values())} don't load")
 
     todo, current, newest = [], set(), {}
     for item in wanted.get("items", []):
@@ -148,12 +182,12 @@ def main():
 
             def due(last, days):
                 return not last or (today - dt.date.fromisoformat(last)).days >= days
-            need_photo = not (m.get("image") or "").startswith("https://") and url not in photos \
-                and due(tried.get(url), RETRY_DAYS)
             known = listings.get(url, {})
+            need_photo = (not https(m.get("image")) or m["image"] in broken) and url not in photos \
+                and not known.get("gone") and due(tried.get(url), RETRY_DAYS)
             need_price = ("1stdibs" in url or not re.search(r"\d", m.get("price") or "")
                           or re.match(r"price (not|on|upon|unclear)", m["price"], re.I)) \
-                and not known.get("sold") and due(known.get("checked"), RECHECK_DAYS)
+                and not known.get("sold") and not known.get("gone") and due(known.get("checked"), RECHECK_DAYS)
             need_posted = POSTED_SITES.search(url) and not known.get("posted") \
                 and due(known.get("posted_checked"), RECHECK_DAYS)
             newest[url] = max(newest.get(url, ""), m.get("date") or "")
@@ -161,16 +195,31 @@ def main():
                 todo.append(url)
     todo.sort(key=newest.get, reverse=True)  # newest finds first, in case the run limit is hit
 
+    # Spread each website over the run, so none is read in one burst.
+    seen = {}
+    order = {}
+    for url in todo[:MAX_PER_RUN]:
+        host = urlparse(url).netloc.removeprefix("www.")
+        order[url] = seen[host] = seen.get(host, 0) + 1
+    todo = sorted(todo[:MAX_PER_RUN], key=order.get) + todo[MAX_PER_RUN:]
+    last_visit, refused = {}, {}
     session = requests.Session()
     session.headers.update(HEADERS)
     found = failed = priced = sold = dated = 0
     for url in todo[:MAX_PER_RUN]:
-        time.sleep(DELAY)
-        image, page_ok = None, False
+        host = urlparse(url).netloc.removeprefix("www.")
+        if refused.get(host, 0) >= 3:  # this website doesn't want us today: leave it alone
+            reason[url] = f"{host} refuses automatic visits"
+            continue
+        time.sleep(max(DELAY, SLOW.get(host, 0) - (time.time() - last_visit.get(host, 0))))
+        last_visit[host] = time.time()
+        image, page_ok, status = None, False, None
         try:
             r = session.get(url, timeout=30)
+            status = r.status_code
             r.raise_for_status()
             page_ok = True
+            refused[host] = 0
             info = read_listing(url, r.text)
             priced += "price" in info
             sold += "sold" in info
@@ -183,7 +232,12 @@ def main():
             image = read_detail(url, lambda _u, text=r.text: text).get("image")
         except Exception as e:  # blocked, gone, timed out
             print(f"  no page  {url}  ({type(e).__name__}: {str(e)[:80]})")
-            listings[url] = {**listings.get(url, {}), "checked": today.isoformat()}
+            if status in (404, 410):
+                listings[url] = {**listings.get(url, {}), "gone": True, "checked": today.isoformat()}
+                reason[url] = "listing is gone"
+            else:
+                refused[host] = refused.get(host, 0) + 1
+                reason[url] = f"{host} didn't let us read the page ({status or type(e).__name__})"
         if POSTED_SITES.search(url) and not listings[url].get("posted"):
             listings[url]["posted_checked"] = today.isoformat()
         if image:
@@ -191,20 +245,39 @@ def main():
             if image.startswith("//"):
                 image = "https:" + image
             image = image.replace("http://", "https://", 1)
+        if image and image.startswith("https://") and test_all([image])[image] is False:
+            reason[url], image = "the photo on its page doesn't load", None
         if image and image.startswith("https://"):
+            verified[image] = today.isoformat()
             photos[url] = image
             tried.pop(url, None)
             found += 1
             print(f"  photo    {url}")
         else:
-            tried[url] = today.isoformat()
             failed += 1
             if page_ok:
-                print(f"  no photo {url}")
+                tried[url] = today.isoformat()
+                reason.setdefault(url, "no photo found on its page")
+                print(f"  no photo {url}  (page of {len(r.text)} characters)")
 
     PHOTOS.write_text(json.dumps({"photos": photos, "tried": tried,
-                                  "listings": {u: v for u, v in listings.items() if u in current}}, indent=2, ensure_ascii=False) + "\n",
+                                  "listings": {u: v for u, v in listings.items() if u in current},
+                                  "verified": {p: d for p, d in verified.items() if p in photos.values() or p in {m.get("image") for m in matches.values()}},
+                                  "broken": sorted(broken)}, indent=2, ensure_ascii=False) + "\n",
                       encoding="utf8")
+    before = json.loads(HEALTH.read_text(encoding="utf8"))["missing"] if HEALTH.exists() else []
+    earlier = {m["url"]: m["why"] for m in before}
+    missing = []
+    for u, m in matches.items():
+        info = listings.get(u, {})
+        no_photo = not photos.get(u) and not (https(m.get("image")) and m["image"] not in broken)
+        no_price = not info.get("price") and (not re.search(r"\d", m.get("price") or "") or re.match(r"price (not|on|upon|unclear)", m["price"], re.I))
+        if (no_photo or no_price) and not info.get("gone"):
+            why = reason.get(u) or earlier.get(u) or ("its page states none" if info.get("checked") else "not looked at yet")
+            missing.append({"url": u, "photo": not no_photo, "price": not no_price, "sold": bool(info.get("sold")), "why": why})
+    HEALTH.write_text(json.dumps({"generated": today.isoformat(), "listings": len(matches),
+                                  "without_photo": sum(not m["photo"] for m in missing), "without_price": sum(not m["price"] for m in missing),
+                                  "missing": missing}, indent=1, ensure_ascii=False) + "\n", encoding="utf8")
     left = max(0, len(todo) - MAX_PER_RUN)
     print(f"Checked {min(len(todo), MAX_PER_RUN)} listings: {found} photos found, {failed} without; {priced} prices, {sold} sold, {dated} with a posting date; {left} left for next run.")
 
