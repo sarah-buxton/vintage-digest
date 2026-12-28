@@ -213,6 +213,18 @@ def main():
             if n >= 0.25 * sum(count.values()) and n >= 8:
                 problem("price", f"{n} pieces all cost € {amount:g}: probably not the price",
                         [i for i in live[sid] if i.get("price") == amount])
+    # The design shops (new_in.json) are written by another job: test their photos too, and report.
+    design = collections.defaultdict(list)
+    for i in run.load(run.ROOT / "docs" / "new_in.json", {"items": []})["items"]:
+        design[i["shop"]].append(i)
+    for sid, its in design.items():
+        some = rng.sample(its, min(15, len(its)))
+        shows = test_all(i["image"] for i in some if i.get("image"))
+        for kind, wrong in (("photo", [i for i in some if not i.get("image") or shows.get(i["image"]) is False]),
+                            ("price", [i for i in its if not i.get("price") and not i.get("price_note")])):
+            if len(wrong) > (0 if kind == "photo" else 0.2 * len(its)):
+                problems.append({"shop": sid, "kind": kind, "examples": [i["url"] for i in wrong][:3],
+                                 "text": f"design shop: {len(wrong)} of {len(some if kind == 'photo' else its)} pieces without a working {kind}"})
     for s in shops:
         st = state["shops"].get(s["id"], {})
         if s.get("reader") and st.get("status") == "error":

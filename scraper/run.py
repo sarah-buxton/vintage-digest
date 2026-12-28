@@ -36,6 +36,11 @@ SOLD_RULES = 3              # raise when sold-detection improves: the shop's old
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
 
+# The light daily check looks for new pieces only. These readers get the newest pieces first, so they stop at the
+# first page with a piece we already have. Once a week every shop is read in full, for sold pieces and price drops.
+NEWEST_FIRST_READERS = {"shopify", "woo", "wp_posts"}
+FULL_EVERY_DAYS = 7
+
 # Never show these: clothes, accessories, paper ephemera, paint samples.
 EXCLUDE = re.compile(
     r"little greene|farbmuster|paint sample|"
@@ -131,11 +136,20 @@ def load(path, default):
     return json.loads(path.read_text(encoding="utf8")) if path.exists() else default
 
 
-def run(today, fetch, only=None):
+def newest_first(reader):
+    """Whether this shop's feed is sorted by date. A shop's hand-picked collections or own sorting may not be."""
+    return reader.get("type") in NEWEST_FIRST_READERS and not reader.get("collections") and "orderby" not in reader.get("params", "")
+
+
+def run(today, fetch, only=None, full=None):
     shops = load(SHOPS_FILE, {})["shops"]
     state = load(STATE_FILE, {"runs": [], "shops": {}, "items": {}})
     items = state["items"]
     price_seconds = 0
+    if full is None:  # a full check is due, or only a few shops were asked for by hand
+        last = state.get("last_full")
+        full = bool(only) or not last or (dt.date.fromisoformat(today) - dt.date.fromisoformat(last)).days >= FULL_EVERY_DAYS
+    print("Full check: every piece in every shop" if full else f"Light check: new pieces only (last full check {state.get('last_full')})")
 
     queue = [s for s in shops if not only or s["id"] in only]
     second_try = set()
@@ -149,6 +163,11 @@ def run(today, fetch, only=None):
         sid = shop["id"]
         sstate = state["shops"].setdefault(sid, {"baseline_done": False})
         first_run = not sstate["baseline_done"]
+        actual = sstate.get("detected") or reader
+        shop.pop("_known", None)
+        light = not full and not first_run and newest_first(actual)
+        if not full and not first_run and (light or actual["type"] in ("spazio_leone", "gagarin")):
+            shop["_known"] = {k.split(":", 1)[1] for k, v in items.items() if v["shop"] == sid and v["status"] == "live"}
         try:
             if reader["type"] == "auto" and sstate.get("detected"):
                 try:
@@ -222,6 +241,12 @@ def run(today, fetch, only=None):
                 return not (it.get("price") or known.get("price") or it.get("_read")) and it.get("available", True) \
                     and (not last or (dt.date.fromisoformat(today) - dt.date.fromisoformat(last)).days >= PRICE_RECHECK_DAYS)
             queue_price = [it for it in found if due(it)]
+            if light:  # only the newest pieces were read: older ones still waiting for a price come from our own list
+                have = {it["key"] for it in found}
+                queue_price += [it for it in ({"key": k.split(":", 1)[1], "url": v["url"], "title": v["title"], "image": v.get("image"),
+                                               "price": None, "available": True, "category": None, "_ours": True}
+                                              for k, v in items.items() if v["shop"] == sid and v["status"] == "live")
+                                if it["key"] not in have and due(it)]
             random.Random(today).shuffle(queue_price)
             began = time.time()
             for it in queue_price[:PRICE_CAP]:
@@ -238,6 +263,8 @@ def run(today, fetch, only=None):
                 it["_read"] = True
                 it.update({k: page[k] for k in ("price", "price_note", "available", "image") if k in page and (k != "image" or not it.get("image"))})
                 fetched += 1
+                if it.pop("_ours", None):
+                    found.append(it)
             price_seconds += time.time() - began
             if queue_price:
                 got = sum(1 for it in queue_price if it.get("price") or it.get("price_note"))
@@ -297,6 +324,11 @@ def run(today, fetch, only=None):
                         price=it.get("price") or (None if it.get("_read") else prev.get("price")),
                         price_note=it.get("price_note") or prev.get("price_note"))
 
+        if light:  # only the newest pieces were read, so a missing one says nothing
+            sstate.update(status="ok", error=None, unreachable=False, last_ok=today, last_run=today)
+            print(f"[{sid}] {len(live_ids)} newest read, detail pages fetched: {fetched}")
+            continue
+
         # Items that have disappeared.
         last_count = 0 if new_rules else sstate.get("last_count") or 0
         looks_broken = last_count and len(live_ids) < 0.6 * last_count
@@ -315,6 +347,8 @@ def run(today, fetch, only=None):
                       unreachable=False, last_ok=today, last_run=today, last_count=len(live_ids))
         print(f"[{sid}] {len(live_ids)} live, detail pages fetched: {fetched}")
 
+    if full and not only:
+        state["last_full"] = today
     if today not in state["runs"]:
         state["runs"].append(today)
 
@@ -359,7 +393,7 @@ def write_page_data(shops, state, today):
             "price_changed": it["price_history"][-1][0] if len(it.get("price_history", [])) > 1 else None,
         })
     OUT_FILE.parent.mkdir(exist_ok=True)
-    OUT_FILE.write_text(json.dumps({"generated": today, "runs": state["runs"], "shops": shop_rows,
+    OUT_FILE.write_text(json.dumps({"generated": today, "last_full": state.get("last_full"), "runs": state["runs"], "shops": shop_rows,
                                     "items": out_items}, ensure_ascii=False), encoding="utf8")
     print(f"wrote {len(out_items)} items to {OUT_FILE.relative_to(ROOT)}")
 
@@ -369,6 +403,9 @@ if __name__ == "__main__":
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--fixtures")
     ap.add_argument("--only", default="", help="comma-separated shop ids; default is every shop")
+    ap.add_argument("--full", action="store_true", help="read every shop in full now, not just once a week")
+    ap.add_argument("--light", action="store_true", help="look for new pieces only")
     args = ap.parse_args()
     run(args.date, make_fetch(args.fixtures, delay=0 if args.fixtures else 1.0),
-        only={x.strip() for x in args.only.split(",") if x.strip()})
+        only={x.strip() for x in args.only.split(",") if x.strip()},
+        full=True if args.full else False if args.light else None)

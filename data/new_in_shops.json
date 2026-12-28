@@ -1,7 +1,9 @@
 {
  "shops": [
-  {"id": "frozen-fountain", "name": "Frozen Fountain", "town": "Amsterdam", "base": "https://frozenfountain.com"},
-  {"id": "oblist", "name": "The Oblist", "town": "Online", "base": "https://oblist.com"},
-  {"id": "abask", "name": "Abask", "town": "Online", "base": "https://www.abask.com"}
+  {"id": "frozen-fountain", "name": "Frozen Fountain", "town": "Amsterdam", "country": "Netherlands", "zone": "Amsterdam", "base": "https://frozenfountain.com"},
+  {"id": "oblist", "name": "The Oblist", "town": "Online", "country": "Online", "zone": "Online", "base": "https://oblist.com"},
+  {"id": "abask", "name": "Abask", "town": "Online", "country": "Online", "zone": "Online", "base": "https://www.abask.com", "paused": true},
+  {"id": "beton-brut", "name": "Béton Brut", "town": "London", "country": "United Kingdom", "zone": "Further", "base": "https://betonbrut.co.uk", "reader": "beton_brut"},
+  {"id": "8-holland-street", "name": "8 Holland Street", "town": "London", "country": "United Kingdom", "zone": "Further", "base": "https://8hollandstreet.com", "reader": "holland_street"}
  ]
 }

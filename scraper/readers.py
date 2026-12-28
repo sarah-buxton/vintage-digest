@@ -73,6 +73,11 @@ def _sold_text(text):
     return bool(re.search(r"\b(sold|verkocht|uitverkocht)\b", text or "", re.I))
 
 
+def _caught_up(shop, products):
+    """On the light daily check, a page (newest first) holding a piece we already have means the rest is known too."""
+    return any(str(p["id"]) in shop.get("_known", ()) for p in products)
+
+
 # ---------------------------------------------------------------- Shopify
 def read_shopify(shop, fetch):
     base = shop["reader"]["base"].rstrip("/")
@@ -86,6 +91,8 @@ def read_shopify(shop, fetch):
             continue
         data = json.loads(fetch(f"{source}?limit=250&page={page}"))
         if len(data.get("products", [])) < 250:
+            done.add(source)
+        if _caught_up(shop, data.get("products", [])):
             done.add(source)
         products = [p for p in data.get("products", []) if p["id"] not in seen]
         seen.update(p["id"] for p in products)
@@ -120,6 +127,8 @@ def read_woo(shop, fetch):
     base = shop["reader"]["base"].rstrip("/")
     items = []
     for page in range(1, 51):
+        if page > 1 and _caught_up(shop, products):
+            break
         products = json.loads(fetch(f"{base}/wp-json/wc/store/v1/products?per_page=100&page={page}&orderby=date&order=desc"))
         if not products:
             break
@@ -155,7 +164,10 @@ def read_wp_posts(shop, fetch):
     # "api" lets a WordPress.com blog use WordPress.com's own feed (public-api.wordpress.com/wp/v2/sites/<domain>)
     api = (shop["reader"].get("api") or shop["reader"]["base"].rstrip("/") + "/wp-json/wp/v2").rstrip("/")
     items = []
+    posts = []
     for page in range(1, 31):
+        if _caught_up(shop, posts):
+            break
         try:
             posts = json.loads(fetch(f"{api}/{shop['reader'].get('post_type', 'posts')}?per_page=100&page={page}&_embed=1{shop['reader'].get('params', '')}"))
         except Exception as e:
@@ -530,6 +542,8 @@ def read_spazio_leone(shop, fetch):
     if not items:
         raise RuntimeError("no product links found on /products")
     for it in items:
+        if it["key"] in shop.get("_known", ()):
+            continue
         try:
             page = BeautifulSoup(fetch(it["url"]), "html.parser")
         except Exception as e:
@@ -567,6 +581,8 @@ def read_gagarin(shop, fetch):
     if not items:
         raise RuntimeError("no products found on the category pages")
     for it in items.values():
+        if it["key"] in shop.get("_known", ()):
+            continue
         try:
             page = BeautifulSoup(fetch(it["url"]), "html.parser")
         except Unreachable:
