@@ -31,5 +31,5 @@ A separate page, https://sarah-buxton.github.io/vintage-digest/design-shops/. `s
 
 - A piece without a price has its own page opened (up to 300 per shop and day), and again every 14 days. "Price on request" means the page was read and gave none; "Price not read yet" means it's still in the queue.
 - Some shops keep sold pieces in an archive that looks like stock. Those are recognised by their category, address or a sold notice, and left out. Raise `SOLD_RULES` in `run.py` when this improves, so old archive pieces are dropped without being announced as sold today.
-- `image_rule` in a shop's state says how its photos are addressed when the normal way fails.
+- `image_rule` in a shop's state says how its photos are addressed when the normal way fails. Set it in `data/shops.json` to fix it by hand (Van Ons: its photos showed on GitHub but not in Sarah's browser).
 - A Claude scheduled task, "Digest check", reads both health files every evening and repairs the scraper.

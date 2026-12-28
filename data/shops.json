@@ -962,6 +962,7 @@
    "lng": 5.1689,
    "km_from_dam": 70.5,
    "zone": "Further",
+   "image_rule": "wp_copy",
    "reader": {
     "type": "html",
     "listings": [

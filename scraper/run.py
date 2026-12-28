@@ -30,6 +30,7 @@ DETAIL_CAP_FIRST_RUN = 40    # product pages fetched per shop on its first run (
 DETAIL_CAP = 150             # ... and on later runs (new pieces, plus known ones still missing a photo)
 PRICE_ON_PAGE = {"html", "wp_posts", "woo"}
 PRICE_CAP = 300             # product pages opened per shop and run to look for a missing price
+PRICE_MINUTES = 75          # ... and time for that per run, all shops together; the rest waits for the next run
 PRICE_RECHECK_DAYS = 14     # a page that stated no price is looked at again after this
 SOLD_RULES = 3              # raise when sold-detection improves: the shop's old sold stock is then dropped quietly
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
@@ -134,6 +135,7 @@ def run(today, fetch, only=None):
     shops = load(SHOPS_FILE, {})["shops"]
     state = load(STATE_FILE, {"runs": [], "shops": {}, "items": {}})
     items = state["items"]
+    price_seconds = 0
 
     queue = [s for s in shops if not only or s["id"] in only]
     second_try = set()
@@ -221,7 +223,11 @@ def run(today, fetch, only=None):
                     and (not last or (dt.date.fromisoformat(today) - dt.date.fromisoformat(last)).days >= PRICE_RECHECK_DAYS)
             queue_price = [it for it in found if due(it)]
             random.Random(today).shuffle(queue_price)
+            began = time.time()
             for it in queue_price[:PRICE_CAP]:
+                if price_seconds + time.time() - began > PRICE_MINUTES * 60:
+                    print(f"[{sid}] price time used up for today; the rest follows at the next run")
+                    break
                 try:
                     page = read_detail(it["url"], fetch, strict=reader["type"] != "html")
                 except Exception as e:
@@ -232,6 +238,7 @@ def run(today, fetch, only=None):
                 it["_read"] = True
                 it.update({k: page[k] for k in ("price", "price_note", "available", "image") if k in page and (k != "image" or not it.get("image"))})
                 fetched += 1
+            price_seconds += time.time() - began
             if queue_price:
                 got = sum(1 for it in queue_price if it.get("price") or it.get("price_note"))
                 print(f"[{sid}] {len(queue_price)} pieces without a price: {got} found on their pages")
@@ -335,11 +342,12 @@ def write_page_data(shops, state, today):
             "count": st.get("last_count"), "note": s.get("note"), "design_icons": bool(s.get("design_icons")),
         })
     reader_of = {s["id"]: (state["shops"].get(s["id"], {}).get("detected") or s.get("reader") or {}).get("type") for s in shops}
+    fixed_rule = {s["id"]: s.get("image_rule") for s in shops}
     out_items = []
     for iid, it in state["items"].items():
         if it["status"] == "gone":
             continue
-        rule = state["shops"].get(it["shop"], {}).get("image_rule")
+        rule = fixed_rule.get(it["shop"]) or state["shops"].get(it["shop"], {}).get("image_rule")
         image = it.get("image_fix") if it.get("image_fix_for") == it.get("image") and it.get("image_fix") else bigger_image(it.get("image"), rule)
         hist = [p for _, p in it.get("price_history", []) if p]
         out_items.append({

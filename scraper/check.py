@@ -151,7 +151,8 @@ def main():
     for sid, its in live.items():
         new = [i for i in its if not i.get("baseline") and i["first_seen"] >= week][:NEW_CAP]
         picked[sid] = new + rng.sample(its, min(SAMPLE, len(its)))
-    rule_of = {sid: state["shops"][sid].get("image_rule") for sid in live}
+    fixed_rule = {s["id"]: s.get("image_rule") for s in shops}  # set by hand in shops.json
+    rule_of = {sid: fixed_rule.get(sid) or state["shops"][sid].get("image_rule") for sid in live}
     result = test_all(shown(i, rule_of[s]) for s, its in picked.items() for i in its if i.get("image"))
 
     fixed, rows, problems = 0, [], []
