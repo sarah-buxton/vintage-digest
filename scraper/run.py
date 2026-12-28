@@ -308,7 +308,8 @@ def run(today, fetch, only=None, full=None):
                 if prev["status"] == "live":
                     prev["sold_page"] = bool(it.get("_read"))  # its own page says so; the listing page may not
                     # From the shop's archive, sold before we ever saw it: not news, just drop it.
-                    archive = prev.get("baseline") and (new_rules or not (prev.get("price") or prev.get("price_checked")))
+                    archive = prev.get("baseline") and ((new_rules and (rules == SOLD_RULES or not prev.get("price")))
+                                                                    or not (prev.get("price") or prev.get("price_checked")))
                     prev.update(status="gone") if archive else prev.update(status="sold", sold_on=today)
                 continue
             if prev.get("sold_page") and not it.get("_read"):
