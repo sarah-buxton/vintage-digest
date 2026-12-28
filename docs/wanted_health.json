@@ -1,659 +1,1938 @@
 {
  "generated": "2026-12-28",
  "listings": 670,
+ "ended": 193,
+ "not_confirmed": 167,
  "without_photo": 8,
- "without_price": 89,
+ "without_price": 83,
  "missing": [
   {
    "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
    "photo": false,
-   "price": true,
    "sold": false,
-   "why": "selency.nl didn't let us read the page (202)"
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl didn't let us read the page (a robot check instead of the listing)"
+  },
+  {
+   "url": "https://www.ebay.fr/itm/356169403295",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.ebay.fr/itm/313130864388",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.fr didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-dining-chair-michel-de-klerk-1916/id-f_2620852/",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/seating/michel-de-klerk-michel-de-klerk-garden-chair-765425",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.chairish.com/product/31909262/art-deco-amsterdam-school-desk-by-hildo-krop-for-the-brothers-monsieur-steenwijk-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/34027526/art-deco-amsterdam-school-armoire-by-hildo-krop-for-gebroeders-monsieur-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/16474891/art-deco-amsterdam-school-oak-cabinet-by-hildo-krop-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/3727998/art-deco-amsterdam-school-walnut-tea-cabinet-by-hildo-krop-for-t-woonhuys",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/25662596/art-deco-amsterdam-school-serving-cabinet-attributed-to-hildo-krop-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/22280890/art-deco-extendable-dining-room-table-by-piet-kramer-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/24723200/piet-kramer-art-deco-amsterdam-school-cabinet-with-drawers-1930s-by-piet-kramer-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://chairish.com/product/10985656/amsterdamse-school-side-table-by-piet-kramer-1890s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/seating/michel-de-klerk-michel-de-klerk-garden-chair-circa-1905-720119",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/seating/pierre-cuypers-pierre-cuypers-and-michel-de-klerk-garden-chair-circa-1900-629847",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/tables/tables-basses/table-moderniste-de-l%C3%A9cole-damsterdam-par-hildo-krop-pays-bas-1928/id-f_23513732",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://chairish.com/product/6479929/amsterdam-school-clock-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com didn't let us read the page (418)"
   },
   {
    "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-armchairs-hildo-krop-netherlands-1920s/id-f_41351022",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/es/muebles/m%C3%A1s-muebles-y-coleccionables/bastidores-y-soportes/revisteros-y-soportes/wendingen-n%C3%BAmero-6-portada-de-jaap-gidding-1921/id-f_32144462",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/furniture/more-furniture-collectibles/racks-stands/magazine-racks-stands/wendingen-issue-5-cover-josef-cantre-1920/id-f_20247042",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.catawiki.com/en/l/106742238",
-   "photo": true,
-   "price": false,
-   "sold": false,
-   "why": "catawiki.com didn't let us read the page (403)"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/winkelman-van-der-bijl-amsterdam-school-of-design-metal-cut-out-table-lamp-winkelman-van-der-bijl-824022",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": false,
    "why": "its page states none"
   },
   {
-   "url": "https://www.catawiki.com/en/l/105431995-chandelier-metal-copper-amsterdam-school-lamp",
+   "url": "https://www.chairish.com/product/35137946/art-deco-amsterdam-school-table-lamp-by-amsterdamsche-kunstsmederij-1920s",
    "photo": true,
-   "price": false,
    "sold": false,
-   "why": "catawiki.com didn't let us read the page (403)"
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/tischlampen/amsterdamse-school-table-lamp-in-copper-and-silk/id-f_44852782",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/887647",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/lampe-art-d%C3%A9co-en-verre-teint%C3%A9-de-l%C3%A9cole-damsterdam-pays-bas-ann%C3%A9es-1920/id-f_40102832",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/wisselingh-amsterdam-school-pendant-848204",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.finn.no/445562380",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.marktplaats.nl/v/antiek-en-kunst/antiek-lampen/m2470808712-antieke-amsterdamse-school-hanglamp-met-rood-wit-zwart-glas",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.marktplaats.nl/v/antiek-en-kunst/antiek-lampen/m2471430179-prachtige-vintage-amsterdamse-school-hanglamp",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/rare-winkelman-van-der-bijl-floor-lamp-wrought-iron-opaline-glass-1920s/id-f_43216002",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.selency.nl/p/BQGET14T/pair-of-hand-painted-table-lamps-h-steinpatz-amsterdam-school-1920",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.incollect.com/node/835292",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/670090",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://bloomberry.eu/furniture/lighting/winkelman-amsterdam-school-table-lamp",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.chairish.com/product/31707757/amsterdam-school-standing-lamp-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/35323243/art-deco-amsterdam-school-floor-lamp-from-amsterdamsche-kunstsmederij-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/35529732/amsterdam-school-table-lamp-in-wrought-iron-with-parchment-shade-1930s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/31890603/amsterdam-school-hanging-lamp-in-copper-and-linen-from-johanna-van-eijbergen-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/36660385/amsterdam-school-stained-glass-floor-light-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
   },
   {
    "url": "https://www.marktplaats.nl/v/antiek-en-kunst/antiek-lampen/m2478674173-vintage-amsterdamse-school-wandlamp-lantaarn",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/furniture/lighting/floor-lamps/art-deco-amsterdamse-school-oak-floor-lamp-1920s/id-f_39331642/",
    "photo": true,
-   "price": false,
    "sold": true,
+   "price": false,
+   "confirmed": true,
    "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/34040230/amsterdamse-school-table-lamp-by-h-steinpatz",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com didn't let us read the page (418)"
+  },
+  {
+   "url": "https://www.chairish.com/product/26210533/amsterdamse-school-table-lamp-by-h-steinpatz-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/28532469/naive-amsterdam-school-standing-lamp-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/25658795/art-deco-amsterdamse-school-wood-rocket-shaped-table-lamp-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/28832899/art-deco-amsterdam-school-table-lamp-by-piet-kramer-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/35293901/amsterdam-school-table-lamp-with-carved-foliate-decoration-netherlands-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/piet-kramer-piet-kramer-ceiling-lamp-828480",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.kaderdesign.com/available/p/amsterdamse-school-standing-lamp-by-louis-bogtman",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://romainmorandi.com/en/gallery/louis-bogtman-table-lamp-amsterdam-school/",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://romainmorandi.com/en/gallery/louis-bogtman-table-lamp-3-amsterdam-school/",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://romainmorandi.com/en/gallery/louis-bogtman-table-lamp-amsterdam-school-bois/",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://romainmorandi.com/en/gallery/louis-willem-bogtman-lampadaire-bois-peint-batik-verre-amsterdam/",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/michel-de-klerk-michel-de-klerk-amsterdam-school-sailboat-table-lamp-circa-1925-887247",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-amsterdam-school-art-deco-lantern-model-a23-mahogany-enamelled-glass-897182",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-art-deco-floral-glass-flush-mount-c-1925-897181",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-art-deco-amber-glass-pendant-c-1927-897172",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-monumental-de-nieuwe-honsel-amsterdam-school-ceiling-lamp-circa-1925-887008",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-inverted-cone-pendant-c-1925-896496",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-glass-flush-mount-c-1925-896498",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-geometric-lantern-c-1927-896494",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-geometric-glass-pendant-c-1927-896489",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-geometric-glass-lantern-c-1927-896481",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-floral-glass-pendant-c-1925-896492",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-pendant-lamp-circa-1925-887261",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-pendant-lamp-circa-1925-887409",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-lantern-pendant-with-enamelled-glass-c-1925-895804",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-red-glass-pendant-light-c-1925-895809",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-art-deco-glass-lantern-pendant-c-1925-895805",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-4-arm-amsterdam-school-glass-chandelier-c-1927-895795",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/887649",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/893957",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/893952",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/894023",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/893961",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/894026",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/893443",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-art-deco-pendant-lamp-circa-1925-887268",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-amsterdam-school-table-lamp-circa-1925-887002",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/de-nieuwe-honsel-de-nieuwe-honsel-art-deco-enamelled-glass-pendant-lamp-circa-1929-887654",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/436478",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.chairish.com/product/3891621/antique-amsterdam-school-table-lamp",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.whoppah.com/products/art-deco-model-259-spider-table-by-jindrich-halabala-for-up-zavody-1930s-XZ5ZUDRW88SC",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.whoppah.com/products/vintage-spider-coffee-table-by-jindrich-halabala-czechoslovakia-1930-N3LI5PWUYQFS",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.design-mkt.com/en/305927-vintage-table-model-h-259-by-jindrich-halabala-for-up-zavody-czechoslovakia-1940.html",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.selency.nl/p/3B9A8T41/vintage-h-259-coffee-table-by-jindrich-halabala-for-up-zavody-1950s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
   },
   {
    "url": "https://www.selency.nl/p/SQRY8584/contact",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": false,
    "why": "no photo found on its page"
+  },
+  {
+   "url": "https://www.yestersen.com/en/p/side-table-spider-h-259-brown-wood-by-j-halabala-czechoslovakia-1940s-6897",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.yestersen.com/en/p/coffee-table-h-259-brown-beech-oak-by-j-halabala-up-zavody-czech-republic-1960s-29195",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
   },
   {
    "url": "https://merchantandfound.com/nl/product/1950s-spider-side-table-by-jindrich-halabala",
    "photo": false,
-   "price": true,
    "sold": false,
+   "price": true,
+   "confirmed": false,
    "why": "merchantandfound.com didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.selency.nl/p/H6UXYRVY/contact",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/36691709/spider-side-table-by-jindrich-halabala-1950s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/tables/tables-dappoint/table-dappoint-spider-de-jindrich-halabala/id-f_37946642",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/furniture/tables/side-tables/20th-century-spider-coffee-table-jindrich-halabala/id-f_8933863/",
    "photo": true,
-   "price": false,
    "sold": true,
+   "price": false,
+   "confirmed": true,
    "why": "not looked at yet"
   },
   {
    "url": "https://www.galerie22.cz/en/artdeco-funkcionalismus/3793:pavouk-table",
    "photo": false,
-   "price": true,
    "sold": false,
+   "price": true,
+   "confirmed": false,
    "why": "galerie22.cz didn't let us read the page (401)"
   },
   {
    "url": "https://galerie22.cz/en/new-bauhaus/3689:pavouk-table",
    "photo": false,
-   "price": true,
    "sold": false,
+   "price": true,
+   "confirmed": false,
    "why": "galerie22.cz didn't let us read the page (401)"
+  },
+  {
+   "url": "https://www.selency.nl/p/RXFERDF1/spider-table-by-j-halabala-for-up-zavody-czechoslovakia-1940s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.nl/p/EKCP84QB/iconic-czech-mid-century-side-table-by-jindrich-halabala-spider-sidetable",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/beistelltische/jindrich-halabala-spider-beistelltische/id-f_27097682",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.leboncoin.fr/ad/ameublement/2972242710",
    "photo": false,
-   "price": false,
    "sold": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
+   "price": false,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
   },
   {
    "url": "https://www.leboncoin.fr/ad/ameublement/2992281538",
    "photo": false,
-   "price": false,
    "sold": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
+   "price": false,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/31818027/modernist-spider-table-by-jindrich-halabala-former-czechoslovakia-1940s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/26746363/art-deco-spider-table-in-oak-by-j-halabala-for-up-zavody-1940s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/26745935/czech-art-deco-spider-table-in-oak-attributed-to-j-halabala-for-up-zavody-1940s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/24170955/h-259-spider-coffee-table-by-jindrich-halabala-1940s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/18465240/vintage-h-259-coffee-table-by-jindrich-halabala-for-up-zavody-1950s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.nl/p/8RHGUA51/table-basse-araignee-jindrich-halabala",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.nl/p/AZRAGXVK/coffee-table-spider-jindrich-halabala",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/DB4TC6B7/living-room-table-h259-spider-by-jindrich-halabala-1950",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.nl/p/SR26GAPA/mid-century-coffee-table-spider-designed-by-jindrich-halabala-1950",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/tische/couch-und-cocktailtische/1940-jindrich-halabala-spider-couchtisch-tschechoslowakei/id-f_45973592",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/furniture/tables/side-tables/jindrich-halabala-spider-side-table/id-f_33401342/",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
-   "url": "https://www.morentz.com/products/jindrich-halabala-spider-side-table-1",
+   "url": "https://www.whoppah.com/products/spider-coffee-table-h-259-by-jindrich-halabala-for-up-zavody-mid-century-modern-design-1960s-czechoslovakia",
    "photo": true,
-   "price": false,
    "sold": false,
-   "why": "its page states none"
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com didn't let us read the page (429)"
+  },
+  {
+   "url": "https://www.whoppah.com/products/spider-coffee-table-h259-functionalist-table-by-jindrich-halabala-1930s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.ebay.de/itm/267606312503",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.de didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.ebay.de/itm/166469876792",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.de didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.ebay.de/itm/376123764598",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.de refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/products/jindrich-halabala-coffee-table-1940s-czechoslovak-art-deco-LJED3XICDQ9L",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com didn't let us read the page (429)"
+  },
+  {
+   "url": "https://www.ebay.de/itm/156452944475",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.de didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.selency.nl/p/1AXJ65EE/table-h-259-spider-jindrich-halabala-for-up-zavody",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl didn't let us read the page (a robot check instead of the listing)"
+  },
+  {
+   "url": "https://www.chairish.com/product/26866226/art-deco-spider-table-in-walnut-attributed-to-jindrich-halabala-czechoslovakia-1940s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com didn't let us read the page (418)"
+  },
+  {
+   "url": "https://www.incollect.com/node/834639",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/25632143/mid-century-table-lamp-in-goatskin-and-wrought-iron-1950s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.nl/p/J8V71J86/mid-century-table-lamp-in-goat-leather-and-wrought-iron-1950s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
   },
   {
    "url": "https://incollect.com/listings/furniture/lighting/conrad-fehn-amsterdamse-school-pendant-lamp-by-conrad-fehn-436478",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
-   "url": "https://www.kleinanzeigen.de/s-anzeige/lampampe-ingo-maurer-papierlampe/3078223189-82-6426",
+   "url": "https://www.vinterior.co/lighting/table-lamps/ingo-maurer-lampampe-table-lamp-germany-1980-sku44447569",
    "photo": true,
-   "price": false,
    "sold": false,
-   "why": "its page states none"
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/26072271/lampampe-lamp-by-ingo-maurer-1980s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.deesup.com/en/shop/teli-374-hanglamp-van-achille-castiglioni-jaren-7080-flos-381671",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "deesup.com didn't let us read the page (403)"
   },
   {
    "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/coppia-di-pendenti-teli-347-di-achille-e-piergacomo-castiglioni-per-flos/id-f_39641722",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://side-gallery.com/achille_castiglioni_pendant_lamp_model_teli_1970s",
    "photo": false,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": false,
    "why": "side-gallery.com didn't let us read the page (403)"
   },
   {
    "url": "https://bloomberry.eu/furniture/lighting/teli-pendant-lamp-achille-and-pier-giacomo-castiglioni-kartell",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.incollect.com/node/631944",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-max-sauze/id-f_41395622",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.proantic.com/en/1302144-vintage-lamp-60s-70s-max-sauze-space-age.html",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.proantic.com/en/1079040-aluminum-lamp-by-max-sauze-design-1960-70.html",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/37265190/uranus-table-lamp-by-max-sauze-france-1970s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/6984256/sirius-lamp-by-max-sauze-1970s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/27981114/mid-century-modern-table-lamp-by-max-suaze-1970",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.selency.nl/p/J382B3XE/contact",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/37264899/sirius-table-lamp-by-max-sauze-france-1970s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/pendentif-cassiop%C3%A9e-de-max-sauze/id-f_43991002",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/magnifique-lampe-suspendue-de-l%C3%A8re-spatiale-des-ann%C3%A9es-1960-par-max-sauze-pour-sciolari-fabriqu%C3%A9e-en-italie/id-f_42260432",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/tischlampen/original-vintage-max-sauze-atlas-lampe-hergestellt-in-frankreich/id-f_23849732",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/de/m%C3%B6bel/leuchten/stehlampen/cassiop%C3%A9e-stehleuchte-von-sauze/id-f_33981942",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.ebay.de/itm/135309125448",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.de refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/max-sauze-orion-ceiling-light-brass/id-f_32663772",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/cassiopee-pendant-max-sauze/id-f_41714272",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/it/arredi/illuminazione/lampadari-e-lampade-a-sospensione/lampadario-max-sauze-style-chrome-steel-1970s/id-f_41769112",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lampes-de-bureau/lampe-diabolo-originale-dans-le-style-de-max-sauz%C3%A9-circa-1960/id-f_18406442",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
   },
   {
-   "url": "https://www.barnebys.com/auctions/lot/studio-max-sauze-ligne-sauze-max-sauze-hanging-lamp-space-age-2dU2yZ2-634600637",
+   "url": "https://www.selency.nl/p/535C3WWE/cassiopee-9-tier-pendant-light-max-sauze",
    "photo": true,
-   "price": false,
    "sold": false,
-   "why": "its page states none"
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.nl/p/DU87EZ2H/vintage-design-lamp-uranus-by-max-sauze-1970",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/fr/meubles/luminaires/lustres-et-suspensions/superbe-lampe-%C3%A0-suspension-de-l%C3%A8re-spatiale-des-ann%C3%A9es-1960-par-max-sauze-pour-sciolari-fabriqu%C3%A9-en-italie/id-f_34304142",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/YTPBH6HB/aluminum-suspension-by-max-sauze-around-1970",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk didn't let us read the page (a robot check instead of the listing)"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/5TVGC4C4/vintage-1970-max-sauze-aluminium-suspension-37-cm",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk didn't let us read the page (a robot check instead of the listing)"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/64KY8XJ3/brushed-chrome-metal-wall-light-max-sauze",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk didn't let us read the page (a robot check instead of the listing)"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/XFBCUAGB/french-aluminium-sculptural-pendant-from-the-mid-century-by-max-sauze-1960s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/TEXDDSGZ/orion-model-aluminium-suspension-by-max-sauze-france-circa-1970",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/DTPG4PJY/vintage-suspension-max-sauze-in-brushed-aluminium",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/6E91E3BZ/suspension-max-sauze-years-70",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/QTJS1ZBF/modern-mid-century-chandelier-orion-48-by-french-sculptor-max-sauze",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/Z6JZQDSJ/vintage-pendant-lamp-mars-max-sauze",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/BJE58W54/orion-model-suspension-by-max-sauze-reissue-of-2017",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/ZJQZXQHK/suspension-max-sauze-1",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/31FWHAVJ/rare-desk-lamp-uranus-max-sauze-vintage-design-1970",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/FRSJQGPS/ceiling-light-max-sauze",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/YR3K5EJ4/auriga-suspension",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/RC4FQSUF/max-sauze-aluminum-suspension-from-the-70s-space-age",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/B8ZE6A14/max-sauze-1970-s-vintage-retro-design-lamp",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/ATPW6HWX/max-sauze-pendant-light",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
+  },
+  {
+   "url": "https://www.selency.co.uk/p/4F5T524G/max-sauze-big-uranus-champagne-spage-age-flos-starck",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.co.uk refuses automatic visits"
   },
   {
    "url": "https://www.whoppah.com/products/vintage-suspension-by-max-sauze-1970s-OSDRCLJ28YM1",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": false,
    "why": "whoppah.com didn't let us read the page (429)"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3321905126",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3335359984",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3305858119",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3328381738",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3306282857",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3303246396",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3313278805",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3319220919",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3328233043",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3291693715",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3322167433",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3300766980",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3335780880",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3275374763",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3281761051",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3278139898",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3099401771",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3176539381",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3329266380",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2963637068",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3201982159",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
   },
   {
    "url": "https://www.leboncoin.fr/ad/decoration/2900795335",
    "photo": true,
-   "price": false,
    "sold": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
+   "price": false,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
   },
   {
-   "url": "https://catawiki.com/en/l/89302065-artemide-carlo-forcolini-desk-lamp-nestor-metal-plastic-nestor-lamp",
+   "url": "https://www.leboncoin.fr/ad/decoration/2904173132",
    "photo": true,
-   "price": false,
    "sold": false,
-   "why": "catawiki.com didn't let us read the page (403)"
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3269730426",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3104067601",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3100115229",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3088491004",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2789326858",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3272697321",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3261679768",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3243324742",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3237743086",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3223623066",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3185147913",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3211017296",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3101822821",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3202352053",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3192137058",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3196069481",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3186103568",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3175013367",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3172180391",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3139882335",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3131241100",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3128655393",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3019082436",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/31477930/vintage-nestore-tabel-lamp-from-artemide-1990s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
   },
   {
    "url": "https://www.pamono.com/xxl-nestore-terra-floor-lamp-by-carlo-forcolini-for-artemide-1980s",
    "photo": true,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": false,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.ebay.de/itm/145834785478",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.selency.nl/p/4QAWCYCZ/nestore-desk-lamp-or-floor-lamp-by-carlo-forcolini-for-artemide-1990s-h-max-127cm",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/28073122/nestore-desk-lamp-by-carlo-forcolini-for-artemide-1990s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://chairish.com/product/8928628/vintage-postmodern-italian-nestore-table-lamp-by-carlo-forcolini-for-artemide-1980s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.chairish.com/product/15497115/desk-lamp-by-carlo-forcolinis-for-artemide-1991",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "chairish.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.ebay.it/itm/187784004914",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.ebay.it/itm/304952637119",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.ebay.it/itm/325828465318",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.ebay.it/itm/127825934530",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2452611690-artemide-nestore-balanslamp-tavola-terra-en-terra-xl",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2446989201-artemide-nestore-lettura-zwart-design-dimbare-lamp",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2474230461-artemide-design-vloerlamp-nestore-terra",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2458547242-artemide-nestore-xxl",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-vloerlampen/m2466188582-artemide-nestore-terra-design-vloerlamp-dimmer",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://ikones-interior.com/products/vintage-nestore-lettura-floor-lamp-by-carlo-forcolini-for-artemide-1988",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.chairish.com/product/25647097/nestore-lettura-floor-lamp-by-carlo-forcolini-for-artemide-1988",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
+  },
+  {
+   "url": "https://www.selency.nl/p/CEEFKQ6W/lampe-sur-pied-xxl-nestore-terra-artemide",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://www.ebay.de/itm/395013317024",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.de refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/products/nestore-terra-xxl-floor-lamp-by-carlo-forcolini-for-artemide-S9BIW8LOI9L8",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.deesup.com/en/shop/nestore-table-lamp-by-carlo-forcolini-artemide-323150",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "deesup.com didn't let us read the page (403)"
   },
   {
    "url": "https://drouot.com/en/l/26111193-pablo-ruiz-picasso-malaga-1881",
    "photo": false,
-   "price": false,
    "sold": false,
+   "price": false,
+   "confirmed": false,
    "why": "drouot.com didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.fl-antiques.com/en/product-page/rare-reproduction-lithographie-pablo-picasso",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "not looked at yet"
   }
  ]
 }
