@@ -6,6 +6,8 @@
 "name": "Frozen Fountain",
 "town": "Amsterdam",
 "website": "https://frozenfountain.com",
+"country": "Netherlands",
+"zone": "Amsterdam",
 "status": "ok",
 "last_ok": "2026-12-28",
 "note": null
@@ -15,6 +17,8 @@
 "name": "The Oblist",
 "town": "Online",
 "website": "https://oblist.com",
+"country": "Online",
+"zone": "Online",
 "status": "ok",
 "last_ok": "2026-12-28",
 "note": null
@@ -24,6 +28,8 @@
 "name": "Béton Brut",
 "town": "London",
 "website": "https://betonbrut.co.uk",
+"country": "United Kingdom",
+"zone": "Further",
 "status": "ok",
 "last_ok": "2026-12-28",
 "note": null
@@ -33,17 +39,10 @@
 "name": "8 Holland Street",
 "town": "London",
 "website": "https://8hollandstreet.com",
+"country": "United Kingdom",
+"zone": "Further",
 "status": "ok",
 "last_ok": "2026-12-28",
-"note": null
-},
-{
-"id": "spazio-leone-london",
-"name": "Spazio Leone",
-"town": "London",
-"website": "https://www.spazioleone.com",
-"status": "ok",
-"last_ok": "2026-12-27",
 "note": null
 }
 ],
@@ -1575,22 +1574,6 @@
 "versions": 1
 },
 {
-"id": "oblist:16820353204614",
-"shop": "oblist",
-"title": "1st Edition Atollo Table Lamp by Vico Magistretti for Oluce Italy 1970s",
-"brand": "Redesignable",
-"url": "https://oblist.com/products/1st-edition-atollo-table-lamp-by-vico-magistretti-for-oluce-italy-1970s",
-"image": "https://cdn.shopify.com/s/files/1/0671/5290/4457/files/wgtqhlzjxhwvo26lsxtc.jpg?v=1797336479&width=700",
-"price": 2450.0,
-"from": false,
-"type": "Lighting",
-"vintage": true,
-"listed": "2026-12-15T12:40:43+00:00",
-"relisted": false,
-"available": true,
-"versions": 1
-},
-{
 "id": "oblist:16820353139078",
 "shop": "oblist",
 "title": "Art Deco Lamp, 1940",
@@ -1607,22 +1590,6 @@
 "versions": 1
 },
 {
-"id": "oblist:16820352909702",
-"shop": "oblist",
-"title": "1st Edition LC6 Steel and Wood Dining Table by Le Corbusier et al. for Cassina 1970s",
-"brand": "Redesignable",
-"url": "https://oblist.com/products/1st-edition-lc6-steel-and-wood-dining-table-by-le-corbusier-et-al-for-cassina-1970s",
-"image": "https://cdn.shopify.com/s/files/1/0671/5290/4457/files/sm1hodu52vipfeqgwg3a.jpg?v=1797336376&width=700",
-"price": 3950.0,
-"from": false,
-"type": "Tables & desks",
-"vintage": true,
-"listed": "2026-12-15T12:40:41+00:00",
-"relisted": false,
-"available": true,
-"versions": 1
-},
-{
 "id": "oblist:16820352876934",
 "shop": "oblist",
 "title": "'Pomegranate seed' Painting",
@@ -1634,22 +1601,6 @@
 "type": "Decor & art",
 "vintage": false,
 "listed": "2026-12-15T12:40:39+00:00",
-"relisted": false,
-"available": true,
-"versions": 1
-},
-{
-"id": "oblist:16820352614790",
-"shop": "oblist",
-"title": "Kyoto Style Coffee Table in Oak Wood by Dubois & Dubois Belgium",
-"brand": "Redesignable",
-"url": "https://oblist.com/products/kyoto-style-coffee-table-oak-wood-by-dubois-dubois-belgium",
-"image": "https://cdn.shopify.com/s/files/1/0671/5290/4457/files/kgz5dy0etzhjbmgjm0ck.jpg?v=1797336193&width=700",
-"price": 1950.0,
-"from": false,
-"type": "Tables & desks",
-"vintage": true,
-"listed": "2026-12-15T12:40:38+00:00",
 "relisted": false,
 "available": true,
 "versions": 1
@@ -9852,22 +9803,6 @@
 "type": "Tableware",
 "vintage": true,
 "listed": "2026-11-30T09:37:01+00:00",
-"relisted": false,
-"available": true,
-"versions": 1
-},
-{
-"id": "frozen-fountain:16731150778717",
-"shop": "frozen-fountain",
-"title": "Miniature Mini Chair 03 | Incense",
-"brand": "Leo Koda",
-"url": "https://frozenfountain.com/products/miniature-mini-chair-03-incense",
-"image": "https://cdn.shopify.com/s/files/1/0273/8447/9837/files/Miniatureminichair03.png?v=1795873516&width=700",
-"price": 32.0,
-"from": false,
-"type": "Seating",
-"vintage": false,
-"listed": "2026-11-28T13:46:43+00:00",
 "relisted": false,
 "available": true,
 "versions": 1
