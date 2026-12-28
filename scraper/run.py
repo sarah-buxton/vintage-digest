@@ -5,9 +5,11 @@ Usage:
   python scraper/run.py --date 2026-11-23 --fixtures tests/fixtures   # offline test
 """
 import argparse
+import collections
 import datetime as dt
 import json
 import pathlib
+import random
 import re
 import sys
 import time
@@ -26,6 +28,9 @@ OUT_FILE = ROOT / "docs" / "data.json"
 FULL_STOCK_READERS = {"shopify", "woo", "wp_posts", "lightspeed"}
 DETAIL_CAP_FIRST_RUN = 40    # product pages fetched per shop on its first run (missing photos fill in on later runs)
 DETAIL_CAP = 150             # ... and on later runs (new pieces, plus known ones still missing a photo)
+PRICE_CAP = 300             # product pages opened per shop and run to look for a missing price
+PRICE_RECHECK_DAYS = 14     # a page that stated no price is looked at again after this
+SOLD_RULES = 2              # raise when sold-detection improves: the shop's old sold stock is then dropped quietly
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
 
@@ -48,10 +53,15 @@ TYPES = [  # checked in this order; first match wins
 OUT_OF_STOCK = re.compile(r"\s*\b(out of stock|sold out|uitverkocht|niet op voorraad)\b\s*", re.I)
 
 
-def bigger_image(url):
-    """Ask the shop's image server for a larger photo where its address allows it."""
-    if not url:
+def bigger_image(url, rule=None):
+    """Ask the shop's image server for a larger photo where its address allows it.
+    rule: how to address this shop's photos, set by check.py when the normal way fails."""
+    if not url or rule == "as_is":
         return url
+    if rule == "no_size":
+        return url.split("?")[0]
+    if rule == "wp_copy":  # the copy on WordPress's own image server, which these shops' pages share
+        return "https://i0.wp.com/" + re.sub(r"^https?://", "", url.split("?")[0]) + "?w=700&ssl=1"
     if "wixstatic.com" in url:  # Wix: small, deliberately blurred thumbnails
         return re.sub(r"/v1/fill/[^/]+/", "/v1/fill/w_600,h_750,al_c,q_85,enc_auto/", url)
     if "/wp-content/uploads/" in url:  # WordPress: drop the -300x300 thumbnail suffix
@@ -163,7 +173,7 @@ def run(today, fetch, only=None):
             traceback.print_exc()
             continue
 
-        # Fetch product pages only for items we have not seen before.
+        # Fetch product pages for items we have not seen before, then for known ones still without a price.
         cap = reader.get("detail_cap") or (DETAIL_CAP_FIRST_RUN if first_run else DETAIL_CAP)
         fetched = 0
         for it in found:
@@ -186,7 +196,42 @@ def run(today, fetch, only=None):
                 it.update(read_detail(it["url"], fetch))
             except Exception as e:
                 print(f"[{sid}] detail failed {it['url']}: {e}")
+            it["_read"] = True
             fetched += 1
+
+        # Readers that build their list from listing pages never see a price there: open the page for it.
+        if reader["type"] == "html":
+            if sstate.get("sold_rules") != SOLD_RULES:
+                # Older versions could read a delivery cost as the price: one amount on many pieces. Read those again.
+                mine = [v for v in items.values() if v["shop"] == sid and v["status"] == "live" and v.get("price")]
+                count = collections.Counter(v["price"] for v in mine)
+                for v in mine:
+                    if count[v["price"]] >= max(5, 0.08 * len(mine)):
+                        v.update(price=None, price_checked=None, price_history=[[today, None]])
+
+            def due(it):
+                known = items.get(f"{sid}:{it['key']}") or {}
+                if known.get("sold_page"):
+                    return False
+                last = known.get("price_checked")
+                return not (it.get("price") or known.get("price") or it.get("_read")) and it.get("available", True) \
+                    and (not last or (dt.date.fromisoformat(today) - dt.date.fromisoformat(last)).days >= PRICE_RECHECK_DAYS)
+            queue_price = [it for it in found if due(it)]
+            random.Random(today).shuffle(queue_price)
+            for it in queue_price[:PRICE_CAP]:
+                try:
+                    page = read_detail(it["url"], fetch)
+                except Exception as e:
+                    print(f"[{sid}] price page failed {it['url']}: {e}")
+                    if http_status(e) == 429 or isinstance(e, Unreachable):
+                        break
+                    continue
+                it["_read"] = True
+                it.update({k: v for k, v in page.items() if k in ("price", "price_note", "available") or not it.get(k)})
+                fetched += 1
+            if queue_price:
+                got = sum(1 for it in queue_price if it.get("price") or it.get("price_note"))
+                print(f"[{sid}] {len(queue_price)} pieces without a price: {got} found on their pages")
 
         for it in found:
             if it.get("title"):
@@ -200,6 +245,7 @@ def run(today, fetch, only=None):
                     it["title"] = OUT_OF_STOCK.sub("", it["title"]).strip(" -|·")
         found = [it for it in found if not EXCLUDE.search(f"{it.get('title', '')} {it.get('category', '')}")]
         live_ids = set()
+        new_rules = sstate.get("sold_rules") != SOLD_RULES
         for it in found:
             iid = f"{sid}:{it['key']}"
             prev = items.get(iid)
@@ -212,14 +258,23 @@ def run(today, fetch, only=None):
                     "type": classify(it.get("category"), it.get("title"), it.get("url")),
                     "first_seen": today, "last_seen": today, "status": "live",
                     "baseline": first_run, "price_history": [[today, it.get("price")]],
+                    "price_checked": today if it.get("_read") else None,
                 }
                 live_ids.add(iid)
                 continue
             if not it.get("available", True):
                 if prev["status"] == "live":
-                    prev.update(status="sold", sold_on=today)
+                    prev["sold_page"] = bool(it.get("_read"))  # its own page says so; the listing page may not
+                    # From the shop's archive, sold before we ever saw it: not news, just drop it.
+                    archive = not prev.get("price") and prev.get("baseline") and (new_rules or not prev.get("price_checked"))
+                    prev.update(status="gone") if archive else prev.update(status="sold", sold_on=today)
+                continue
+            if prev.get("sold_page") and not it.get("_read"):
+                prev["last_seen"] = today
                 continue
             live_ids.add(iid)
+            if it.get("_read"):
+                prev["price_checked"] = today
             if prev["status"] != "live":  # came back
                 prev["status"] = "live"
                 prev.pop("sold_on", None)
@@ -229,11 +284,11 @@ def run(today, fetch, only=None):
             prev.update(last_seen=today, url=it["url"],
                         title=prev["title"] if keep_title else (it.get("title") or prev["title"]),
                         image=it.get("image") or prev.get("image"),
-                        price=it.get("price") or prev.get("price"),
+                        price=it.get("price") or (None if it.get("_read") else prev.get("price")),
                         price_note=it.get("price_note") or prev.get("price_note"))
 
         # Items that have disappeared.
-        last_count = sstate.get("last_count") or 0
+        last_count = 0 if new_rules else sstate.get("last_count") or 0
         looks_broken = last_count and len(live_ids) < 0.6 * last_count
         warning = None
         if looks_broken:
@@ -246,7 +301,7 @@ def run(today, fetch, only=None):
             else:
                 prev.update(status="gone")  # only partial listing: can't tell sold from moved
 
-        sstate.update(baseline_done=True, status="ok", error=None, warning=warning,
+        sstate.update(sold_rules=SOLD_RULES, baseline_done=True, status="ok", error=None, warning=warning,
                       unreachable=False, last_ok=today, last_run=today, last_count=len(live_ids))
         print(f"[{sid}] {len(live_ids)} live, detail pages fetched: {fetched}")
 
@@ -276,14 +331,18 @@ def write_page_data(shops, state, today):
             "unreachable": st.get("unreachable", False), "last_ok": st.get("last_ok") or last_read.get(s["id"]),
             "count": st.get("last_count"), "note": s.get("note"), "design_icons": bool(s.get("design_icons")),
         })
+    reader_of = {s["id"]: (state["shops"].get(s["id"], {}).get("detected") or s.get("reader") or {}).get("type") for s in shops}
     out_items = []
     for iid, it in state["items"].items():
         if it["status"] == "gone":
             continue
+        rule = state["shops"].get(it["shop"], {}).get("image_rule")
+        image = it.get("image_fix") if it.get("image_fix_for") == it.get("image") and it.get("image_fix") else bigger_image(it.get("image"), rule)
         hist = [p for _, p in it.get("price_history", []) if p]
         out_items.append({
-            "id": iid, "shop": it["shop"], "title": it["title"], "url": it["url"], "image": bigger_image(it.get("image")), "thumb": it.get("image") if bigger_image(it.get("image")) != it.get("image") else None,
+            "id": iid, "shop": it["shop"], "title": it["title"], "url": it["url"], "image": image, "thumb": it.get("image") if image != it.get("image") and rule is None else None,
             "price": it.get("price"), "price_note": it.get("price_note"), "type": it["type"], "first_seen": it["first_seen"],
+            "price_read": bool(it.get("price") or it.get("price_note") or it.get("price_checked") or reader_of.get(it["shop"]) != "html"),
             "baseline": it.get("baseline", False), "status": it["status"], "sold_on": it.get("sold_on"),
             "was": max(hist) if len(hist) > 1 and it.get("price") and max(hist) > it["price"] else None,
             "price_changed": it["price_history"][-1][0] if len(it.get("price_history", [])) > 1 else None,

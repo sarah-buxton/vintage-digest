@@ -21,22 +21,52 @@ def http_status(e):
     return getattr(getattr(e, "response", None), "status_code", None)
 
 
-def parse_price_text(text):
-    """Euro amount -> float. Handles '€ 1.250,00', '€1,250.00', '€ 2.500,-', '€ 950'."""
-    if not text:
-        return None
-    m = PRICE_RE.search(text)
-    if not m:
-        return None
-    raw = re.sub(r"\s", "", m.group(1)).rstrip(".,")
+AMOUNT = r"(\d{1,3}(?:[.,\s]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)"
+AFTER_RE = re.compile(AMOUNT + r"\s*(?:[,.]?\s?[-–])?\s*(?:€|euros?\b)", re.I)                          # 5500,- euro
+LABEL_RE = re.compile(r"\b(?:price|prijs)(?:\s*/\s*price)?\s*[:|]?\s*(?:€|EUR)?\s*" + AMOUNT, re.I)  # Prijs: 2.400,-
+ON_REQUEST = re.compile(r"(price|prijs|prix)\W{0,3}(enquire|on request|op aanvraag|sur demande|p\.?o\.?a)|"
+                        r"\bon request\b|op aanvraag|request price|login to view price", re.I)
+DELIVERY = re.compile(r"deliver|shipping|verzend|bezorg|postnl|\bdhl\b|levering|transport", re.I)
+RELATED = re.compile(r"related (products|projects|posts|items)|gerelateerde|vergelijkbare|you may also|"
+                     r"recently viewed|misschien vind je|andere producten", re.I)
+
+
+def _amount(raw):
+    raw = re.sub(r"\s", "", raw).rstrip(".,")
     dec = re.search(r"[.,](\d{1,2})$", raw)  # 1 or 2 digits after the last separator = cents
-    whole = raw[:dec.start()] if dec else raw
-    whole = re.sub(r"[.,]", "", whole)
+    whole = re.sub(r"[.,]", "", raw[:dec.start()] if dec else raw)
     try:
         value = float(whole + ("." + dec.group(1) if dec else ""))
     except ValueError:
         return None
     return value if value > 0 else None
+
+
+def parse_price_text(text):
+    """Euro amount -> float. Handles '€ 1.250,00', '€1,250.00', '€ 2.500,-', '5500,- euro', 'Prijs: 850'.
+    An amount that follows delivery wording is a shipping cost, never a price."""
+    hits = [(m.start(), m) for rx in (LABEL_RE, PRICE_RE, AFTER_RE) for m in rx.finditer(text or "")]
+    for start, m in sorted(hits, key=lambda h: h[0]):
+        value = _amount(m.group(1))
+        if not value:
+            continue
+        if DELIVERY.search(text[max(0, start - 60):start]):
+            return None
+        return value
+    return None
+
+
+SOLD_PAGE = re.compile(r"\b(price|prijs)\s*:?\s*(sold|verkocht)\b|this item is sold|"
+                       r"\bsold\s*/\s*verkocht\b|\bverkocht\s*/\s*sold\b|\b0[.,]00\s+sold\b", re.I)
+SOLD_GROUP = re.compile(r"\b(sold|verkocht|archief|archive)\b", re.I)
+
+
+def page_says_sold(text, whole=True):
+    """A sold notice at the very start or an unmistakable sentence. whole=True: the text holds
+    this piece only (a product feed), so a notice at the very end or a SOLD OUT counts too."""
+    text = re.sub(r"[\u200b-\u200f]", "", text or "").strip()
+    return bool(SOLD_PAGE.search(text) or re.match(r"\W*(sold|verkocht)\b(?! (as|per|individually|separately))", text, re.I)
+                or (whole and (re.search(r"\b(sold|verkocht)( out)?\W*$", text, re.I) or "SOLD OUT" in text)))
 
 
 def _sold_text(text):
@@ -81,6 +111,10 @@ def read_shopify(shop, fetch):
     return items
 
 
+def _written_price(text):
+    return None if ON_REQUEST.search(text) else parse_price_text(text)
+
+
 # ---------------------------------------------------------------- WooCommerce
 def read_woo(shop, fetch):
     base = shop["reader"]["base"].rstrip("/")
@@ -95,6 +129,13 @@ def read_woo(shop, fetch):
             if prices.get("price") not in (None, "", "0"):
                 price = int(prices["price"]) / (10 ** int(prices.get("currency_minor_unit", 2)))
             images = p.get("images") or []
+            groups = " ".join(c.get("name", "") for c in p.get("categories") or [])
+            about = [BeautifulSoup(p.get(k) or "", "html.parser").get_text(" ", strip=True)
+                     for k in ("short_description", "description")]
+            if not price:  # some shops write the price in the description
+                price = next((v for v in map(_written_price, about) if v), None)
+            sold = SOLD_GROUP.search(groups) or SOLD_GROUP.search(urlparse(p.get("permalink") or "").path.rsplit("/", 2)[0]) \
+                or (not price and any(map(page_says_sold, about)))  # a sold archive kept in the shop
             items.append({
                 "key": str(p["id"]),
                 "title": BeautifulSoup(p.get("name", ""), "html.parser").get_text().strip(),
@@ -102,7 +143,7 @@ def read_woo(shop, fetch):
                 "image": (images[0].get("thumbnail") or images[0].get("src")) if images else None,
                 "price": price if price else None,
                 "category": " ".join(c.get("name", "") for c in p.get("categories") or []),
-                "available": bool(p.get("is_in_stock", True)),
+                "available": bool(p.get("is_in_stock", True)) and not sold,
             })
         if len(products) < 100:
             break
@@ -136,7 +177,7 @@ def read_wp_posts(shop, fetch):
                 "image": media.get("source_url"),
                 "price": parse_price_text(content_text),
                 "category": " ".join(terms),
-                "available": not _sold_text(title + " " + " ".join(terms)),
+                "available": not (_sold_text(title + " " + " ".join(terms)) or page_says_sold(content_text)),
                 "source_date": p.get("date"),
             })
         if len(posts) < 100:
@@ -388,6 +429,20 @@ def _image_url(img):
     return img if isinstance(img, str) and img else None
 
 
+def _piece_text(soup, h1):
+    """The page's text about this piece only: from its heading up to 'Related products'."""
+    main = soup.find("main") or soup.body or soup
+    for tag in main(["script", "style", "noscript", "nav", "header", "footer"]):
+        if h1 is None or h1 not in tag.descendants:
+            tag.extract()
+    text = main.get_text(" ", strip=True)
+    head = h1.get_text(" ", strip=True) if h1 else ""
+    if head and head in text:
+        text = text[text.index(head) + len(head):]
+    cut = RELATED.search(text)
+    return text[:cut.start()] if cut else text
+
+
 def read_detail(url, fetch):
     """Fill title, image, price and sold status from a product page."""
     soup = BeautifulSoup(fetch(url), "html.parser")
@@ -402,12 +457,12 @@ def read_detail(url, fetch):
                 out["title"] = node.get("name")
                 img = node.get("image")
                 out["image"] = _image_url(img)
-                offers = node.get("offers") or {}
+                offers = node.get("offers") or node.get("Offers") or {}  # Wix writes "Offers"
                 offers = offers[0] if isinstance(offers, list) and offers else offers
                 if isinstance(offers, dict):
                     if offers.get("price") not in (None, "", "0", 0):
                         try:
-                            out["price"] = float(str(offers["price"]).replace(",", "."))
+                            out["price"] = float(str(offers["price"]).replace(",", ".")) or None
                         except ValueError:
                             pass
                     if "OutOfStock" in str(offers.get("availability", "")) or "SoldOut" in str(offers.get("availability", "")):
@@ -432,14 +487,19 @@ def read_detail(url, fetch):
         amount = meta("product:price:amount")
         if amount:
             try:
-                out["price"] = float(amount.replace(",", "."))
+                out["price"] = float(amount.replace(",", ".")) or None
             except ValueError:
                 pass
+    body = _piece_text(soup, h1)
     if not out.get("price"):
-        main = soup.find("main") or soup.body or soup
-        out["price"] = parse_price_text(main.get_text(" "))
+        asked = ON_REQUEST.search(body)
+        out["price"] = parse_price_text(body[:asked.start()] if asked else body)
+        band = re.search(r"price category:?\s*([\d.,]+)\s*[-–]\s*([\d.,]+)[^€\n]{0,12}eur", body[:600], re.I)
+        if band and not out["price"]:  # H Gallery gives a price range instead of a price
+            out["price_note"] = f"€ {band.group(1).rstrip('.,')} to {band.group(2).rstrip('.,')}"
     if "available" not in out:
-        out["available"] = not _sold_text((h1.get_text() if h1 else "") + " " + (out.get("title") or ""))
+        out["available"] = not (_sold_text((h1.get_text() if h1 else "") + " " + (out.get("title") or ""))
+                                or (not out.get("price") and page_says_sold(body[:3000], whole=False)))
     return {k: v for k, v in out.items() if v not in (None, "")}
 
 
