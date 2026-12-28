@@ -168,7 +168,8 @@
 "last_run": "2026-12-28",
 "last_count": 57,
 "unreachable": false,
-"last_ok": "2026-12-28"
+"last_ok": "2026-12-28",
+"image_rule": "wp_copy"
 },
 "vintage-asylum-haarlem": {
 "baseline_done": true,
@@ -189,7 +190,7 @@
 "last_count": 411,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 2
+"sold_rules": 3
 },
 "de-vreugde-design-wilnis": {
 "baseline_done": true,
@@ -298,7 +299,7 @@
 "last_count": 156,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 2
+"sold_rules": 3
 },
 "the-great-apple-appeltern": {
 "baseline_done": true,
@@ -352,7 +353,7 @@
 "last_count": 80,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 2
+"sold_rules": 3
 },
 "jean-michel-store-venlo": {
 "baseline_done": true,
@@ -715,7 +716,7 @@
 "last_count": 108,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 2
+"sold_rules": 3
 },
 "tussen-cor-kitsch-maassluis": {
 "baseline_done": true,
@@ -1223,7 +1224,7 @@
 "last_count": 126,
 "unreachable": false,
 "last_ok": "2026-12-28",
-"sold_rules": 2
+"sold_rules": 3
 },
 "retrospect-echt": {
 "baseline_done": true,
@@ -1541,9 +1542,10 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-28",
-"last_count": 133,
+"last_count": 96,
 "unreachable": false,
-"last_ok": "2026-12-28"
+"last_ok": "2026-12-28",
+"sold_rules": 3
 },
 "vintage-galerie": {
 "baseline_done": false,
@@ -1649,9 +1651,10 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-28",
-"last_count": 439,
+"last_count": 236,
 "unreachable": false,
-"last_ok": "2026-12-28"
+"last_ok": "2026-12-28",
+"sold_rules": 3
 },
 "hit-run-den-haag": {
 "baseline_done": false,
@@ -1776,7 +1779,8 @@
 "last_run": "2026-12-28",
 "last_count": 80,
 "unreachable": false,
-"last_ok": "2026-12-28"
+"last_ok": "2026-12-28",
+"image_rule": "wp_copy"
 },
 "objekt-asperen": {
 "baseline_done": true,
@@ -213916,7 +213920,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -213924,7 +213928,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:11370": {
 "shop": "modern-living-antwerp",
@@ -213954,7 +213959,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -213962,7 +213967,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:11343": {
 "shop": "modern-living-antwerp",
@@ -214049,7 +214055,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214057,7 +214063,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:11246": {
 "shop": "modern-living-antwerp",
@@ -214144,7 +214151,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214152,7 +214159,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:11161": {
 "shop": "modern-living-antwerp",
@@ -214163,7 +214171,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214171,7 +214179,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:11148": {
 "shop": "modern-living-antwerp",
@@ -214334,7 +214343,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214342,7 +214351,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10969": {
 "shop": "modern-living-antwerp",
@@ -214372,7 +214382,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214380,7 +214390,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10940": {
 "shop": "modern-living-antwerp",
@@ -214410,7 +214421,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214418,7 +214429,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10896": {
 "shop": "modern-living-antwerp",
@@ -214429,7 +214441,7 @@ null
 "type": "Storage",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214437,7 +214449,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10882": {
 "shop": "modern-living-antwerp",
@@ -214467,7 +214480,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214475,7 +214488,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10851": {
 "shop": "modern-living-antwerp",
@@ -214543,7 +214557,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214551,7 +214565,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10787": {
 "shop": "modern-living-antwerp",
@@ -214562,7 +214577,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214570,7 +214585,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10773": {
 "shop": "modern-living-antwerp",
@@ -214581,7 +214597,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214589,7 +214605,8 @@ null
 1800.0
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10756": {
 "shop": "modern-living-antwerp",
@@ -214619,7 +214636,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214627,7 +214644,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10734": {
 "shop": "modern-living-antwerp",
@@ -214657,7 +214675,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214665,7 +214683,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10700": {
 "shop": "modern-living-antwerp",
@@ -214695,7 +214714,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214703,7 +214722,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10663": {
 "shop": "modern-living-antwerp",
@@ -214752,7 +214772,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214760,7 +214780,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10622": {
 "shop": "modern-living-antwerp",
@@ -214771,7 +214792,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214779,7 +214800,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10610": {
 "shop": "modern-living-antwerp",
@@ -214790,7 +214812,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214798,7 +214820,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10584": {
 "shop": "modern-living-antwerp",
@@ -214866,7 +214889,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214874,7 +214897,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10531": {
 "shop": "modern-living-antwerp",
@@ -214885,7 +214909,7 @@ null
 "type": "Storage",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214893,7 +214917,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10520": {
 "shop": "modern-living-antwerp",
@@ -214904,7 +214929,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214912,7 +214937,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10508": {
 "shop": "modern-living-antwerp",
@@ -214961,7 +214987,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -214969,7 +214995,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10477": {
 "shop": "modern-living-antwerp",
@@ -214999,7 +215026,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215007,7 +215034,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10448": {
 "shop": "modern-living-antwerp",
@@ -215018,7 +215046,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215026,7 +215054,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10435": {
 "shop": "modern-living-antwerp",
@@ -215094,7 +215123,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215102,7 +215131,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10379": {
 "shop": "modern-living-antwerp",
@@ -215113,7 +215143,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215121,7 +215151,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10369": {
 "shop": "modern-living-antwerp",
@@ -215170,7 +215201,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215178,7 +215209,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10341": {
 "shop": "modern-living-antwerp",
@@ -215227,7 +215259,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215235,7 +215267,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10303": {
 "shop": "modern-living-antwerp",
@@ -215322,7 +215355,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215330,7 +215363,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10093": {
 "shop": "modern-living-antwerp",
@@ -215360,7 +215394,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215368,7 +215402,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10035": {
 "shop": "modern-living-antwerp",
@@ -215398,7 +215433,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215406,7 +215441,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:10000": {
 "shop": "modern-living-antwerp",
@@ -215425,7 +215461,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "modern-living-antwerp:9991": {
 "shop": "modern-living-antwerp",
@@ -215455,7 +215492,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215463,7 +215500,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:9787": {
 "shop": "modern-living-antwerp",
@@ -215531,7 +215569,7 @@ null
 "type": "Storage",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215539,7 +215577,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:9664": {
 "shop": "modern-living-antwerp",
@@ -215550,7 +215589,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215558,7 +215597,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:9652": {
 "shop": "modern-living-antwerp",
@@ -215588,7 +215628,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215596,7 +215636,8 @@ null
 1600.0
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:9415": {
 "shop": "modern-living-antwerp",
@@ -215911,7 +215952,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -215919,7 +215960,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_page": false
 },
 "modern-living-antwerp:8040": {
 "shop": "modern-living-antwerp",
@@ -219104,7 +219146,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219112,7 +219154,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736725770": {
 "shop": "patina-berlin-berlin",
@@ -219123,7 +219166,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219131,7 +219174,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736791306": {
 "shop": "patina-berlin-berlin",
@@ -219142,7 +219186,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219150,7 +219194,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736758538": {
 "shop": "patina-berlin-berlin",
@@ -219161,7 +219206,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219169,7 +219214,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736824074": {
 "shop": "patina-berlin-berlin",
@@ -219180,7 +219226,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219188,7 +219234,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736889610": {
 "shop": "patina-berlin-berlin",
@@ -219199,7 +219246,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219207,7 +219254,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736856842": {
 "shop": "patina-berlin-berlin",
@@ -219218,7 +219266,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219226,7 +219274,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736922378": {
 "shop": "patina-berlin-berlin",
@@ -219237,7 +219286,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219245,7 +219294,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736987914": {
 "shop": "patina-berlin-berlin",
@@ -219256,7 +219306,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219264,7 +219314,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736955146": {
 "shop": "patina-berlin-berlin",
@@ -219275,7 +219326,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219283,7 +219334,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737053450": {
 "shop": "patina-berlin-berlin",
@@ -219294,7 +219346,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219302,7 +219354,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737118986": {
 "shop": "patina-berlin-berlin",
@@ -219313,7 +219366,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219321,7 +219374,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737086218": {
 "shop": "patina-berlin-berlin",
@@ -219332,7 +219386,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219340,7 +219394,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737184522": {
 "shop": "patina-berlin-berlin",
@@ -219351,7 +219406,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219359,7 +219414,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737217290": {
 "shop": "patina-berlin-berlin",
@@ -219370,7 +219426,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219378,7 +219434,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737282826": {
 "shop": "patina-berlin-berlin",
@@ -219389,7 +219446,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219397,7 +219454,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737250058": {
 "shop": "patina-berlin-berlin",
@@ -219408,7 +219466,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219416,7 +219474,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737348362": {
 "shop": "patina-berlin-berlin",
@@ -219427,7 +219486,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219435,7 +219494,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737446666": {
 "shop": "patina-berlin-berlin",
@@ -219446,7 +219506,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219454,7 +219514,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737413898": {
 "shop": "patina-berlin-berlin",
@@ -219465,7 +219526,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219473,7 +219534,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737512202": {
 "shop": "patina-berlin-berlin",
@@ -219484,7 +219546,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219492,7 +219554,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737479434": {
 "shop": "patina-berlin-berlin",
@@ -219503,7 +219566,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219511,7 +219574,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737544970": {
 "shop": "patina-berlin-berlin",
@@ -219522,7 +219586,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219530,7 +219594,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737610506": {
 "shop": "patina-berlin-berlin",
@@ -219541,7 +219606,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219549,7 +219614,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737577738": {
 "shop": "patina-berlin-berlin",
@@ -219560,7 +219626,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219568,7 +219634,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737676042": {
 "shop": "patina-berlin-berlin",
@@ -219579,7 +219646,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219587,7 +219654,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737643274": {
 "shop": "patina-berlin-berlin",
@@ -219598,7 +219666,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219606,7 +219674,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737708810": {
 "shop": "patina-berlin-berlin",
@@ -219617,7 +219686,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219625,7 +219694,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737774346": {
 "shop": "patina-berlin-berlin",
@@ -219636,7 +219706,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219644,7 +219714,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737741578": {
 "shop": "patina-berlin-berlin",
@@ -219655,7 +219726,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219663,7 +219734,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737807114": {
 "shop": "patina-berlin-berlin",
@@ -219674,7 +219746,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219682,7 +219754,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737872650": {
 "shop": "patina-berlin-berlin",
@@ -219693,7 +219766,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219701,7 +219774,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737839882": {
 "shop": "patina-berlin-berlin",
@@ -219712,7 +219786,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219720,7 +219794,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737938186": {
 "shop": "patina-berlin-berlin",
@@ -219731,7 +219806,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219739,7 +219814,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737905418": {
 "shop": "patina-berlin-berlin",
@@ -219750,7 +219826,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219758,7 +219834,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335737970954": {
 "shop": "patina-berlin-berlin",
@@ -219769,7 +219846,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219777,7 +219854,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738102026": {
 "shop": "patina-berlin-berlin",
@@ -219788,7 +219866,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219796,7 +219874,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738036490": {
 "shop": "patina-berlin-berlin",
@@ -219807,7 +219886,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219815,7 +219894,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738134794": {
 "shop": "patina-berlin-berlin",
@@ -219826,7 +219906,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219834,7 +219914,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738200330": {
 "shop": "patina-berlin-berlin",
@@ -219845,7 +219926,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219853,7 +219934,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738167562": {
 "shop": "patina-berlin-berlin",
@@ -219864,7 +219946,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219872,7 +219954,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738233098": {
 "shop": "patina-berlin-berlin",
@@ -219883,7 +219966,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219891,7 +219974,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738298634": {
 "shop": "patina-berlin-berlin",
@@ -219902,7 +219986,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219910,7 +219994,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738265866": {
 "shop": "patina-berlin-berlin",
@@ -219921,7 +220006,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219929,7 +220014,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738331402": {
 "shop": "patina-berlin-berlin",
@@ -219940,7 +220026,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219948,7 +220034,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738429706": {
 "shop": "patina-berlin-berlin",
@@ -219959,7 +220046,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219967,7 +220054,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738364170": {
 "shop": "patina-berlin-berlin",
@@ -219978,7 +220066,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -219986,7 +220074,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738495242": {
 "shop": "patina-berlin-berlin",
@@ -219997,7 +220086,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220005,7 +220094,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738462474": {
 "shop": "patina-berlin-berlin",
@@ -220016,7 +220106,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220024,7 +220114,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738528010": {
 "shop": "patina-berlin-berlin",
@@ -220035,7 +220126,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220043,7 +220134,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738593546": {
 "shop": "patina-berlin-berlin",
@@ -220054,7 +220146,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220062,7 +220154,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738560778": {
 "shop": "patina-berlin-berlin",
@@ -220073,7 +220166,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220081,7 +220174,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738659082": {
 "shop": "patina-berlin-berlin",
@@ -220092,7 +220186,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220100,7 +220194,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738626314": {
 "shop": "patina-berlin-berlin",
@@ -220111,7 +220206,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220119,7 +220214,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738691850": {
 "shop": "patina-berlin-berlin",
@@ -220130,7 +220226,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220138,7 +220234,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738757386": {
 "shop": "patina-berlin-berlin",
@@ -220149,7 +220246,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220157,7 +220254,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738724618": {
 "shop": "patina-berlin-berlin",
@@ -220168,7 +220266,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220176,7 +220274,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738822922": {
 "shop": "patina-berlin-berlin",
@@ -220187,7 +220286,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220195,7 +220294,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738888458": {
 "shop": "patina-berlin-berlin",
@@ -220206,7 +220306,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220214,7 +220314,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738855690": {
 "shop": "patina-berlin-berlin",
@@ -220225,7 +220326,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220233,7 +220334,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738953994": {
 "shop": "patina-berlin-berlin",
@@ -220244,7 +220346,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220252,7 +220354,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738921226": {
 "shop": "patina-berlin-berlin",
@@ -220263,7 +220366,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220271,7 +220374,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335738986762": {
 "shop": "patina-berlin-berlin",
@@ -220282,7 +220386,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220290,7 +220394,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739085066": {
 "shop": "patina-berlin-berlin",
@@ -220301,7 +220406,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220309,7 +220414,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739019530": {
 "shop": "patina-berlin-berlin",
@@ -220320,7 +220426,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220328,7 +220434,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739150602": {
 "shop": "patina-berlin-berlin",
@@ -220339,7 +220446,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220347,7 +220454,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739216138": {
 "shop": "patina-berlin-berlin",
@@ -220358,7 +220466,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220366,7 +220474,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739183370": {
 "shop": "patina-berlin-berlin",
@@ -220377,7 +220486,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220385,7 +220494,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739281674": {
 "shop": "patina-berlin-berlin",
@@ -220396,7 +220506,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220404,7 +220514,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739248906": {
 "shop": "patina-berlin-berlin",
@@ -220415,7 +220526,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220423,7 +220534,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739347210": {
 "shop": "patina-berlin-berlin",
@@ -220434,7 +220546,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220442,7 +220554,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739478282": {
 "shop": "patina-berlin-berlin",
@@ -220453,7 +220566,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220461,7 +220574,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739379978": {
 "shop": "patina-berlin-berlin",
@@ -220472,7 +220586,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220480,7 +220594,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739511050": {
 "shop": "patina-berlin-berlin",
@@ -220491,7 +220606,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220499,7 +220614,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739609354": {
 "shop": "patina-berlin-berlin",
@@ -220510,7 +220626,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220518,7 +220634,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739642122": {
 "shop": "patina-berlin-berlin",
@@ -220529,7 +220646,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220537,7 +220654,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739674890": {
 "shop": "patina-berlin-berlin",
@@ -220548,7 +220666,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220556,7 +220674,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739707658": {
 "shop": "patina-berlin-berlin",
@@ -220567,7 +220686,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220575,7 +220694,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739740426": {
 "shop": "patina-berlin-berlin",
@@ -220586,7 +220706,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220594,7 +220714,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739773194": {
 "shop": "patina-berlin-berlin",
@@ -220605,7 +220726,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220613,7 +220734,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739805962": {
 "shop": "patina-berlin-berlin",
@@ -220624,7 +220746,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220632,7 +220754,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739904266": {
 "shop": "patina-berlin-berlin",
@@ -220643,7 +220766,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220651,7 +220774,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739969802": {
 "shop": "patina-berlin-berlin",
@@ -220662,7 +220786,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220670,7 +220794,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335739937034": {
 "shop": "patina-berlin-berlin",
@@ -220681,7 +220806,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220689,7 +220814,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740002570": {
 "shop": "patina-berlin-berlin",
@@ -220700,7 +220826,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220708,7 +220834,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740068106": {
 "shop": "patina-berlin-berlin",
@@ -220719,7 +220846,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220727,7 +220854,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740035338": {
 "shop": "patina-berlin-berlin",
@@ -220738,7 +220866,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220746,7 +220874,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740100874": {
 "shop": "patina-berlin-berlin",
@@ -220757,7 +220886,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220765,7 +220894,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740199178": {
 "shop": "patina-berlin-berlin",
@@ -220776,7 +220906,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220784,7 +220914,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740166410": {
 "shop": "patina-berlin-berlin",
@@ -220795,7 +220926,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220803,7 +220934,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740231946": {
 "shop": "patina-berlin-berlin",
@@ -220814,7 +220946,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220822,7 +220954,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740297482": {
 "shop": "patina-berlin-berlin",
@@ -220833,7 +220966,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220841,7 +220974,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740264714": {
 "shop": "patina-berlin-berlin",
@@ -220852,7 +220986,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220860,7 +220994,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740330250": {
 "shop": "patina-berlin-berlin",
@@ -220871,7 +221006,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220879,7 +221014,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740395786": {
 "shop": "patina-berlin-berlin",
@@ -220890,7 +221026,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220898,7 +221034,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740363018": {
 "shop": "patina-berlin-berlin",
@@ -220909,7 +221046,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220917,7 +221054,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740428554": {
 "shop": "patina-berlin-berlin",
@@ -220928,7 +221066,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220936,7 +221074,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740494090": {
 "shop": "patina-berlin-berlin",
@@ -220947,7 +221086,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220955,7 +221094,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740461322": {
 "shop": "patina-berlin-berlin",
@@ -220966,7 +221106,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220974,7 +221114,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740526858": {
 "shop": "patina-berlin-berlin",
@@ -220985,7 +221126,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -220993,7 +221134,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740592394": {
 "shop": "patina-berlin-berlin",
@@ -221004,7 +221146,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221012,7 +221154,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740559626": {
 "shop": "patina-berlin-berlin",
@@ -221023,7 +221166,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221031,7 +221174,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740625162": {
 "shop": "patina-berlin-berlin",
@@ -221042,7 +221186,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221050,7 +221194,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740690698": {
 "shop": "patina-berlin-berlin",
@@ -221061,7 +221206,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221069,7 +221214,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740657930": {
 "shop": "patina-berlin-berlin",
@@ -221080,7 +221226,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221088,7 +221234,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740723466": {
 "shop": "patina-berlin-berlin",
@@ -221099,7 +221246,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221107,7 +221254,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740789002": {
 "shop": "patina-berlin-berlin",
@@ -221118,7 +221266,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221126,7 +221274,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740756234": {
 "shop": "patina-berlin-berlin",
@@ -221137,7 +221286,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221145,7 +221294,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740821770": {
 "shop": "patina-berlin-berlin",
@@ -221156,7 +221306,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221164,7 +221314,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740887306": {
 "shop": "patina-berlin-berlin",
@@ -221175,7 +221326,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221183,7 +221334,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740854538": {
 "shop": "patina-berlin-berlin",
@@ -221194,7 +221346,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221202,7 +221354,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740985610": {
 "shop": "patina-berlin-berlin",
@@ -221213,7 +221366,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221221,7 +221374,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335740952842": {
 "shop": "patina-berlin-berlin",
@@ -221232,7 +221386,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221240,7 +221394,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741018378": {
 "shop": "patina-berlin-berlin",
@@ -221251,7 +221406,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221259,7 +221414,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741083914": {
 "shop": "patina-berlin-berlin",
@@ -221270,7 +221426,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221278,7 +221434,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741051146": {
 "shop": "patina-berlin-berlin",
@@ -221289,7 +221446,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221297,7 +221454,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741116682": {
 "shop": "patina-berlin-berlin",
@@ -221308,7 +221466,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221316,7 +221474,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741182218": {
 "shop": "patina-berlin-berlin",
@@ -221327,7 +221486,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221335,7 +221494,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741149450": {
 "shop": "patina-berlin-berlin",
@@ -221346,7 +221506,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221354,7 +221514,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741247754": {
 "shop": "patina-berlin-berlin",
@@ -221365,7 +221526,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221373,7 +221534,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741214986": {
 "shop": "patina-berlin-berlin",
@@ -221384,7 +221546,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221392,7 +221554,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741313290": {
 "shop": "patina-berlin-berlin",
@@ -221403,7 +221566,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221411,7 +221574,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741411594": {
 "shop": "patina-berlin-berlin",
@@ -221422,7 +221586,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221430,7 +221594,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741378826": {
 "shop": "patina-berlin-berlin",
@@ -221441,7 +221606,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221449,7 +221614,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741444362": {
 "shop": "patina-berlin-berlin",
@@ -221460,7 +221626,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221468,7 +221634,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741509898": {
 "shop": "patina-berlin-berlin",
@@ -221479,7 +221646,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221487,7 +221654,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741477130": {
 "shop": "patina-berlin-berlin",
@@ -221498,7 +221666,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221506,7 +221674,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741542666": {
 "shop": "patina-berlin-berlin",
@@ -221517,7 +221686,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221525,7 +221694,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741608202": {
 "shop": "patina-berlin-berlin",
@@ -221536,7 +221706,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221544,7 +221714,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741575434": {
 "shop": "patina-berlin-berlin",
@@ -221555,7 +221726,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221563,7 +221734,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741673738": {
 "shop": "patina-berlin-berlin",
@@ -221574,7 +221746,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221582,7 +221754,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741804810": {
 "shop": "patina-berlin-berlin",
@@ -221593,7 +221766,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221601,7 +221774,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741739274": {
 "shop": "patina-berlin-berlin",
@@ -221612,7 +221786,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221620,7 +221794,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741837578": {
 "shop": "patina-berlin-berlin",
@@ -221631,7 +221806,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221639,7 +221814,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741935882": {
 "shop": "patina-berlin-berlin",
@@ -221650,7 +221826,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221658,7 +221834,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741870346": {
 "shop": "patina-berlin-berlin",
@@ -221669,7 +221846,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221677,7 +221854,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335741968650": {
 "shop": "patina-berlin-berlin",
@@ -221688,7 +221866,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221696,7 +221874,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742132490": {
 "shop": "patina-berlin-berlin",
@@ -221707,7 +221886,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221715,7 +221894,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742034186": {
 "shop": "patina-berlin-berlin",
@@ -221726,7 +221906,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221734,7 +221914,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742198026": {
 "shop": "patina-berlin-berlin",
@@ -221745,7 +221926,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221753,7 +221934,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742165258": {
 "shop": "patina-berlin-berlin",
@@ -221764,7 +221946,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221772,7 +221954,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742230794": {
 "shop": "patina-berlin-berlin",
@@ -221783,7 +221966,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221791,7 +221974,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742296330": {
 "shop": "patina-berlin-berlin",
@@ -221802,7 +221986,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221810,7 +221994,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742263562": {
 "shop": "patina-berlin-berlin",
@@ -221821,7 +222006,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221829,7 +222014,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742329098": {
 "shop": "patina-berlin-berlin",
@@ -221840,7 +222026,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221848,7 +222034,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742394634": {
 "shop": "patina-berlin-berlin",
@@ -221859,7 +222046,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221867,7 +222054,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742361866": {
 "shop": "patina-berlin-berlin",
@@ -221878,7 +222066,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221886,7 +222074,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742460170": {
 "shop": "patina-berlin-berlin",
@@ -221897,7 +222086,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221905,7 +222094,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742427402": {
 "shop": "patina-berlin-berlin",
@@ -221916,7 +222106,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221924,7 +222114,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742525706": {
 "shop": "patina-berlin-berlin",
@@ -221935,7 +222126,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221943,7 +222134,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742591242": {
 "shop": "patina-berlin-berlin",
@@ -221954,7 +222146,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221962,7 +222154,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742558474": {
 "shop": "patina-berlin-berlin",
@@ -221973,7 +222166,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -221981,7 +222174,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742624010": {
 "shop": "patina-berlin-berlin",
@@ -221992,7 +222186,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222000,7 +222194,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742689546": {
 "shop": "patina-berlin-berlin",
@@ -222011,7 +222206,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222019,7 +222214,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742656778": {
 "shop": "patina-berlin-berlin",
@@ -222030,7 +222226,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222038,7 +222234,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742722314": {
 "shop": "patina-berlin-berlin",
@@ -222049,7 +222246,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222057,7 +222254,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742787850": {
 "shop": "patina-berlin-berlin",
@@ -222068,7 +222266,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222076,7 +222274,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742755082": {
 "shop": "patina-berlin-berlin",
@@ -222087,7 +222286,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222095,7 +222294,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742886154": {
 "shop": "patina-berlin-berlin",
@@ -222106,7 +222306,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222114,7 +222314,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742853386": {
 "shop": "patina-berlin-berlin",
@@ -222125,7 +222326,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222133,7 +222334,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742918922": {
 "shop": "patina-berlin-berlin",
@@ -222144,7 +222346,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222152,7 +222354,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742984458": {
 "shop": "patina-berlin-berlin",
@@ -222163,7 +222366,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222171,7 +222374,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335742951690": {
 "shop": "patina-berlin-berlin",
@@ -222182,7 +222386,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222190,7 +222394,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743017226": {
 "shop": "patina-berlin-berlin",
@@ -222201,7 +222406,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222209,7 +222414,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743115530": {
 "shop": "patina-berlin-berlin",
@@ -222220,7 +222426,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222228,7 +222434,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743082762": {
 "shop": "patina-berlin-berlin",
@@ -222239,7 +222446,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222247,7 +222454,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743148298": {
 "shop": "patina-berlin-berlin",
@@ -222258,7 +222466,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222266,7 +222474,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743246602": {
 "shop": "patina-berlin-berlin",
@@ -222277,7 +222486,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222285,7 +222494,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743181066": {
 "shop": "patina-berlin-berlin",
@@ -222296,7 +222506,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222304,7 +222514,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743312138": {
 "shop": "patina-berlin-berlin",
@@ -222315,7 +222526,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222323,7 +222534,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743279370": {
 "shop": "patina-berlin-berlin",
@@ -222334,7 +222546,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222342,7 +222554,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743344906": {
 "shop": "patina-berlin-berlin",
@@ -222353,7 +222566,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222361,7 +222574,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743410442": {
 "shop": "patina-berlin-berlin",
@@ -222372,7 +222586,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222380,7 +222594,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743377674": {
 "shop": "patina-berlin-berlin",
@@ -222391,7 +222606,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222399,7 +222614,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743475978": {
 "shop": "patina-berlin-berlin",
@@ -222410,7 +222626,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222418,7 +222634,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743541514": {
 "shop": "patina-berlin-berlin",
@@ -222429,7 +222646,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222437,7 +222654,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743508746": {
 "shop": "patina-berlin-berlin",
@@ -222448,7 +222666,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222456,7 +222674,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743574282": {
 "shop": "patina-berlin-berlin",
@@ -222467,7 +222686,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222475,7 +222694,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743672586": {
 "shop": "patina-berlin-berlin",
@@ -222486,7 +222706,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222494,7 +222714,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743639818": {
 "shop": "patina-berlin-berlin",
@@ -222505,7 +222726,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222513,7 +222734,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743705354": {
 "shop": "patina-berlin-berlin",
@@ -222524,7 +222746,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222532,7 +222754,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743770890": {
 "shop": "patina-berlin-berlin",
@@ -222543,7 +222766,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222551,7 +222774,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743738122": {
 "shop": "patina-berlin-berlin",
@@ -222562,7 +222786,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222570,7 +222794,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743803658": {
 "shop": "patina-berlin-berlin",
@@ -222581,7 +222806,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222589,7 +222814,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743901962": {
 "shop": "patina-berlin-berlin",
@@ -222600,7 +222826,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222608,7 +222834,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743869194": {
 "shop": "patina-berlin-berlin",
@@ -222619,7 +222846,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222627,7 +222854,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743934730": {
 "shop": "patina-berlin-berlin",
@@ -222638,7 +222866,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222646,7 +222874,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744000266": {
 "shop": "patina-berlin-berlin",
@@ -222657,7 +222886,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222665,7 +222894,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335743967498": {
 "shop": "patina-berlin-berlin",
@@ -222676,7 +222906,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222684,7 +222914,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744033034": {
 "shop": "patina-berlin-berlin",
@@ -222695,7 +222926,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222703,7 +222934,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744098570": {
 "shop": "patina-berlin-berlin",
@@ -222714,7 +222946,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222722,7 +222954,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744131338": {
 "shop": "patina-berlin-berlin",
@@ -222733,7 +222966,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222741,7 +222974,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744164106": {
 "shop": "patina-berlin-berlin",
@@ -222752,7 +222986,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222760,7 +222994,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744196874": {
 "shop": "patina-berlin-berlin",
@@ -222771,7 +223006,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222779,7 +223014,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744229642": {
 "shop": "patina-berlin-berlin",
@@ -222790,7 +223026,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222798,7 +223034,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744295178": {
 "shop": "patina-berlin-berlin",
@@ -222809,7 +223046,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222817,7 +223054,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744327946": {
 "shop": "patina-berlin-berlin",
@@ -222828,7 +223066,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222836,7 +223074,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744360714": {
 "shop": "patina-berlin-berlin",
@@ -222847,7 +223086,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222855,7 +223094,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744393482": {
 "shop": "patina-berlin-berlin",
@@ -222866,7 +223106,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222874,7 +223114,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744426250": {
 "shop": "patina-berlin-berlin",
@@ -222885,7 +223126,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222893,7 +223134,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736627466": {
 "shop": "patina-berlin-berlin",
@@ -222904,7 +223146,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222912,7 +223154,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335736660234": {
 "shop": "patina-berlin-berlin",
@@ -222923,7 +223166,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222931,7 +223174,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10335744459018": {
 "shop": "patina-berlin-berlin",
@@ -222942,7 +223186,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-28",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -222950,7 +223194,8 @@ null
 9.5
 ]
 ],
-"price_note": null
+"price_note": null,
+"sold_on": "2026-12-28"
 },
 "patina-berlin-berlin:10279659602186": {
 "shop": "patina-berlin-berlin",
@@ -282243,11 +282488,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/amsterdamse-school-art-deco-armchair-by-willem-penaat-for-metz-co-amsterdam": {
 "shop": "amsterdam-modernism-cruquius",
@@ -282775,11 +283021,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/1980s-hill-house-1-chair-by-charles-rennie-mackintosh-for-cassina-italy": {
 "shop": "amsterdam-modernism-cruquius",
@@ -282832,11 +283079,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/pair-of-curved-benches-s38a-by-pierre-chapo-for-ebenisterie-seltz-france-1970s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -282908,11 +283156,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/two-art-deco-modernist-armchairs-by-anton-lucas-for-nv-meubelkunst-1920s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -283763,11 +284012,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/art-deco-amsterdamse-school-stool-with-adjustable-seat-1920s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -283793,7 +284043,7 @@ null
 "title": "Two Art Deco Amsterdamse School Armchairs, by Frits Spanjaard, 1920s",
 "url": "https://amsterdammodernism.com/products/two-art-deco-amsterdamse-school-armchairs-by-frits-spanjaard-1920s",
 "image": "https://amsterdammodernism.com/storage/app/resources/resize/400_0_auto/Tafel art nouveau-9869_f188d631e1da6f3432a92f1d1b54e405.webp",
-"price": 2250.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-11-19",
 "last_seen": "2026-12-28",
@@ -283801,11 +284051,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/utrecht-lounge-chair-by-gerrit-rietveld-limited-edition-boxblocks-cassina": {
 "shop": "amsterdam-modernism-cruquius",
@@ -284587,7 +284838,7 @@ null
 "title": "1920s Art Deco Nightstands by Fa. S. Speelman, Solid Oak & Ebony 2",
 "url": "https://amsterdammodernism.com/products/1920s-art-deco-nightstands-by-fa-s-speelman-solid-oak-ebony-2",
 "image": "https://amsterdammodernism.com/storage/app/resources/resize/400_0_auto/FQPF7324_901ee9f14ad842d67f1c59cf67354b9d.webp",
-"price": 2250.0,
+"price": null,
 "type": "Decor & art",
 "first_seen": "2026-11-19",
 "last_seen": "2026-12-28",
@@ -284595,11 +284846,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/1920s-art-deco-nightstands-by-fa-s-speelman-solid-oak-ebony": {
 "shop": "amsterdam-modernism-cruquius",
@@ -285184,11 +285436,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/mid-century-modern-wall-mounted-shelf-by-walter-wirtz-for-wilhelm-renz-1960s%202": {
 "shop": "amsterdam-modernism-cruquius",
@@ -285203,11 +285456,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/mid-century-modern-wall-mounted-shelf-by-walter-wirtz-for-wilhelm-renz-1960s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -286288,11 +286542,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/art-deco-pedestal-table-hand-painted-pine-dutch-design-1920s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -286326,11 +286581,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/mid-century-modern-coffee-table-by-aa-patijn-walnut-brass": {
 "shop": "amsterdam-modernism-cruquius",
@@ -286421,11 +286677,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/art-deco-dining-table-by-ja-muntendam-solid-oak-1920s-dutch-design-2": {
 "shop": "amsterdam-modernism-cruquius",
@@ -286440,11 +286697,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/art-deco-serving-table-by-hendrik-wouda-1924-solid-oak-ebony": {
 "shop": "amsterdam-modernism-cruquius",
@@ -286630,11 +286888,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/art-deco-oval-center-table-by-gebroeders-reens-1930s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -286679,7 +286938,7 @@ null
 "title": "Art Deco Dining Table by J.A. Muntendam, Solid Oak, 1920s Dutch Design",
 "url": "https://amsterdammodernism.com/products/art-deco-dining-table-by-ja-muntendam-solid-oak-1920s-dutch-design",
 "image": "https://amsterdammodernism.com/storage/app/resources/resize/400_0_auto/Tafel art nouveau-14662_52302c81439397d1321c4c4f3a06355c.webp",
-"price": 2250.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-11-19",
 "last_seen": "2026-12-28",
@@ -286687,11 +286946,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/art-deco-coffee-table-by-jan-brunott-solid-oak-dutch-design-1920s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -287070,7 +287330,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -287370,7 +287630,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -288490,7 +288750,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -288690,7 +288950,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -289090,7 +289350,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -289230,7 +289490,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -289330,7 +289590,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -289370,7 +289630,7 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-11-19",
+"2026-12-28",
 null
 ]
 ],
@@ -302786,7 +303046,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "smuk-collectables-roosendaal:/set-van-4-brutalistische-eikenhouten-stoelen-601.html": {
 "shop": "smuk-collectables-roosendaal",
@@ -302890,7 +303150,7 @@ null
 "title": "Set van 4 grenen met tuigleren eetkamerstoelen '70",
 "url": "https://www.smukcollectables.com/set-van-4-grenen-met-tuigleren-eetkamerstoelen-701.html",
 "image": "https://www.smukcollectables.com/uploads/2/5/1/0/25106269/set-of-4-pine-and-saddle-leather-dining-chairs-1970s-7.jpg",
-"price": 995.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-28",
@@ -302903,7 +303163,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "smuk-collectables-roosendaal:/ronde-massief-eikenhouten-tripod-salontafel-nederland-601.html": {
 "shop": "smuk-collectables-roosendaal",
@@ -303643,7 +303903,7 @@ null
 "title": "Set van 4 grenen met tuigleren eetkamerstoelen '70",
 "url": "https://www.smukcollectables.com/set-van-4-grenen-met-tuigleren-eetkamerstoelen-70.html",
 "image": "https://www.smukcollectables.com/uploads/2/5/1/0/25106269/set-of-4-pine-and-saddle-leather-dining-chairs-1970s-7.jpg",
-"price": 995.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-28",
@@ -303656,7 +303916,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "smuk-collectables-roosendaal:/mobichalet-brutalist-houten-banken-belgieuml-50.html": {
 "shop": "smuk-collectables-roosendaal",
@@ -305931,7 +306191,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -307823,7 +308083,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308091,7 +308351,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308168,7 +308428,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308188,7 +308448,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308228,7 +308488,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308248,7 +308508,7 @@ null
 "price": null,
 "type": "Decor & art",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308268,7 +308528,7 @@ null
 "price": null,
 "type": "Storage",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308307,7 +308567,7 @@ null
 "price": null,
 "type": "Other",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308327,7 +308587,7 @@ null
 "price": null,
 "type": "Storage",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308347,7 +308607,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308367,7 +308627,7 @@ null
 "price": null,
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308387,7 +308647,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308407,7 +308667,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308427,7 +308687,7 @@ null
 "price": null,
 "type": "Storage",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308447,7 +308707,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308467,7 +308727,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308487,7 +308747,7 @@ null
 "price": null,
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308507,7 +308767,7 @@ null
 "price": null,
 "type": "Decor & art",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308527,7 +308787,7 @@ null
 "price": null,
 "type": "Decor & art",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308547,7 +308807,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308567,7 +308827,7 @@ null
 "price": null,
 "type": "Storage",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308587,7 +308847,7 @@ null
 "price": null,
 "type": "Other",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308607,7 +308867,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308647,7 +308907,7 @@ null
 "price": null,
 "type": "Decor & art",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308707,7 +308967,7 @@ null
 "price": null,
 "type": "Other",
 "first_seen": "2026-11-20",
-"last_seen": "2026-12-27",
+"last_seen": "2026-12-28",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -308927,11 +309187,12 @@ null
 "baseline": false,
 "price_history": [
 [
-"2026-11-21",
-2250.0
+"2026-12-28",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "joink-eemnes:/collection/henning-kjaernulf-pair-razorblade-armchairs-for-farso-stolefabrik": {
 "shop": "joink-eemnes",
@@ -310527,7 +310788,7 @@ null
 "title": "2-Delige Art Deco walnoothouten cocktail/barkast '30",
 "url": "https://www.smukcollectables.com/2-delige-art-deco-walnoothouten-cocktailbarkast-301.html",
 "image": "https://www.smukcollectables.com/uploads/2/5/1/0/25106269/art-deco-walnut-bar-cabinet-1930s-8.jpg",
-"price": 995.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-09",
 "last_seen": "2026-12-28",
@@ -310540,7 +310801,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "smuk-collectables-roosendaal:/extra-lage-vierkante-bielzen-salontafel-nederland-701.html": {
 "shop": "smuk-collectables-roosendaal",
@@ -310585,7 +310846,7 @@ null
 "title": "2-Delige Art Deco walnoothouten cocktail/barkast '30",
 "url": "https://www.smukcollectables.com/2-delige-art-deco-walnoothouten-cocktailbarkast-30.html",
 "image": "https://www.smukcollectables.com/uploads/2/5/1/0/25106269/art-deco-walnut-bar-cabinet-1930s-8.jpg",
-"price": 995.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-09",
 "last_seen": "2026-12-28",
@@ -310598,7 +310859,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/mid-century-modern-fd164-lounge-chair-and-ottoman-by-arne-vodder-1960s": {
 "shop": "amsterdam-modernism-cruquius",
@@ -376976,7 +377237,7 @@ null
 "title": "'Riccio' Vase by Gae Aulenti in Green for Venini, Italy 2006 | AtKris Studio",
 "url": "https://www.atkris.com/items/riccio-vase-by-gae-aulenti-in-green-for-venini-italy-2006",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6a158460fd6ea1784f891dda_gae_aulentie_riccio_vase.webp",
-"price": 150.0,
+"price": null,
 "type": "Decor & art",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -376989,14 +377250,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/bodil-kjaer-desk-in-rosewood-and-chrome-denmark-1960s": {
 "shop": "atkris-haaften",
 "title": "Bodil Kjaer Desk in Rosewood and Chrome, Denmark, 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/bodil-kjaer-desk-in-rosewood-and-chrome-denmark-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6a153f629def481b078a153a_bodil_kjaer_james_bond_desk.avif",
-"price": 350.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377009,7 +377270,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/unique-raphael-raffel-buffet-in-green-and-black-beka-lacquer-and-gold-leaf-france-1960s": {
 "shop": "atkris-haaften",
@@ -377054,7 +377315,7 @@ null
 "title": "Set of Eight Italian Dining Room Chairs in Walnut attri. to Filippo Monti, 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/set-of-eight-italian-dining-room-chairs-attri-to-filippo-monti-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6980d150d500e4aad1368ac5_italian_vintage_filippo_monti_dining_room_chairs.avif",
-"price": 350.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377067,7 +377328,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/carlo-nason-lt-320-cactus-floor-lamp-in-yellow-murano-for-mazzega-italy-1960s": {
 "shop": "atkris-haaften",
@@ -377093,7 +377354,7 @@ null
 "title": "Postmodern Writing Desk by Bohuslav Horak for Anthologie Quartett, 1993 | AtKris Studio",
 "url": "https://www.atkris.com/items/postmodern-writing-desk-by-bohuslav-horak-for-anthologie-quartett-1993",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/67fe189b7175467d80922e0f_sculptural-desk-artisan-postmodern.avif",
-"price": 350.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377106,14 +377367,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/red-wall-lamp-model-2601-by-gaetano-sciolari-for-stilnovo-italy-1950s": {
 "shop": "atkris-haaften",
 "title": "Red Wall Lamp Model 2601 by Gaetano Sciolari for Stilnovo, Italy 1950s | AtKris Studio",
 "url": "https://www.atkris.com/items/red-wall-lamp-model-2601-by-gaetano-sciolari-for-stilnovo-italy-1950s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/66e806c60dfb37099188a138_sciolari-wall-lamp-italian-1950s.avif",
-"price": 250.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377126,14 +377387,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/gae-aulenti-table-lamp-poveglia-in-murano-glass-for-vistosi-italy-1969": {
 "shop": "atkris-haaften",
 "title": "Gae Aulenti Table Lamp ‘Poveglia’ in Murano Glass for Vistosi, Italy 1969 | AtKris Studio",
 "url": "https://www.atkris.com/items/gae-aulenti-table-lamp-poveglia-in-murano-glass-for-vistosi-italy-1969",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/660153f7758a281d1f9d43d4_Groenelamp_04_klein.avif",
-"price": 150.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377146,14 +377407,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/carlo-nason-table-lamp-lt-361-in-murano-glass-for-av-mazzega-italy-1970s": {
 "shop": "atkris-haaften",
 "title": "Carlo Nason Table Lamp LT 361 in Murano Glass for AV Mazzega, Italy 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/carlo-nason-table-lamp-lt-361-in-murano-glass-for-av-mazzega-italy-1970s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b1825cfbd1b055a6a36df7e_2415-01.jpg",
-"price": 150.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377166,14 +377427,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/square-coffee-table-mod-751-by-ico-parisi-for-figli-di-amedeo-cassina-italy-1960s": {
 "shop": "atkris-haaften",
 "title": "Square Coffee Table Mod. 751 by Ico Parisi for Figli di Amedeo Cassina, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/square-coffee-table-mod-751-by-ico-parisi-for-figli-di-amedeo-cassina-italy-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b17d8a7ce2f1428ee1f8a40_0999c844ea13b4c313df16f9867706bdj.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377186,14 +377447,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/set-of-brass-table-lamp-holders-by-luciano-frigerio-italy-1970s": {
 "shop": "atkris-haaften",
 "title": "Set of Brass Spiraled Table Lamp Holders by Luciano Frigerio, Italy 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/set-of-brass-table-lamp-holders-by-luciano-frigerio-italy-1970s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b16c5ef5d8450aa908b6f6a_61e0f05ae0acb1297a54414dc96eb2daj.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377206,14 +377467,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/italian-vintage-bar-with-glass-top-by-cappelletti-camagni-porro-italy-1950s": {
 "shop": "atkris-haaften",
 "title": "Italian vintage bar with glass top by Cappelletti, Camagni & Porro, Italy 1950s | AtKris Studio",
 "url": "https://www.atkris.com/items/italian-vintage-bar-with-glass-top-by-cappelletti-camagni-porro-italy-1950s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b16a123e596e74922db520f_70ee6b62758920d8201dae1f8ccf7ea6j.jpeg",
-"price": 350.0,
+"price": null,
 "type": "Storage",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377226,14 +377487,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/set-of-six-kentucky-chairs-mod-783-by-carlo-scarpa-for-bernini-italy-1970s": {
 "shop": "atkris-haaften",
 "title": "Set of Six Kentucky Chairs, mod 783, by Carlo Scarpa for Bernini, Italy 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/set-of-six-kentucky-chairs-mod-783-by-carlo-scarpa-for-bernini-italy-1970s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b116ce47c1a03f878c0bdda_d68f20bc37bf16175e37d1f229befdbaj.jpeg",
-"price": 350.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377246,14 +377507,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/table-lamp-attributed-to-fontana-arte-with-brass-frame-italy-1940s": {
 "shop": "atkris-haaften",
 "title": "Table Lamp attr. to Fontana Arte with Brass Frame, Italy 1940s | AtKris Studio",
 "url": "https://www.atkris.com/items/table-lamp-attributed-to-fontana-arte-with-brass-frame-italy-1940s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b113afbb254795fe41cfa2a_280f1c2ec817800c15fc742c14fdca0cj.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377266,14 +377527,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/pair-of-tall-italian-vintage-room-dividers-in-wood-and-green-tinted-glass-italy-1960s": {
 "shop": "atkris-haaften",
 "title": "Pair of Tall Italian Vintage Room Dividers in Wood and Green-Tinted Glass, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/pair-of-tall-italian-vintage-room-dividers-in-wood-and-green-tinted-glass-italy-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b102efcf1d014d7576e9d5e_a2a561be87be711a549247d498aa4766j.jpeg",
-"price": 350.0,
+"price": null,
 "type": "Decor & art",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377286,14 +377547,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/verner-panton-model-275-s-chair-in-moulded-plywood-germany-1960s": {
 "shop": "atkris-haaften",
 "title": "Verner Panton Model 275 S-Chair in Moulded Plywood, 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/verner-panton-model-275-s-chair-in-moulded-plywood-germany-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b0850c1e2ca19da88861397_b0fbef76cd508a35a1f1dc2010003237j.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377306,14 +377567,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/standing-coatrack-in-bent-plywood-by-campo-e-graffi-italy-1960s": {
 "shop": "atkris-haaften",
 "title": "Standing Coatrack in Bent Plywood by Campo e Graffi, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/standing-coatrack-in-bent-plywood-by-campo-e-graffi-italy-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b0839ff01054e76957c851e_3569006509748091baf62b2ea2ea21a1j.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Other",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377326,14 +377587,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/architectural-coffee-table-mod-751-by-ico-parisi-for-cassina-italy-1960s": {
 "shop": "atkris-haaften",
 "title": "Architectural Coffee Table Mod. 751 by Ico Parisi for Cassina, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/architectural-coffee-table-mod-751-by-ico-parisi-for-cassina-italy-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b059726d012783fa3e96ca7_ae238beee215799edb547220ef8bb3d0j.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377346,14 +377607,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/oval-wall-mirror-by-campo-e-graffi-in-teak-italy-1950s": {
 "shop": "atkris-haaften",
 "title": "Oval Wall Mirror by Campo e Graffi in Teak, Italy 1950s | AtKris Studio",
 "url": "https://www.atkris.com/items/oval-wall-mirror-by-campo-e-graffi-in-teak-italy-1950s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b057f6dca178aff6278964e_8e4d21d292cf62d54b59a0ba4cc87180j.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Decor & art",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377366,14 +377627,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/set-of-two-side-chairs-in-wood-and-leather-by-giuseppe-rivadossi-italy-1960s": {
 "shop": "atkris-haaften",
 "title": "Set of Two Side Chairs in Wood and Leather by Giuseppe Rivadossi, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/set-of-two-side-chairs-in-wood-and-leather-by-giuseppe-rivadossi-italy-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b043cb6c4112be69d914bb3_1056-01.jpg",
-"price": 250.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377386,14 +377647,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/set-of-two-wooden-lattice-wall-panels-attr-to-frigerio-italy-1970s": {
 "shop": "atkris-haaften",
 "title": "Set of Two Wooden Lattice Wall Panels attr. to Frigerio, Italy 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/set-of-two-wooden-lattice-wall-panels-attr-to-frigerio-italy-1970s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6b006ea31e3635770b3a635e_451beca5274f7f86a69f8a2561f1f37aj.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Other",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377406,14 +377667,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/stilnovo-floorlamp-attributed-to-bruno-gatta-italy-1950s": {
 "shop": "atkris-haaften",
 "title": "Stilnovo Floorlamp attr. to Bruno Gatta, Italy 1950s | AtKris Studio",
 "url": "https://www.atkris.com/items/stilnovo-floorlamp-attributed-to-bruno-gatta-italy-1950s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6aff0a830c2daf7fed373932_42b2a4b488e8a2f3ba8674cf13e8f5dfj.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377426,14 +377687,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/table-lamp-in-brass-by-oscar-torlasco-mod-442-for-lumi-italy-1950s": {
 "shop": "atkris-haaften",
 "title": "Table Lamp in Brass by Oscar Torlasco mod. 442 for Lumi, Italy 1950s | AtKris Studio",
 "url": "https://www.atkris.com/items/table-lamp-in-brass-by-oscar-torlasco-mod-442-for-lumi-italy-1950s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6afdba08dbb52c8e954e3549_d94cfedc98501768157e0a185fa0cf4ej.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377446,7 +377707,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/desk-in-lacquered-wood-by-gianni-moscatelli-for-formanova-italy-1970s": {
 "shop": "atkris-haaften",
@@ -377472,7 +377733,7 @@ null
 "title": "Round Cristal Art Mirror with Rose Gold Glass, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/round-cristal-art-mirror-with-rose-gold-glass-italy-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6afd9854e24a03426de715f5_7e63ec8b88825e531976b9a39e52c534j.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Decor & art",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377485,14 +377746,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/stilnovo-tripod-floor-lamp-with-saucer-shaped-shade-italy-1950s": {
 "shop": "atkris-haaften",
 "title": "Stilnovo Tripod Floor Lamp with Saucer-Shaped Shade, Italy 1950s | AtKris Studio",
 "url": "https://www.atkris.com/items/stilnovo-tripod-floor-lamp-with-saucer-shaped-shade-italy-1950s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6afaf34e0ae04a8ba5951a0a_356f7bec40870cb10d4445cb15f61ac0j.jpeg",
-"price": 250.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377505,7 +377766,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/macassar-ebony-libarary-cabinet-by-bruno-paul-for-veb-deutsche-werkstatte-germany-1930s": {
 "shop": "atkris-haaften",
@@ -377531,7 +377792,7 @@ null
 "title": "Pair Nightstands Model SC50 in Rosewood by Claudio Salocchi, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/pair-nightstands-model-sc50-in-rosewood-by-claudio-salocchi-italy-1960s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6af4a36d64a18cd44a4dfee5_2392-03.jpg",
-"price": 250.0,
+"price": null,
 "type": "Other",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377544,14 +377805,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/rustic-wooden-dining-or-console-table-italy-1950s": {
 "shop": "atkris-haaften",
 "title": "Rustic Wooden Dining- or Console Table, Italy 1950s | AtKris Studio",
 "url": "https://www.atkris.com/items/rustic-wooden-dining-or-console-table-italy-1950s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6af315aebc6e7c738ef0073c_604ed2db40d24e624cc895644981a383j.jpeg",
-"price": 350.0,
+"price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377564,7 +377825,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/carlo-nason-floorlamp-lt-379-for-mazzega-in-cristal-and-tobacco-italy-1970s": {
 "shop": "atkris-haaften",
@@ -377592,7 +377853,7 @@ null
 "title": "Sideboard by Stildomus in Rosewood, Italy 1960s | AtKris Studio",
 "url": "https://www.atkris.com/items/sideboard-by-stildomus-in-rosewood-italy",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6af2f0879ba91832921dfe66_2281-04.jpg",
-"price": 350.0,
+"price": null,
 "type": "Storage",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377605,14 +377866,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/blue-vase-model-s475-in-murano-glass-carlo-nason-for-av-mazzega-italy": {
 "shop": "atkris-haaften",
 "title": "Blue Vase Model S475 in Murano Glass Carlo Nason for AV Mazzega, Italy 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/blue-vase-model-s475-in-murano-glass-carlo-nason-for-av-mazzega-italy",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6af1ad07c0d2a93f12dae2ea_387c1106e5b963fd4fcbc341f5e03cbfj.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Decor & art",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377625,7 +377886,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/cp1-set-by-marco-comolli-for-i-c-f-de-padova-italy": {
 "shop": "atkris-haaften",
@@ -377651,7 +377912,7 @@ null
 "title": "Set of Two Pan 3 WA Wall Lamps by Kalmar, Austria 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/set-of-two-pan-3-wa-wall-lamps-by-kalmar-austria-1970s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6adf6961dcd3bba4749d5c73_602e7b2c0eeb6c77787d4ba77bfd1041j.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377664,14 +377925,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/carlo-nason-lt-327-lamp-and-vase-for-av-mazzega-italy": {
 "shop": "atkris-haaften",
 "title": "Carlo Nason LT 327 Lamp and Vase for AV Mazzega, Italy 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/carlo-nason-lt-327-lamp-and-vase-for-av-mazzega-italy",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6adf29e911e460821492b747_4c250d328efaefbe8c01cd7d0e4da01dj.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377684,14 +377945,14 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/set-of-two-gaetano-sciolari-appliques-in-aluminum-italy-1970s": {
 "shop": "atkris-haaften",
 "title": "Set of Two Gaetano Sciolari Appliques in Aluminum, Italy 1970s | AtKris Studio",
 "url": "https://www.atkris.com/items/set-of-two-gaetano-sciolari-appliques-in-aluminum-italy-1970s",
 "image": "https://cdn.prod.website-files.com/601964e9731d62e3313f94d0/6adf1fb0da3fa45661567368_1e54d0236bdddae267b4660f378c2cbdj.jpeg",
-"price": 150.0,
+"price": null,
 "type": "Other",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-28",
@@ -377704,7 +377965,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "atkris-haaften:/items/rare-executive-desk-by-jacques-hauville-france": {
 "shop": "atkris-haaften",
@@ -458760,7 +459021,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243570": {
 "shop": "studio-cadmium-echt",
@@ -458779,7 +459041,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243566": {
 "shop": "studio-cadmium-echt",
@@ -458798,7 +459061,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243542": {
 "shop": "studio-cadmium-echt",
@@ -458817,7 +459081,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243531": {
 "shop": "studio-cadmium-echt",
@@ -458836,7 +459101,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243530": {
 "shop": "studio-cadmium-echt",
@@ -458855,7 +459121,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243529": {
 "shop": "studio-cadmium-echt",
@@ -458874,7 +459141,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243496": {
 "shop": "studio-cadmium-echt",
@@ -458893,7 +459161,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243485": {
 "shop": "studio-cadmium-echt",
@@ -458912,7 +459181,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243468": {
 "shop": "studio-cadmium-echt",
@@ -458931,7 +459201,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243420": {
 "shop": "studio-cadmium-echt",
@@ -458950,7 +459221,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243418": {
 "shop": "studio-cadmium-echt",
@@ -458969,7 +459241,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243417": {
 "shop": "studio-cadmium-echt",
@@ -458988,7 +459261,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243416": {
 "shop": "studio-cadmium-echt",
@@ -459027,7 +459301,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243414": {
 "shop": "studio-cadmium-echt",
@@ -459046,7 +459321,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243412": {
 "shop": "studio-cadmium-echt",
@@ -459065,7 +459341,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243411": {
 "shop": "studio-cadmium-echt",
@@ -459084,7 +459361,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243410": {
 "shop": "studio-cadmium-echt",
@@ -459103,7 +459381,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243409": {
 "shop": "studio-cadmium-echt",
@@ -459122,7 +459401,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243408": {
 "shop": "studio-cadmium-echt",
@@ -459141,7 +459421,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243407": {
 "shop": "studio-cadmium-echt",
@@ -459160,7 +459441,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243406": {
 "shop": "studio-cadmium-echt",
@@ -459179,7 +459461,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243405": {
 "shop": "studio-cadmium-echt",
@@ -459198,7 +459481,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243214": {
 "shop": "studio-cadmium-echt",
@@ -459217,7 +459501,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243213": {
 "shop": "studio-cadmium-echt",
@@ -459276,7 +459561,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243171": {
 "shop": "studio-cadmium-echt",
@@ -459295,7 +459581,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243159": {
 "shop": "studio-cadmium-echt",
@@ -459314,7 +459601,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243157": {
 "shop": "studio-cadmium-echt",
@@ -459333,7 +459621,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243156": {
 "shop": "studio-cadmium-echt",
@@ -459352,7 +459641,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243119": {
 "shop": "studio-cadmium-echt",
@@ -459371,7 +459661,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243105": {
 "shop": "studio-cadmium-echt",
@@ -459390,7 +459681,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243096": {
 "shop": "studio-cadmium-echt",
@@ -459409,7 +459701,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243091": {
 "shop": "studio-cadmium-echt",
@@ -459448,7 +459741,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243067": {
 "shop": "studio-cadmium-echt",
@@ -459467,7 +459761,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243066": {
 "shop": "studio-cadmium-echt",
@@ -459506,7 +459801,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243030": {
 "shop": "studio-cadmium-echt",
@@ -459525,7 +459821,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243029": {
 "shop": "studio-cadmium-echt",
@@ -459544,7 +459841,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243012": {
 "shop": "studio-cadmium-echt",
@@ -459563,7 +459861,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243011": {
 "shop": "studio-cadmium-echt",
@@ -459582,7 +459881,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243010": {
 "shop": "studio-cadmium-echt",
@@ -459601,7 +459901,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:243009": {
 "shop": "studio-cadmium-echt",
@@ -459660,7 +459961,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:242833": {
 "shop": "studio-cadmium-echt",
@@ -459679,7 +459981,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:242821": {
 "shop": "studio-cadmium-echt",
@@ -459738,7 +460041,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:242810": {
 "shop": "studio-cadmium-echt",
@@ -459797,7 +460101,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:242792": {
 "shop": "studio-cadmium-echt",
@@ -459816,7 +460121,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:242008": {
 "shop": "studio-cadmium-echt",
@@ -459835,7 +460141,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:242007": {
 "shop": "studio-cadmium-echt",
@@ -459854,7 +460161,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:242006": {
 "shop": "studio-cadmium-echt",
@@ -459893,7 +460201,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241928": {
 "shop": "studio-cadmium-echt",
@@ -459952,7 +460261,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241838": {
 "shop": "studio-cadmium-echt",
@@ -460011,7 +460321,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241774": {
 "shop": "studio-cadmium-echt",
@@ -460070,7 +460381,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241740": {
 "shop": "studio-cadmium-echt",
@@ -460109,7 +460421,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241720": {
 "shop": "studio-cadmium-echt",
@@ -460128,7 +460441,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241719": {
 "shop": "studio-cadmium-echt",
@@ -460147,7 +460461,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241718": {
 "shop": "studio-cadmium-echt",
@@ -460166,7 +460481,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241717": {
 "shop": "studio-cadmium-echt",
@@ -460185,7 +460501,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241666": {
 "shop": "studio-cadmium-echt",
@@ -460204,7 +460521,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241659": {
 "shop": "studio-cadmium-echt",
@@ -460223,7 +460541,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241631": {
 "shop": "studio-cadmium-echt",
@@ -460262,7 +460581,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241556": {
 "shop": "studio-cadmium-echt",
@@ -460281,7 +460601,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241549": {
 "shop": "studio-cadmium-echt",
@@ -460340,7 +460661,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241473": {
 "shop": "studio-cadmium-echt",
@@ -460359,7 +460681,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241472": {
 "shop": "studio-cadmium-echt",
@@ -460378,7 +460701,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241440": {
 "shop": "studio-cadmium-echt",
@@ -460397,7 +460721,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241401": {
 "shop": "studio-cadmium-echt",
@@ -460416,7 +460741,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241394": {
 "shop": "studio-cadmium-echt",
@@ -460475,7 +460801,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241325": {
 "shop": "studio-cadmium-echt",
@@ -460494,7 +460821,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241324": {
 "shop": "studio-cadmium-echt",
@@ -460513,7 +460841,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241290": {
 "shop": "studio-cadmium-echt",
@@ -460572,7 +460901,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241286": {
 "shop": "studio-cadmium-echt",
@@ -460631,7 +460961,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241224": {
 "shop": "studio-cadmium-echt",
@@ -460670,7 +461001,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241222": {
 "shop": "studio-cadmium-echt",
@@ -460729,7 +461061,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241160": {
 "shop": "studio-cadmium-echt",
@@ -460748,7 +461081,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241159": {
 "shop": "studio-cadmium-echt",
@@ -460867,7 +461201,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:241041": {
 "shop": "studio-cadmium-echt",
@@ -460966,7 +461301,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240957": {
 "shop": "studio-cadmium-echt",
@@ -461005,7 +461341,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240869": {
 "shop": "studio-cadmium-echt",
@@ -461044,7 +461381,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240868": {
 "shop": "studio-cadmium-echt",
@@ -461103,7 +461441,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240860": {
 "shop": "studio-cadmium-echt",
@@ -461162,7 +461501,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240805": {
 "shop": "studio-cadmium-echt",
@@ -461221,7 +461561,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240764": {
 "shop": "studio-cadmium-echt",
@@ -461320,7 +461661,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240706": {
 "shop": "studio-cadmium-echt",
@@ -461359,7 +461701,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240601": {
 "shop": "studio-cadmium-echt",
@@ -461398,7 +461741,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240602": {
 "shop": "studio-cadmium-echt",
@@ -461437,7 +461781,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240503": {
 "shop": "studio-cadmium-echt",
@@ -461556,7 +461901,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240492": {
 "shop": "studio-cadmium-echt",
@@ -461635,7 +461981,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240449": {
 "shop": "studio-cadmium-echt",
@@ -461734,7 +462081,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240378": {
 "shop": "studio-cadmium-echt",
@@ -461773,7 +462121,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240332": {
 "shop": "studio-cadmium-echt",
@@ -461872,7 +462221,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240176": {
 "shop": "studio-cadmium-echt",
@@ -462051,7 +462401,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240134": {
 "shop": "studio-cadmium-echt",
@@ -462070,7 +462421,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240133": {
 "shop": "studio-cadmium-echt",
@@ -462089,7 +462441,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240132": {
 "shop": "studio-cadmium-echt",
@@ -462268,7 +462621,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:240024": {
 "shop": "studio-cadmium-echt",
@@ -462327,7 +462681,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:239985": {
 "shop": "studio-cadmium-echt",
@@ -462346,7 +462701,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:239984": {
 "shop": "studio-cadmium-echt",
@@ -462545,7 +462901,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:239863": {
 "shop": "studio-cadmium-echt",
@@ -462624,7 +462981,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:239746": {
 "shop": "studio-cadmium-echt",
@@ -463383,7 +463741,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:239678": {
 "shop": "studio-cadmium-echt",
@@ -463782,7 +464141,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:7330": {
 "shop": "studio-cadmium-echt",
@@ -463841,7 +464201,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:7324": {
 "shop": "studio-cadmium-echt",
@@ -463860,7 +464221,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:7319": {
 "shop": "studio-cadmium-echt",
@@ -463879,7 +464241,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:7317": {
 "shop": "studio-cadmium-echt",
@@ -464158,7 +464521,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:7156": {
 "shop": "studio-cadmium-echt",
@@ -464177,7 +464541,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:7155": {
 "shop": "studio-cadmium-echt",
@@ -464236,7 +464601,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:7097": {
 "shop": "studio-cadmium-echt",
@@ -464315,7 +464681,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6907": {
 "shop": "studio-cadmium-echt",
@@ -464354,7 +464721,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6866": {
 "shop": "studio-cadmium-echt",
@@ -464393,7 +464761,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6864": {
 "shop": "studio-cadmium-echt",
@@ -464452,7 +464821,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6861": {
 "shop": "studio-cadmium-echt",
@@ -464491,7 +464861,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6859": {
 "shop": "studio-cadmium-echt",
@@ -464510,7 +464881,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6858": {
 "shop": "studio-cadmium-echt",
@@ -464549,7 +464921,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6852": {
 "shop": "studio-cadmium-echt",
@@ -464728,7 +465101,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6800": {
 "shop": "studio-cadmium-echt",
@@ -464907,7 +465281,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6760": {
 "shop": "studio-cadmium-echt",
@@ -464926,7 +465301,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6753": {
 "shop": "studio-cadmium-echt",
@@ -464945,7 +465321,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6748": {
 "shop": "studio-cadmium-echt",
@@ -464964,7 +465341,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6746": {
 "shop": "studio-cadmium-echt",
@@ -465083,7 +465461,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6676": {
 "shop": "studio-cadmium-echt",
@@ -465122,7 +465501,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6659": {
 "shop": "studio-cadmium-echt",
@@ -465141,7 +465521,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6656": {
 "shop": "studio-cadmium-echt",
@@ -465160,7 +465541,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6653": {
 "shop": "studio-cadmium-echt",
@@ -465319,7 +465701,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6625": {
 "shop": "studio-cadmium-echt",
@@ -465378,7 +465761,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6616": {
 "shop": "studio-cadmium-echt",
@@ -465397,7 +465781,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6613": {
 "shop": "studio-cadmium-echt",
@@ -465476,7 +465861,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6598": {
 "shop": "studio-cadmium-echt",
@@ -465555,7 +465941,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-28"
 },
 "studio-cadmium-echt:6566": {
 "shop": "studio-cadmium-echt",
@@ -529255,7 +529642,7 @@ null
 null
 ]
 ],
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "smuk-collectables-roosendaal:/set-van-4-wengeacute-met-biezen-eetkamerstoelen-nederland-60.html": {
 "shop": "smuk-collectables-roosendaal",
@@ -529275,7 +529662,7 @@ null
 null
 ]
 ],
-"price_checked": null
+"price_checked": "2026-12-28"
 },
 "pled-maarheeze:56279": {
 "shop": "pled-maarheeze",
@@ -534175,10 +534562,11 @@ null
 "baseline": false,
 "price_history": [
 [
-"2026-12-26",
-2250.0
+"2026-12-28",
+null
 ]
-]
+],
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/art-deco-stool-by-hendrik-wouda-black-lacquered-oak-1924": {
 "shop": "amsterdam-modernism-cruquius",
@@ -534289,10 +534677,11 @@ null
 "baseline": false,
 "price_history": [
 [
-"2026-12-27",
-2250.0
+"2026-12-28",
+null
 ]
-]
+],
+"price_checked": "2026-12-28"
 },
 "amsterdam-modernism-cruquius:/products/herbert-hirche-rosenthal-planter-metal-copper-mosaic-germany-1970s": {
 "shop": "amsterdam-modernism-cruquius",
