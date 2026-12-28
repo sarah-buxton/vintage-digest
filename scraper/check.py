@@ -83,7 +83,13 @@ def chrome_page():
             CHROME["play"] = sync_playwright().start()
             CHROME["browser"] = CHROME["play"].chromium.launch(channel="chrome")
             CHROME["page"] = CHROME["browser"].new_page()
-            CHROME["page"].goto(PAGE, wait_until="commit", timeout=30000)
+            CHROME["page"].route(PAGE, lambda r: r.fulfill(status=200, content_type="text/html", body="<!doctype html><title>check</title>"))
+            CHROME["page"].goto(PAGE, timeout=30000)
+            # Test the test: a photo that surely exists must show, one that surely doesn't must not.
+            good, bad = (PAGE.replace("none", n) for n in ("apple-touch-icon.png", "no-such-photo.png"))
+            answer = CHROME["page"].evaluate(IN_BROWSER, [good, bad])
+            if answer != {good: True, bad: False}:
+                raise RuntimeError(f"the photo test gives wrong answers: {answer}")
         except Exception as e:
             print(f"Chrome not available: {type(e).__name__}: {str(e)[:200]}")
             CHROME["page"] = None
@@ -149,6 +155,12 @@ def main():
     result = test_all(shown(i, rule_of[s]) for s, its in picked.items() for i in its if i.get("image"))
 
     fixed, rows, problems = 0, [], []
+    known = [ok for ok in result.values() if ok is not None]
+    if known and known.count(False) > 0.3 * len(known):
+        # So many at once means this check is at fault, not the shops: change nothing, say so.
+        problems.append({"shop": None, "kind": "check", "examples": [u for u, ok in result.items() if ok is False][:5],
+                         "text": f"{known.count(False)} of {len(known)} photos failed at once, so the photo check itself is probably wrong. No photos were changed."})
+        result = {u: None for u in result}
     for sid, its in picked.items():
         sstate = state["shops"][sid]
         bad = [i for i in its if i.get("image") and result.get(shown(i, rule_of[sid])) is False]
@@ -215,7 +227,7 @@ def main():
                                  ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     print(f"{totals}, {fixed} photos repaired, {len(problems)} problems left")
     for p in problems:
-        print(f"  [{p['shop']}] {p['kind']}: {p['text']}")
+        print(f"  [{p['shop']}] {p['kind']}: {p['text']} {p['examples'][:2]}")
 
 
 if __name__ == "__main__":
