@@ -443,8 +443,10 @@ def _piece_text(soup, h1):
     return text[:cut.start()] if cut else text
 
 
-def read_detail(url, fetch):
-    """Fill title, image, price and sold status from a product page."""
+def read_detail(url, fetch, strict=False):
+    """Fill title, image, price and sold status from a product page.
+    strict: only trust a price that is labelled as one, for shops whose feed already gave no price
+    (other amounts on such a page belong to related pieces or delivery)."""
     soup = BeautifulSoup(fetch(url), "html.parser")
     out = {}
     for tag in soup.find_all("script", type="application/ld+json"):
@@ -493,13 +495,17 @@ def read_detail(url, fetch):
     body = _piece_text(soup, h1)
     if not out.get("price"):
         asked = ON_REQUEST.search(body)
-        out["price"] = parse_price_text(body[:asked.start()] if asked else body)
+        text = body[:asked.start()] if asked else body
+        if strict:
+            label = LABEL_RE.search(text)
+            text = label.group(0) if label else ""
+        out["price"] = parse_price_text(text)
         band = re.search(r"price category:?\s*([\d.,]+)\s*[-–]\s*([\d.,]+)[^€\n]{0,12}eur", body[:600], re.I)
         if band and not out["price"]:  # H Gallery gives a price range instead of a price
             out["price_note"] = f"€ {band.group(1).rstrip('.,')} to {band.group(2).rstrip('.,')}"
     if "available" not in out:
         out["available"] = not (_sold_text((h1.get_text() if h1 else "") + " " + (out.get("title") or ""))
-                                or (not out.get("price") and page_says_sold(body[:3000], whole=False)))
+                                or (not out.get("price") and (page_says_sold(body[:3000], whole=False) or "SOLD OUT" in body[:400])))
     return {k: v for k, v in out.items() if v not in (None, "")}
 
 

@@ -28,9 +28,10 @@ OUT_FILE = ROOT / "docs" / "data.json"
 FULL_STOCK_READERS = {"shopify", "woo", "wp_posts", "lightspeed"}
 DETAIL_CAP_FIRST_RUN = 40    # product pages fetched per shop on its first run (missing photos fill in on later runs)
 DETAIL_CAP = 150             # ... and on later runs (new pieces, plus known ones still missing a photo)
+PRICE_ON_PAGE = {"html", "wp_posts", "woo"}
 PRICE_CAP = 300             # product pages opened per shop and run to look for a missing price
 PRICE_RECHECK_DAYS = 14     # a page that stated no price is looked at again after this
-SOLD_RULES = 2              # raise when sold-detection improves: the shop's old sold stock is then dropped quietly
+SOLD_RULES = 3              # raise when sold-detection improves: the shop's old sold stock is then dropped quietly
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
 
@@ -173,6 +174,14 @@ def run(today, fetch, only=None):
             traceback.print_exc()
             continue
 
+        if reader["type"] == "html" and sstate.get("sold_rules") != SOLD_RULES:
+            # Older versions could read a delivery cost as the price: one amount on many pieces. Read those again.
+            mine = [v for v in items.values() if v["shop"] == sid and v["status"] == "live" and v.get("price")]
+            count = collections.Counter(v["price"] for v in mine)
+            for v in mine:
+                if count[v["price"]] >= max(5, 0.08 * len(mine)):
+                    v.update(price=None, price_checked=None, price_history=[[today, None]])
+
         # Fetch product pages for items we have not seen before, then for known ones still without a price.
         cap = reader.get("detail_cap") or (DETAIL_CAP_FIRST_RUN if first_run else DETAIL_CAP)
         fetched = 0
@@ -200,15 +209,8 @@ def run(today, fetch, only=None):
             fetched += 1
 
         # Readers that build their list from listing pages never see a price there: open the page for it.
-        if reader["type"] == "html":
-            if sstate.get("sold_rules") != SOLD_RULES:
-                # Older versions could read a delivery cost as the price: one amount on many pieces. Read those again.
-                mine = [v for v in items.values() if v["shop"] == sid and v["status"] == "live" and v.get("price")]
-                count = collections.Counter(v["price"] for v in mine)
-                for v in mine:
-                    if count[v["price"]] >= max(5, 0.08 * len(mine)):
-                        v.update(price=None, price_checked=None, price_history=[[today, None]])
-
+        # Shops with a product feed can still keep a price or a sold notice only on the page itself.
+        if reader["type"] in PRICE_ON_PAGE:
             def due(it):
                 known = items.get(f"{sid}:{it['key']}") or {}
                 if known.get("sold_page"):
@@ -220,14 +222,14 @@ def run(today, fetch, only=None):
             random.Random(today).shuffle(queue_price)
             for it in queue_price[:PRICE_CAP]:
                 try:
-                    page = read_detail(it["url"], fetch)
+                    page = read_detail(it["url"], fetch, strict=reader["type"] != "html")
                 except Exception as e:
                     print(f"[{sid}] price page failed {it['url']}: {e}")
                     if http_status(e) == 429 or isinstance(e, Unreachable):
                         break
                     continue
                 it["_read"] = True
-                it.update({k: v for k, v in page.items() if k in ("price", "price_note", "available") or not it.get(k)})
+                it.update({k: page[k] for k in ("price", "price_note", "available", "image") if k in page and (k != "image" or not it.get("image"))})
                 fetched += 1
             if queue_price:
                 got = sum(1 for it in queue_price if it.get("price") or it.get("price_note"))
@@ -266,7 +268,7 @@ def run(today, fetch, only=None):
                 if prev["status"] == "live":
                     prev["sold_page"] = bool(it.get("_read"))  # its own page says so; the listing page may not
                     # From the shop's archive, sold before we ever saw it: not news, just drop it.
-                    archive = not prev.get("price") and prev.get("baseline") and (new_rules or not prev.get("price_checked"))
+                    archive = prev.get("baseline") and (new_rules or not (prev.get("price") or prev.get("price_checked")))
                     prev.update(status="gone") if archive else prev.update(status="sold", sold_on=today)
                 continue
             if prev.get("sold_page") and not it.get("_read"):
@@ -342,7 +344,7 @@ def write_page_data(shops, state, today):
         out_items.append({
             "id": iid, "shop": it["shop"], "title": it["title"], "url": it["url"], "image": image, "thumb": it.get("image") if image != it.get("image") and rule is None else None,
             "price": it.get("price"), "price_note": it.get("price_note"), "type": it["type"], "first_seen": it["first_seen"],
-            "price_read": bool(it.get("price") or it.get("price_note") or it.get("price_checked") or reader_of.get(it["shop"]) != "html"),
+            "price_read": bool(it.get("price") or it.get("price_note") or it.get("price_checked") or reader_of.get(it["shop"]) not in PRICE_ON_PAGE),
             "baseline": it.get("baseline", False), "status": it["status"], "sold_on": it.get("sold_on"),
             "was": max(hist) if len(hist) > 1 and it.get("price") and max(hist) > it["price"] else None,
             "price_changed": it["price_history"][-1][0] if len(it.get("price_history", [])) > 1 else None,

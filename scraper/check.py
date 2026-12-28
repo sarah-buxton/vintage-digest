@@ -1,8 +1,8 @@
 """Check the digest before it is published, and repair what can be repaired.
 
 Runs right after run.py, in the same job, so nothing is published unchecked.
-Photos are requested the way a browser would for a page on another website, because
-some shops answer a scraper but refuse to show their photos anywhere else.
+Photos are opened in a real Chrome, on the digest's own address, because some shops answer
+a scraper but don't let their photos show on another website.
 
 1. Photos: every piece from the last week plus a random sample of each shop is opened.
    If a shop's photos fail, other addresses for the same photo are tried and the one that
@@ -60,8 +60,43 @@ def loads(url):
         return None
 
 
+PAGE = "https://sarah-buxton.github.io/vintage-digest/none"  # the digest's address, but an empty page
+IN_BROWSER = """async urls => { const out = {}; let n = 0;
+  const one = u => new Promise(done => { const i = new Image(); i.referrerPolicy = "no-referrer";
+    const t = setTimeout(() => done(null), 20000);
+    i.onload = () => { clearTimeout(t); done(i.naturalWidth >= 40); }; i.onerror = () => { clearTimeout(t); done(false); }; i.src = u; });
+  const worker = async () => { while (n < urls.length) { const u = urls[n++]; out[u] = await one(u); } };
+  await Promise.all(Array.from({ length: 12 }, worker)); return out; }"""
+
+
+def in_chrome(urls):
+    """What Chrome shows, or None if Chrome isn't available here."""
+    try:
+        from playwright.sync_api import sync_playwright
+        out = {}
+        with sync_playwright() as p:
+            browser = p.chromium.launch(channel="chrome")
+            page = browser.new_page()
+            page.goto(PAGE)
+            for i in range(0, len(urls), 120):
+                out.update(page.evaluate(IN_BROWSER, urls[i:i + 120]))
+            browser.close()
+        return out
+    except Exception as e:
+        print(f"Chrome not used: {type(e).__name__}: {str(e)[:200]}")
+        return None
+
+
 def test_all(urls):
-    urls = list(dict.fromkeys(urls))
+    urls = [u for u in dict.fromkeys(urls) if u]
+    seen = in_chrome(urls) if urls else {}
+    if seen is not None:
+        # A photo Chrome couldn't show may be the shop's server being busy: only a clear answer counts.
+        doubt = [u for u, ok in seen.items() if ok is False]
+        with cf.ThreadPoolExecutor(8) as pool:
+            for u, ok in zip(doubt, pool.map(loads, doubt)):
+                seen[u] = None if ok is None else False
+        return seen
     with cf.ThreadPoolExecutor(12) as pool:
         return dict(zip(urls, pool.map(loads, urls)))
 
@@ -94,8 +129,8 @@ def main():
     fixed, rows, problems = 0, [], []
     for sid, its in picked.items():
         sstate = state["shops"][sid]
-        bad = [i for i in its if i.get("image") and result[shown(i, rule_of[sid])] is False]
-        tested = [i for i in its if i.get("image") and result[shown(i, rule_of[sid])] is not None]
+        bad = [i for i in its if i.get("image") and result.get(shown(i, rule_of[sid])) is False]
+        tested = [i for i in its if i.get("image") and result.get(shown(i, rule_of[sid])) is not None]
         if len(bad) >= 3 and len(bad) >= 0.5 * len(tested):  # the whole shop: find an address that works
             for rule in (None, *RULES):
                 trial = test_all(run.bigger_image(i["image"], rule) for i in bad[:4])
@@ -112,7 +147,7 @@ def main():
             except Exception:
                 found = None
             tries = [u for u in (it["image"], run.bigger_image(found), found) if u]
-            good = next((u for u in tries if loads(u)), None)
+            good = next((u for u in tries if test_all([u]).get(u)), None)
             if good:
                 it.update(image_fix=good, image_fix_for=it["image"])
                 fixed += 1
@@ -123,7 +158,7 @@ def main():
         no_photo = [i for i in live[sid] if not i.get("image")]
         no_price = [i for i in live[sid] if not i.get("price") and not i.get("price_note")]
         unread = [i for i in no_price if not i.get("price_checked")] if \
-            (sstate.get("detected") or next(s for s in shops if s["id"] == sid)["reader"])["type"] == "html" else []
+            (sstate.get("detected") or next(s for s in shops if s["id"] == sid)["reader"])["type"] in run.PRICE_ON_PAGE else []
         row = {"id": sid, "pieces": total, "photos_tested": len(tested), "photos_broken": len(still),
                "no_photo": len(no_photo), "no_price": len(no_price), "price_not_read_yet": len(unread)}
         rows.append(row)
