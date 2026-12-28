@@ -228,6 +228,11 @@ def main():
                 info["posted"] = posted
                 dated += 1
             listings[url] = {**info, "checked": today.isoformat()}
+            if not info.get("price") or "selency" in url:  # DEBUG
+                t = r.text
+                print("DBG", url[:90], r.status_code, len(t), re.findall(r"<title[^>]*>([^<]{0,80})", t)[:1],
+                      [t[max(0, x.start() - 50):x.end() + 60].replace("\n", " ") for x in re.finditer(r'(?i)[^a-z]price[^a-z]|[€$£]\\s?\\d', t)][:4],
+                      re.findall(r'https?://[^"\'\\\\ ]+?\\.(?:jpe?g|webp|png)', t)[:4])
             print(f"  {info.get('price', 'no price'):10} {'SOLD' if info.get('sold') else '    '} {url}")
             image = read_detail(url, lambda _u, text=r.text: text).get("image")
         except Exception as e:  # blocked, gone, timed out
