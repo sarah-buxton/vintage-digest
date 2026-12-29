@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "listings": 670,
  "ended": 195,
  "not_confirmed": 113,
@@ -684,7 +684,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de didn't let us read the page (403)"
+   "why": "ebay.de didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.ebay.de/itm/166469876792",
@@ -1452,7 +1452,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.it didn't let us read the page (403)"
+   "why": "ebay.it didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.ebay.it/itm/325828465318",
