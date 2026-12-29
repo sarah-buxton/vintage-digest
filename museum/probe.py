@@ -1,5 +1,4 @@
 import json,io,urllib.request,urllib.parse,subprocess,sys
-subprocess.run([sys.executable,'-m','pip','-q','install','pillow'])
 from PIL import Image
 Image.MAX_IMAGE_PIXELS=None
 UA={'User-Agent':'museum-picks (personal, github.com/sarah-buxton/vintage-digest)'}
