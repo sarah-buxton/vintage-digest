@@ -35,6 +35,7 @@ from readers import read_detail  # noqa: E402
 
 HEALTH = run.ROOT / "docs" / "health.json"
 RULES = ("as_is", "no_size", "wp_copy")
+MANY_SHOPS = 5       # more shops than this losing all their photos in one run: this machine is cut off from them, not broken photos
 SAMPLE, NEW_CAP = 8, 60
 IMAGE_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
@@ -162,6 +163,26 @@ def main():
         problems.append({"shop": None, "kind": "check", "examples": [u for u, ok in result.items() if ok is False][:5],
                          "text": f"{known.count(False)} of {len(known)} photos failed at once, so the photo check itself is probably wrong. No photos were changed."})
         result = {u: None for u in result}
+    # A shop moved to another photo address goes back to its normal, larger photos once those load again.
+    for sid, its in picked.items():
+        if rule_of[sid] and not fixed_rule.get(sid):
+            some = [i["image"] for i in its if i.get("image")][:4]
+            normal = test_all(run.bigger_image(u) for u in some)
+            if some and all(normal.get(run.bigger_image(u)) for u in some):
+                print(f"[{sid}] normal photos load again: {rule_of[sid]} dropped")
+                state["shops"][sid].pop("image_rule", None)
+                rule_of[sid] = None
+                result.update(test_all(shown(i, None) for i in its if i.get("image")))
+
+    def all_fail(sid):
+        seen = [ok for i in picked[sid] if i.get("image") and (ok := result.get(shown(i, rule_of[sid]))) is not None]
+        return seen.count(False) >= 3 and seen.count(False) >= 0.5 * len(seen)
+    down = [sid for sid in picked if all_fail(sid)]
+    if len(down) > MANY_SHOPS:
+        problems.append({"shop": None, "kind": "check", "examples": down,
+                         "text": f"The photos of {len(down)} shops failed at once, so the check probably couldn't reach them. Their photos were not changed."})
+        for sid in down:
+            result.update({shown(i, rule_of[sid]): None for i in picked[sid] if i.get("image")})
     for sid, its in picked.items():
         sstate = state["shops"][sid]
         bad = [i for i in its if i.get("image") and result.get(shown(i, rule_of[sid])) is False]
@@ -169,7 +190,7 @@ def main():
         if len(bad) >= 3 and len(bad) >= 0.5 * len(tested):  # the whole shop: find an address that works
             for rule in (None, *RULES):
                 trial = test_all(run.bigger_image(i["image"], rule) for i in bad[:4])
-                if rule != rule_of[sid] and all(trial.values()):
+                if rule != rule_of[sid] and trial and all(trial.values()):
                     sstate["image_rule"] = rule
                     print(f"[{sid}] photos fixed for the whole shop: {rule}")
                     fixed += len(bad)
