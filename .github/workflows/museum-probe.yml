@@ -1,0 +1,9 @@
+name: Museum probe
+on: {push: {branches: [museum-build], paths: ["museum/probe.py"]}}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u museum/probe.py
