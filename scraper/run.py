@@ -41,8 +41,9 @@ USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
 NEWEST_FIRST_READERS = {"shopify", "woo", "wp_posts"}
 FULL_EVERY_DAYS = 7
 
-# Never show these: clothes, accessories, paper ephemera, paint samples.
+# Never show these: clothes, accessories, paper ephemera, paint samples, and shop notices listed as if they were pieces.
 EXCLUDE = re.compile(
+    r"holiday break|^bezorgkosten\b|^shoppen zonder afspraak|"
     r"little greene|farbmuster|paint sample|"
     r"sun ?glasses|zonnebril|eyewear|t-?shirt|longsleeve|sweater|hoodie|cardigan|jumper|knitwear|"
     r"\bdress\b|\bjurk\b|trousers|\bjeans\b|\bskirt\b|blouse|\bjacket\b|\bscarf\b|\bsjaal\b|"

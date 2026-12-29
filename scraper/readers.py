@@ -490,6 +490,18 @@ def _beside_title(soup, title):
     return None, False
 
 
+def _sold_line(soup):
+    """SOLD or VERKOCHT on a line of its own in the piece's description, before any related pieces.
+    Menus and links (a shop's 'Sold' archive) don't count."""
+    for t in (soup.body or soup).find_all(string=True):
+        if RELATED.search(t):
+            return False
+        if re.fullmatch(r"\W*(sold|verkocht)\W*", INVISIBLE.sub("", t), re.I) \
+                and not t.find_parent(["a", "nav", "header", "footer", "li", "button", "option", "label"]):
+            return True
+    return False
+
+
 def _only_sold_above(soup, h1):
     """A 'Sold!' badge as the only text between the page's menu and the piece's name."""
     if h1 is None:
@@ -551,6 +563,7 @@ def read_detail(url, fetch, strict=False):
     for tag in soup(["script", "style", "noscript"]):
         tag.extract()
     beside, sold_beside = _beside_title(soup, out["title"])
+    sold_beside = sold_beside or _sold_line(soup)  # before _piece_text, which takes the page apart
     if beside and not strict and not out.get("price"):
         out["price"] = beside
     body = INVISIBLE.sub("", _piece_text(soup, h1))

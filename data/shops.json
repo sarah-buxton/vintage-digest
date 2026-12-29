@@ -979,7 +979,8 @@
    },
    "design_icons": true,
    "note": "WordPress.com blog. Reads its 'Te koop' (for sale) category pages; WordPress.com's data feed timed out.",
-   "country": "Netherlands"
+   "country": "Netherlands",
+   "rules": 4
   },
   {
    "id": "vintro-design-westmaas",
@@ -1427,7 +1428,7 @@
    },
    "design_icons": true,
    "country": "Netherlands",
-   "rules": 4
+   "rules": 5
   },
   {
    "id": "oker-vintage-interior-sint-oedenrode",
@@ -2680,7 +2681,8 @@
     "link_pattern": "themillenhouse\\.com/artworks/\\d+-[^/?#]+$"
    },
    "note": "Gallery: art plus design pieces. Prices aren't shown online (enquire only).",
-   "source": "Added by Sarah, 17 Dec 2026; address from themillenhouse.com footer"
+   "source": "Added by Sarah, 17 Dec 2026; address from themillenhouse.com footer",
+   "rules": 4
   }
  ]
 }
