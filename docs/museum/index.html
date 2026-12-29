@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Museum picks</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<style>
+  :root { --bg:#f6f4ef; --card:#fffdf9; --ink:#1d1c1a; --muted:#6d695f; --line:#e3dfd6; --tag:#ece8df; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif; }
+  header, main { max-width:1400px; margin:0 auto; padding-left:32px; padding-right:32px; }
+  header { padding-top:40px; }
+  h1 { font:400 44px/1.1 Georgia,"Times New Roman",serif; letter-spacing:-.01em; margin:0; }
+  h2 { font:400 24px/1.2 Georgia,serif; margin:44px 0 4px; }
+  .sub { color:var(--muted); margin:6px 0 0; max-width:75ch; }
+  .bar { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); margin-top:18px; }
+  .bar div { max-width:1400px; margin:0 auto; padding:12px 32px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  button, select { font:inherit; font-size:14px; min-height:36px; padding:5px 13px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink); cursor:pointer; }
+  button[aria-pressed=true] { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+  select { margin-left:auto; }
+  main { padding-bottom:70px; }
+  .grid { columns:300px; column-gap:22px; margin-top:16px; }
+  .top .grid { columns:400px; }
+  article { break-inside:avoid; margin:0 0 26px; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  article a.pic { display:block; background:var(--tag); }
+  article img { display:block; width:100%; height:auto; }
+  .b { padding:12px 14px 14px; }
+  .b h3 { font:400 18px/1.25 Georgia,serif; margin:0; }
+  .b p { margin:4px 0 0; } .m { color:var(--muted); font-size:13px; }
+  .links { display:flex; flex-wrap:wrap; gap:4px 16px; margin-top:10px !important; font-size:14px; }
+  a { color:inherit; }
+  @media (max-width:600px) { header, main { padding-left:16px; padding-right:16px; } .bar div { padding:10px 16px; } h1 { font-size:34px; } select { margin-left:0; } }
+</style>
+</head>
+<body>
+<header><h1>Museum picks</h1><p class="sub" id="sub">Loading…</p></header>
+<div class="bar"><div id="bar"></div></div>
+<main id="main"></main>
+<script>
+const $ = id => document.getElementById(id), KINDS = [["all","All"],["nude","Nudes"],["ink","Black and white"],["surprise","Surprises"]];
+const el = (t, props = {}, ...kids) => { const e = Object.assign(document.createElement(t), props); e.append(...kids); return e; };
+let kind = "all", edition, list = [];
+const niceDate = d => new Date(d + "T12:00").toLocaleDateString("en-GB", { day:"numeric", month:"long", year:"numeric" });
+function card(p) {
+  const link = (href, text) => el("a", { href, target:"_blank", rel:"noopener" }, text);
+  const pic = link(p.page, ""); pic.className = "pic";
+  pic.append(el("img", { src:p.thumb, loading:"lazy", alt:`${p.title}, ${p.artist}`, width:p.px[0], height:p.px[1] }));
+  return el("article", {}, pic, el("div", { className:"b" },
+    el("h3", {}, p.title), el("p", {}, [p.artist, p.date].filter(Boolean).join(", ")),
+    el("p", {}, p.why || ""),
+    el("p", { className:"m" }, `${p.medium}. ${p.museum}`),
+    el("p", { className:"m" }, `Original ${p.w_cm} x ${p.h_cm} cm. Prints well up to ${p.max_w} x ${p.max_h} cm. ${p.ppi90} ppi at 90% size (needs ${p.need}).`),
+    el("p", { className:"links" }, link(p.file, `Full-size file (${p.kind})`), link(p.page, "Museum page"))));
+}
+function draw() {
+  $("bar").replaceChildren(...KINDS.map(([k, t]) => { const n = k === "all" ? edition.items.length : edition.items.filter(p => p.cat === k).length;
+    return el("button", { onclick:() => { kind = k; draw(); }, ariaPressed:String(k === kind) }, `${t} ${n}`); }));
+  if (list.length > 1) { const s = el("select", { ariaLabel:"Edition", onchange:e => load(e.target.value) }, ...list.map(d => el("option", { value:d, selected:d === edition.date }, niceDate(d)))); $("bar").append(s); }
+  $("sub").textContent = `${edition.items.length} pictures, ${niceDate(edition.date)}. All free to print and large enough to print at 90% of their real size.`;
+  const show = edition.items.filter(p => kind === "all" || p.cat === kind), sec = (t, items, c) => items.length ? [el("section", { className:c || "" }, el("h2", {}, t), el("div", { className:"grid" }, ...items.map(card)))] : [];
+  $("main").replaceChildren(...sec("The six to look at first", show.filter(p => p.top), "top"), ...KINDS.slice(1).flatMap(([k, t]) => sec(t, show.filter(p => p.cat === k && !p.top))));
+}
+async function load(d) { edition = await (await fetch(`editions/${d}.json`)).json(); draw(); scrollTo(0, 0); }
+(async () => { try { list = await (await fetch("editions/index.json", { cache:"no-cache" })).json(); await load(list[0]); }
+  catch (e) { $("sub").textContent = "The pictures didn't load. Try refreshing the page."; } })();
+</script>
+</body>
+</html>

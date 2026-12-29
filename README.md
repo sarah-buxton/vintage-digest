@@ -39,3 +39,15 @@ Once every 7 days it reads every shop in full. That is when sold pieces and pric
 - Some shops keep sold pieces in an archive that looks like stock. Those are recognised by their category, address or a sold notice, and left out. Raise `SOLD_RULES` in `run.py` when this improves, so old archive pieces are dropped without being announced as sold today.
 - `image_rule` in a shop's state says how its photos are addressed when the normal way fails. Set it in `data/shops.json` to fix it by hand (Van Ons: its photos showed on GitHub but not in Sarah's browser).
 - A Claude scheduled task, "Digest check", reads both health files every evening and repairs the scraper.
+
+## Museum picks
+
+A separate page, `docs/museum/`, with its own files. It shares nothing with the vintage digest, so neither slows the other.
+
+- `museum/harvest.py`: gathers candidates from the Rijksmuseum, Cleveland, National Gallery of Art (Washington), SMK (Copenhagen) and the Met, through their public data. Run it with the "Museum candidates" workflow. Results and contact sheets go to the `museum-work` branch, which is overwritten each time.
+- `museum/common.py`: the rules. A picture must be marked public domain, its artist must have died 70+ years ago, and the file must reach 150 ppi at 90% of the real size (200 for pencil, pen and etching, 100 for works over 1 m).
+- `museum/publish.py`: publishes a chosen list as an edition and adds it to the record. It refuses anything already sent, including other copies of the same print.
+- `data/museum_sent.json`: the record of everything sent. Never delete it.
+- `docs/museum/editions/`: one file per edition.
+
+Each edition is 50: 15 female nudes, 20 black and white, 15 surprises, at most 3 by one artist, with 6 marked `top`.

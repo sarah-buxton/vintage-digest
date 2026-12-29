@@ -1,0 +1,402 @@
+[
+ {
+  "id": "rijks:RP-P-1946-42",
+  "artist": "Samuel Jessurun de Mesquita",
+  "title": "Vrouwelijk naakt achter vaas met aronskelken",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "4b670f1e3e3b2f1f",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-1951-885",
+  "artist": "Ernst Ludwig Kirchner",
+  "title": "Zittend naakt",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "13314d3d33230d0d",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-1946-120",
+  "artist": "Samuel Jessurun de Mesquita",
+  "title": "Zittend vrouwelijk naakt, met kousen aan",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "4d4b69517161554f",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-T-00-2715",
+  "artist": "Samuel Jessurun de Mesquita",
+  "title": "Reclining Female Nude",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "61271d39a9493656",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-1926-560",
+  "artist": "Simon Moulijn",
+  "title": "Zittend naaktmodel",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "f4874b23232b2ec8",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-T-2010-43-972-3",
+  "artist": "Leo Gestel",
+  "title": "Vrouwelijk naakt",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "69490d0d0b0d0d29",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1954.361",
+  "artist": "Edgar Degas",
+  "title": "Nude Woman Standing, Drying Herself",
+  "museum": "Cleveland Museum of Art",
+  "hash": "64647766d6426616",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1954.658",
+  "artist": "Suzanne Valadon",
+  "title": "Seated Female Nude",
+  "museum": "Cleveland Museum of Art",
+  "hash": "52c644c2022603b3",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1950.456",
+  "artist": "Amedeo Modigliani",
+  "title": "Reclining Female Nude",
+  "museum": "Cleveland Museum of Art",
+  "hash": "88c0c084808080a0",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1950.453",
+  "artist": "George Bellows",
+  "title": "Seated Female Nude (Emma Story Bellows)",
+  "museum": "Cleveland Museum of Art",
+  "hash": "1733231333331707",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1925.989",
+  "artist": "Auguste Rodin",
+  "title": "Two Figures",
+  "museum": "Cleveland Museum of Art",
+  "hash": "fafafafbfafab5d4",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:1994.60.49",
+  "artist": "Camille Pissarro",
+  "title": "Baigneuses",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "4639b8ace5693838",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KKS2014-20",
+  "artist": "J.A. Jerichau (II)",
+  "title": "Stående nøgen kvinde, set fra ryggen",
+  "museum": "SMK, Copenhagen",
+  "hash": "a287cbcbcbcacce0",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KKSr4504",
+  "artist": "Emile Othon Friesz",
+  "title": "Étude pour céramique Femme nue",
+  "museum": "SMK, Copenhagen",
+  "hash": "4d4f57564b494b05",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KKS9194",
+  "artist": "Isakson, Karl",
+  "title": "Nøgen, siddende kvindelig model",
+  "museum": "SMK, Copenhagen",
+  "hash": "4c0c2d7733733727",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:2012.92.706",
+  "artist": "Ernst Ludwig Kirchner",
+  "title": "Feelings",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "55476666c65799b1",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:2004.140.14",
+  "artist": "Paul Klee",
+  "title": "Ludwigstrasse",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "20212b471e286dec",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:2004.55.1",
+  "artist": "Paul Gauguin",
+  "title": "Maruru (Thank You)",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "6cb890d4b087a8c8",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:1991.210.75",
+  "artist": "Lovis Corinth",
+  "title": "Doppelbildnis mit Skelett (Double Portrait with Skeleton)",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "681f1c1c07111909",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1927.344.6",
+  "artist": "Odilon Redon",
+  "title": "Upon Awakening I Saw the Goddess of the Intelligible with Her Severe and Hard Profile",
+  "museum": "Cleveland Museum of Art",
+  "hash": "70791d3e767d3f07",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1990.6",
+  "artist": "Shibata Zeshin",
+  "title": "Sketch of Ibaraki-dōji",
+  "museum": "Cleveland Museum of Art",
+  "hash": "d8ccd68781e3a2a2",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1956.297",
+  "artist": "Ernst Ludwig Kirchner",
+  "title": "Wehrlin, Facing front",
+  "museum": "Cleveland Museum of Art",
+  "hash": "065255702832b28f",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1936.647",
+  "artist": "George Bellows",
+  "title": "A Knockout",
+  "museum": "Cleveland Museum of Art",
+  "hash": "799393476d71133b",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1958.344",
+  "artist": "Georges Seurat",
+  "title": "At the Concert Parisien",
+  "museum": "Cleveland Museum of Art",
+  "hash": "71714d6979707371",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-2010-221-484",
+  "artist": "Leo Gestel",
+  "title": "Reproductieprent boekomslag  \"l'Art Hollandais contemporain\" van Paul Fierens",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "5567232b291d1d59",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-T-1994-148",
+  "artist": "Reijer Stolk",
+  "title": "Cello-spelende vrouw",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "1337333131670717",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-1935-870",
+  "artist": "Julie de Graag",
+  "title": "Bloemkool",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "b00b1b0d252333c4",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-1968-288",
+  "artist": "Reijer Stolk",
+  "title": "Gezicht op het Höllengebergte met sneeuw",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "0827232b1f4d331c",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:28.81.7(3)",
+  "artist": "Odilon Redon",
+  "title": "I saw a flash of light, large and pale",
+  "museum": "The Met, New York",
+  "hash": "70490f1f5f4f4347",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:21.38.6",
+  "artist": "Paul Gauguin",
+  "title": "Auti Te Pape",
+  "museum": "The Met, New York",
+  "hash": "67e7c76736362627",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:56.121.34",
+  "artist": "Katsushika Hokusai",
+  "title": "Snails and Tawashi Scrubber",
+  "museum": "The Met, New York",
+  "hash": "42890f1e0d0d2301",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:36.12.7",
+  "artist": "Honoré Daumier",
+  "title": "Un Coup de Vent non Prédit par Mathieu (de la Drôme), Plate 1 of \"Croquis d'Hiver\"",
+  "museum": "The Met, New York",
+  "hash": "8d01216f1747ccd4",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:17.65.1",
+  "artist": "William Blake",
+  "title": "The Circle of the Lustful: Paolo and Francesca",
+  "museum": "The Met, New York",
+  "hash": "1b593e4e7e3f93d1",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KKSgb8818",
+  "artist": "Carl Bloch",
+  "title": "Båden ved broen",
+  "museum": "SMK, Copenhagen",
+  "hash": "7b79396d5b080000",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KKSgb8182",
+  "artist": "Albrecht Dürer",
+  "title": "Un homme dessinant une femme couchée",
+  "museum": "SMK, Copenhagen",
+  "hash": "6469efbd9a4ccccc",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KMS4585",
+  "artist": "Vilhelm Lundstrøm",
+  "title": "Siddende kvindelig model",
+  "museum": "SMK, Copenhagen",
+  "hash": "04383030189898c9",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KMS3766",
+  "artist": "Vilhelm Hammershøi",
+  "title": "Nøgen kvindelig model",
+  "museum": "SMK, Copenhagen",
+  "hash": "3374787070d09090",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KMS3872",
+  "artist": "Edvard Weie",
+  "title": "Stående kvindelig model",
+  "museum": "SMK, Copenhagen",
+  "hash": "de29282468705047",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "smk:KMSr28",
+  "artist": "André Derain",
+  "title": "Nøgen model med korslagte arme",
+  "museum": "SMK, Copenhagen",
+  "hash": "c2f8e1e0c2b694d8",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1954.55.6",
+  "artist": "Paul Gauguin",
+  "title": "Volpini Suite: Laundresses (Les Laveuses)",
+  "museum": "Cleveland Museum of Art",
+  "hash": "7161591f1b293121",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "cleveland:1930.180.b",
+  "artist": "Utagawa Hiroshige",
+  "title": "Mountain and River on the Kiso Road",
+  "museum": "Cleveland Museum of Art",
+  "hash": "e2b7a6a7ceacb4e8",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:1995.47.26.a",
+  "artist": "Paul Cezanne",
+  "title": "Roses in a Bottle [recto]",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "c8c905170f2d2b16",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:1942.5.36",
+  "artist": "Auguste Rodin",
+  "title": "Dancing Figure",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "6cec4d4d1b3b353d",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:1959.12.10",
+  "artist": "Edgar Degas",
+  "title": "Jockey",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "ad2c2e26039bd8e0",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "nga:1963.10.102",
+  "artist": "Paul Cezanne",
+  "title": "House of Père Lacroix",
+  "museum": "National Gallery of Art, Washington",
+  "hash": "e997367c5b78fdb9",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-1961-152",
+  "artist": "Ohara Koson",
+  "title": "Karper",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "495d7d6763071f2f",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "rijks:RP-P-1948-474",
+  "artist": "Käthe Kollwitz",
+  "title": "Portret van een onbekende vrouw met sinaasappel bij een lamp",
+  "museum": "Rijksmuseum, Amsterdam",
+  "hash": "4f73717971736f6f",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:JP2496",
+  "artist": "Utagawa Hiroshige",
+  "title": "Ashida Station",
+  "museum": "The Met, New York",
+  "hash": "6365650f39181f5d",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:JP745",
+  "artist": "Katsushika Hokusai",
+  "title": "Rooster, Hen and Chicken with Spiderwort",
+  "museum": "The Met, New York",
+  "hash": "6173c3e5454f1d15",
+  "sent": "2026-12-29"
+ },
+ {
+  "id": "met:JP3418",
+  "artist": "Katsushika Hokusai",
+  "title": "Poem by Sōsei Hōshi,  from the series One Hundred Poems Explained by the Nurse (Hyakunin isshu uba ga etoki)",
+  "museum": "The Met, New York",
+  "hash": "313e2e3d0d232841",
+  "sent": "2026-12-29"
+ }
+]
