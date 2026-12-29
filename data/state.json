@@ -83,7 +83,8 @@
 "last_count": 5,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "kollect-zaandam": {
 "baseline_done": true,
@@ -149,7 +150,8 @@
 "last_count": 90,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "papadante-de-kwakel": {
 "baseline_done": true,
@@ -171,7 +173,8 @@
 "last_count": 100,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "retro-studio-purmerend": {
 "baseline_done": true,
@@ -216,7 +219,8 @@
 "last_count": 441,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "calm-shapes-heiloo": {
 "baseline_done": true,
@@ -314,10 +318,10 @@
 "error": null,
 "last_run": "2026-12-29",
 "warning": null,
-"last_count": 156,
+"last_count": 147,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 4
 },
 "the-great-apple-appeltern": {
 "baseline_done": true,
@@ -371,10 +375,10 @@
 "error": null,
 "last_run": "2026-12-29",
 "warning": null,
-"last_count": 70,
+"last_count": 68,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 4
+"sold_rules": 5
 },
 "jean-michel-store-venlo": {
 "baseline_done": true,
@@ -404,7 +408,8 @@
 "last_count": 514,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "lev-lifestyle": {
 "baseline_done": true,
@@ -445,7 +450,8 @@
 "last_count": 338,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "vintage-hoarder": {
 "baseline_done": true,
@@ -568,7 +574,8 @@
 "last_count": 24,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "wereldspul-landsmeer": {
 "baseline_done": true,
@@ -710,7 +717,8 @@
 "last_count": 246,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "bespoke-vintage-design-gorinchem": {
 "baseline_done": true,
@@ -788,7 +796,8 @@
 "last_count": 40,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "finevintage-apeldoorn": {
 "baseline_done": true,
@@ -829,7 +838,8 @@
 "last_count": 194,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "rijp-vintage-haren": {
 "baseline_done": true,
@@ -885,7 +895,8 @@
 "last_count": 27,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "vintage-design-store-breda": {
 "baseline_done": true,
@@ -1288,7 +1299,8 @@
 "last_count": 126,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "retrospect-echt": {
 "baseline_done": true,
@@ -1525,7 +1537,8 @@
 "last_count": 46,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 4
+"sold_rules": 4,
+"image_rule": "wp_copy"
 },
 "puttenaers-diest": {
 "baseline_done": true,
@@ -1583,7 +1596,8 @@
 "last_count": 128,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "kristof-de-sy": {
 "baseline_done": true,
@@ -1706,7 +1720,8 @@
 "last_count": 144,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "gagarin-stuttgart": {
 "baseline_done": true,
@@ -1831,7 +1846,8 @@
 "last_count": 236,
 "unreachable": false,
 "last_ok": "2026-12-29",
-"sold_rules": 3
+"sold_rules": 3,
+"image_rule": "wp_copy"
 },
 "am-antwerp": {
 "baseline_done": true,
@@ -1861,11 +1877,11 @@
 "error": null,
 "warning": null,
 "last_run": "2026-12-29",
-"last_count": 80,
+"last_count": 75,
 "unreachable": false,
 "last_ok": "2026-12-29",
 "image_rule": "wp_copy",
-"sold_rules": 3
+"sold_rules": 4
 },
 "objekt-asperen": {
 "baseline_done": true,
@@ -141865,7 +141881,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -163730,7 +163746,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-11",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -211792,7 +211808,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": false,
 "price_history": [
 [
@@ -246262,7 +246278,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -267839,7 +267855,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9588-bernard-aubertin-monocromo-rosso-1961": {
 "shop": "the-millen-house-amsterdam",
@@ -267859,7 +267875,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9548-christiaan-paul-damste-metal-sculpture-ca.-1980": {
 "shop": "the-millen-house-amsterdam",
@@ -267879,7 +267895,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9614-jo-andersson-funkylicious-gold-2026": {
 "shop": "the-millen-house-amsterdam",
@@ -267899,7 +267915,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9600-carel-visser-tweelingzusters-1991": {
 "shop": "the-millen-house-amsterdam",
@@ -268033,7 +268049,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9461-man-ray-le-cadeau-1921-1974": {
 "shop": "the-millen-house-amsterdam",
@@ -268072,7 +268088,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9406-harry-bertoia-untitled-mushroom-ca.-1960": {
 "shop": "the-millen-house-amsterdam",
@@ -268111,7 +268127,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9428-theodor-schokker-untitled-2011": {
 "shop": "the-millen-house-amsterdam",
@@ -268131,7 +268147,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9543-christiaan-paul-damste-wooden-relief-ca.-1975": {
 "shop": "the-millen-house-amsterdam",
@@ -268143,7 +268159,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-17",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -268151,7 +268167,8 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "the-millen-house-amsterdam:/artworks/9552-christiaan-paul-damste-metal-sculpture-ca.-1980": {
 "shop": "the-millen-house-amsterdam",
@@ -268228,7 +268245,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9615-romeo-mignot-hodges-riven-box-lamp-floor-2026": {
 "shop": "the-millen-house-amsterdam",
@@ -268248,7 +268265,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9541-christiaan-paul-damste-wooden-relief-ca.-1975": {
 "shop": "the-millen-house-amsterdam",
@@ -268268,7 +268285,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9554-christiaan-paul-damste-metal-sculpture-floor-ca.-1970": {
 "shop": "the-millen-house-amsterdam",
@@ -268307,7 +268324,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9581-natasja-alers-buste-2026": {
 "shop": "the-millen-house-amsterdam",
@@ -268327,7 +268344,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9546-christiaan-paul-damste-metal-sculpture-ca.-1970": {
 "shop": "the-millen-house-amsterdam",
@@ -268339,7 +268356,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-12-17",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -268347,7 +268364,8 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "the-millen-house-amsterdam:/artworks/9605-romeo-mignot-hodges-riven-box-lamp-small-2026": {
 "shop": "the-millen-house-amsterdam",
@@ -268367,7 +268385,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9538-christiaan-paul-damste-wooden-relief-ca.-1975": {
 "shop": "the-millen-house-amsterdam",
@@ -268406,7 +268424,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9559-gert-wessels-table-2026": {
 "shop": "the-millen-house-amsterdam",
@@ -268445,7 +268463,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9565-govert-flint-air-2025": {
 "shop": "the-millen-house-amsterdam",
@@ -268484,7 +268502,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9572-rosa-sheperd-small-curve-2024": {
 "shop": "the-millen-house-amsterdam",
@@ -268523,7 +268541,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9556-gert-wessels-object-9-2022-2026": {
 "shop": "the-millen-house-amsterdam",
@@ -268543,7 +268561,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9583-natasja-alers-nipplevase-_-5-2022": {
 "shop": "the-millen-house-amsterdam",
@@ -268563,7 +268581,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9602-carel-visser-boom-1993": {
 "shop": "the-millen-house-amsterdam",
@@ -268603,7 +268621,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9576-nina-van-bart-intersection-2017-onwards": {
 "shop": "the-millen-house-amsterdam",
@@ -268643,7 +268661,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9563-franz-west-kraavik-waande-1997": {
 "shop": "the-millen-house-amsterdam",
@@ -268663,7 +268681,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9603-robert-mangold-a-book-of-silk-screen-prints-multiple-panel-1992": {
 "shop": "the-millen-house-amsterdam",
@@ -268683,7 +268701,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9592-arman-accumulation-de-violons-1985": {
 "shop": "the-millen-house-amsterdam",
@@ -268703,7 +268721,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9550-christiaan-paul-damste-ruit-duplicate-ca.-1975": {
 "shop": "the-millen-house-amsterdam",
@@ -268723,7 +268741,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9611-jo-andersson-dill-pickle-2026": {
 "shop": "the-millen-house-amsterdam",
@@ -268743,7 +268761,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9562-jan-fabre-ilad-of-the-bic-art-1980-2007": {
 "shop": "the-millen-house-amsterdam",
@@ -268763,7 +268781,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9549-christiaan-paul-damste-ruit-1974": {
 "shop": "the-millen-house-amsterdam",
@@ -268783,7 +268801,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9607-kwok-hoi-chan-sz15-1973": {
 "shop": "the-millen-house-amsterdam",
@@ -268803,7 +268821,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9590-enzo-mari-java-1969": {
 "shop": "the-millen-house-amsterdam",
@@ -268823,7 +268841,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9584-joop-vreugdenhil-compositie-1964": {
 "shop": "the-millen-house-amsterdam",
@@ -268843,7 +268861,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9580-gio-ponti-devil-mask-1956": {
 "shop": "the-millen-house-amsterdam",
@@ -268895,7 +268913,7 @@ null
 "type": "Other",
 "first_seen": "2026-12-17",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -268903,7 +268921,8 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "the-millen-house-amsterdam:/artworks/9509-francoise-van-de-bosch-tweedelig-kussenobject-ca.-1975": {
 "shop": "the-millen-house-amsterdam",
@@ -268943,7 +268962,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9526-arnaldo-pomodoro-tecno-25-years-1979": {
 "shop": "the-millen-house-amsterdam",
@@ -269023,7 +269042,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9508-marcel-breuer-wassily-chair-model-b3-1928-exc.-1960s": {
 "shop": "the-millen-house-amsterdam",
@@ -269043,7 +269062,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9462-clara-schweers-affin-sp.003-2025": {
 "shop": "the-millen-house-amsterdam",
@@ -269075,7 +269094,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-12-17",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -269083,7 +269102,8 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "the-millen-house-amsterdam:/artworks/9531-mart-de-houwer-untitled-6-times-paper-ca.-1990": {
 "shop": "the-millen-house-amsterdam",
@@ -269163,7 +269183,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "the-millen-house-amsterdam:/artworks/9473-mart-de-houwer-untitled-ca.-1980": {
 "shop": "the-millen-house-amsterdam",
@@ -269275,7 +269295,7 @@ null
 "type": "Decor & art",
 "first_seen": "2026-12-17",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -269283,7 +269303,8 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "the-millen-house-amsterdam:/artworks/9566-leo-maher-bee-orchid-2023": {
 "shop": "the-millen-house-amsterdam",
@@ -304459,7 +304480,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -304468,7 +304489,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "smuk-collectables-roosendaal:/ceramano-koralle-w-germany-vazen-hans-welling-601.html": {
 "shop": "smuk-collectables-roosendaal",
@@ -305688,7 +305710,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -305697,7 +305719,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "smuk-collectables-roosendaal:/rustiek-eikenhouten-bijzettafel-scandinavieuml-30.html": {
 "shop": "smuk-collectables-roosendaal",
@@ -309345,7 +309368,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "van-ons-nederhemert:/2023/11/15/deens-design-witte-hanglamp-met-paars-detail-van-formlight-2": {
 "shop": "van-ons-nederhemert",
@@ -309750,7 +309773,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "van-ons-nederhemert:/2019/06/17/deense-teak-houten-schommelstoel": {
 "shop": "van-ons-nederhemert",
@@ -310160,7 +310183,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310169,7 +310192,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "van-ons-nederhemert:/2016/01/02/vintage-deens-design-houten-kandelaars": {
 "shop": "van-ons-nederhemert",
@@ -310200,7 +310224,7 @@ null
 "type": "Other",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310209,7 +310233,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "van-ons-nederhemert:/2015/12/08/deens-design-ladenkastje-2": {
 "shop": "van-ons-nederhemert",
@@ -310220,7 +310245,7 @@ null
 "type": "Storage",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310229,7 +310254,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "van-ons-nederhemert:/2015/11/20/eames-hang-it-all": {
 "shop": "van-ons-nederhemert",
@@ -310260,7 +310286,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310269,7 +310295,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "van-ons-nederhemert:/2015/01/24/vintage-grijs-deens-design-wandlampje": {
 "shop": "van-ons-nederhemert",
@@ -310280,7 +310307,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310289,7 +310316,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "van-ons-nederhemert:/2015/01/05/hoogervorst-voor-anvia-buigarm-wandlamp": {
 "shop": "van-ons-nederhemert",
@@ -310300,7 +310328,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310309,7 +310337,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "van-ons-nederhemert:/2014/10/05/twee-vintage-zwarte-stilnovo-stijl-wandlampjes": {
 "shop": "van-ons-nederhemert",
@@ -310320,7 +310349,7 @@ null
 "type": "Lighting",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310329,7 +310358,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "van-ons-nederhemert:/2014/04/05/wim-rietveld-kasten-voor-gispen-model-no-663": {
 "shop": "van-ons-nederhemert",
@@ -310340,7 +310370,7 @@ null
 "type": "Storage",
 "first_seen": "2026-11-20",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "gone",
 "baseline": true,
 "price_history": [
 [
@@ -310349,7 +310379,8 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true
 },
 "amsterdam-modernism-cruquius:/products/1920s-art-deco-armchairs-by-napoleon-le-grand-oak-macassar-ebony": {
 "shop": "amsterdam-modernism-cruquius",
@@ -310708,7 +310739,7 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-29"
 },
 "van-ons-nederhemert:/2013/04/21/tjerk-reijenga-vintage-pilastro-wandmeubel": {
 "shop": "van-ons-nederhemert",
@@ -310719,7 +310750,7 @@ null
 "type": "Storage",
 "first_seen": "2026-11-27",
 "last_seen": "2026-12-29",
-"status": "live",
+"status": "sold",
 "baseline": false,
 "price_history": [
 [
@@ -310728,7 +310759,9 @@ null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_page": true,
+"sold_on": "2026-12-29"
 },
 "amsterdam-modernism-cruquius:/products/two-art-deco-amsterdamse-school-lounge-chairs-by-daniel-van-dorp-1920s": {
 "shop": "amsterdam-modernism-cruquius",

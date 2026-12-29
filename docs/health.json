@@ -1,15 +1,26 @@
 {
  "generated": "2026-12-29",
  "totals": {
-  "pieces": 19739,
-  "photos_tested": 1080,
+  "pieces": 19719,
+  "photos_tested": 909,
   "photos_broken": 0,
   "no_photo": 0,
-  "no_price": 1566,
+  "no_price": 1546,
   "price_not_read_yet": 54,
-  "photos_repaired": 0
+  "photos_repaired": 193
  },
- "problems": [],
+ "problems": [
+  {
+   "shop": "beton-brut",
+   "kind": "photo",
+   "examples": [
+    "https://betonbrut.co.uk/salvino-marsura-marea-mattutina-curtain-stopper/",
+    "https://betonbrut.co.uk/salvino-marsura-mascherina-sculpture/",
+    "https://betonbrut.co.uk/salvino-marsura-onde-candelabra/"
+   ],
+   "text": "design shop: 6 of 6 pieces without a working photo"
+  }
+ ],
  "shops": [
   {
    "id": "brocanteurs-amsterdam",
@@ -103,11 +114,11 @@
   },
   {
    "id": "de-vreugde-design-wilnis",
-   "pieces": 441,
+   "pieces": 440,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -167,7 +178,7 @@
   {
    "id": "jean-michel-store-venlo",
    "pieces": 151,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -203,7 +214,7 @@
   {
    "id": "studio-nine-design-roosendaal",
    "pieces": 126,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -284,7 +295,7 @@
   {
    "id": "oldenbeuving-vintage-design-den-haag",
    "pieces": 1091,
-   "photos_tested": 20,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
@@ -374,7 +385,7 @@
   {
    "id": "vintage-design-store-breda",
    "pieces": 172,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -383,7 +394,7 @@
   {
    "id": "55concept-wilp",
    "pieces": 173,
-   "photos_tested": 11,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -392,7 +403,7 @@
   {
    "id": "vonvintage-eu-udenhout",
    "pieces": 69,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -418,17 +429,17 @@
   },
   {
    "id": "decennia-design-tilburg",
-   "pieces": 1045,
+   "pieces": 1044,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 2,
+   "no_price": 1,
    "price_not_read_yet": 0
   },
   {
    "id": "svenska-fynd-zutphen",
    "pieces": 68,
-   "photos_tested": 12,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
@@ -436,11 +447,11 @@
   },
   {
    "id": "huis-van-geluk-zierikzee",
-   "pieces": 24,
+   "pieces": 23,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -473,7 +484,7 @@
   {
    "id": "holder-interiors-gytsjerk",
    "pieces": 6,
-   "photos_tested": 6,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -527,7 +538,7 @@
   {
    "id": "studio-alium-sittard",
    "pieces": 20,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -554,7 +565,7 @@
   {
    "id": "meneer-en-mevrouw-de-boer-utrecht",
    "pieces": 47,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -563,7 +574,7 @@
   {
    "id": "retrorevolution-nl-woudenberg",
    "pieces": 17,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -644,7 +655,7 @@
   {
    "id": "veenbrink-design-den-bosch",
    "pieces": 6,
-   "photos_tested": 6,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -653,7 +664,7 @@
   {
    "id": "kristof-de-sy",
    "pieces": 33,
-   "photos_tested": 10,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 8,
@@ -662,7 +673,7 @@
   {
    "id": "modern-living-antwerp",
    "pieces": 96,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
@@ -680,7 +691,7 @@
   {
    "id": "7th-sense-furniture-essen",
    "pieces": 6,
-   "photos_tested": 6,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 6,
@@ -706,11 +717,11 @@
   },
   {
    "id": "galerie-gaudium-wilnis",
-   "pieces": 236,
+   "pieces": 235,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -733,11 +744,11 @@
   },
   {
    "id": "the-millen-house-amsterdam",
-   "pieces": 80,
+   "pieces": 75,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 41,
+   "no_price": 36,
    "price_not_read_yet": 0
   },
   {
@@ -761,7 +772,7 @@
   {
    "id": "gagarin-stuttgart",
    "pieces": 53,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
@@ -788,7 +799,7 @@
   {
    "id": "joink-eemnes",
    "pieces": 74,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 23,
@@ -805,11 +816,11 @@
   },
   {
    "id": "smuk-collectables-roosendaal",
-   "pieces": 70,
+   "pieces": 68,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 2,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -823,11 +834,11 @@
   },
   {
    "id": "van-ons-nederhemert",
-   "pieces": 156,
+   "pieces": 147,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 12,
+   "no_price": 3,
    "price_not_read_yet": 0
   },
   {
@@ -950,7 +961,7 @@
   {
    "id": "massmoderndesign-roosendaal",
    "pieces": 799,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 27,
@@ -1004,7 +1015,7 @@
   {
    "id": "objekt-asperen",
    "pieces": 207,
-   "photos_tested": 12,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 13,
