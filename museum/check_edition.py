@@ -8,24 +8,29 @@ KEEP_COPY = ("SMK",)
 S = requests.Session(); S.headers["User-Agent"] = "museum-picks (personal use; github.com/sarah-buxton/vintage-digest)"
 M = C.ROOT / "docs" / "museum"; date = json.loads((M / "editions" / "index.json").read_text())[0]
 F = M / "editions" / f"{date}.json"; ed = json.loads(F.read_text()); problems = []
-def fetch(u, tries=6):
+DOWN = set()
+def fetch(u, tries=3):
+    host = u.split("/")[2]
+    if host in DOWN: raise RuntimeError("server not answering")
     for i in range(tries):
         try:
-            r = S.get(u, timeout=180)
+            r = S.get(u, timeout=60)
             if r.status_code == 200: return r.content
             why = r.status_code
         except requests.RequestException as e: why = type(e).__name__
-        time.sleep(15 * (i + 1))
+        time.sleep(10)
+    if not isinstance(why, int) or why >= 500: DOWN.add(host)
     raise RuntimeError(why)
 for p in ed["items"]:
-    if p["museum"].startswith(KEEP_COPY) and p["thumb"].startswith("http"):
+    src = p.get("thumb_src") or p["thumb"]
+    if p["museum"].startswith(KEEP_COPY) and (p["thumb"].startswith("http") or p.get("small")):
         try:
-            im = Image.open(io.BytesIO(fetch(p["thumb"]))).convert("RGB"); im.thumbnail((900, 900))
-            out = M / "img" / f"{C.norm(p['id']).replace(' ', '-')}.jpg"; out.parent.mkdir(exist_ok=True); im.save(out, quality=82); p["thumb"] = "img/" + out.name
+            im = Image.open(io.BytesIO(fetch(src))).convert("RGB"); im.thumbnail((900, 900))
+            out = M / "img" / f"{C.norm(p['id']).replace(' ', '-')}.jpg"; out.parent.mkdir(exist_ok=True); im.save(out, quality=82); p["thumb"] = "img/" + out.name; p["thumb_src"] = src; p.pop("small", None)
         except Exception as e: problems.append(f"{p['id']}: display picture not reachable ({e})")
     if p["kind"] != "JPG": continue
     try:
-        w, h = Image.open(io.BytesIO(fetch(p["file"], 4))).size
+        w, h = Image.open(io.BytesIO(fetch(p["file"]))).size
         if abs(w - p["px"][0]) > 2 or abs(h - p["px"][1]) > 2:
             q = C.quality(w, h, [(p["w_cm"], p["h_cm"])], p["medium"]) or {"ok": False}
             print("corrected", p["id"], p["px"], "->", [w, h], q); p["px"] = [w, h]

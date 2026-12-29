@@ -312,7 +312,7 @@
    "date": "1912",
    "medium": "Pencil",
    "page": "https://open.smk.dk/artwork/image/KKS2014-20",
-   "thumb": "https://iip.smk.dk/iiif/jp2/8w32r8135_KKS2014_20.TIF.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kks2014-20.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi84dzMycjgxMzVfS0tTMjAxNF8yMC5USUYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTMjAxNC0yMCIsIm51bSI6IiJ9XQ==/KKS2014-20.jpg",
    "kind": "JPG",
    "px": [
@@ -326,7 +326,9 @@
    "max_w": 38,
    "max_h": 50,
    "cat": "nude",
-   "why": "A quick pencil note that still has weight."
+   "why": "A quick pencil note that still has weight.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/8w32r8135_KKS2014_20.TIF.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "smk:KKSr4504",
@@ -337,7 +339,7 @@
    "date": "1907-1908",
    "medium": "Brush and blue watercolour over pencil",
    "page": "https://open.smk.dk/artwork/image/KKSr4504",
-   "thumb": "https://iip.smk.dk/iiif/jp2/db78tg62z_KKSr4504_crop.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kksr4504.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9kYjc4dGc2MnpfS0tTcjQ1MDRfY3JvcC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS0tTcjQ1MDQiLCJudW0iOiIifV0=/KKSr4504.jpg",
    "kind": "JPG",
    "px": [
@@ -351,7 +353,9 @@
    "max_w": 38,
    "max_h": 47,
    "cat": "nude",
-   "why": "Brush drawing in blue instead of black."
+   "why": "Brush drawing in blue instead of black.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/db78tg62z_KKSr4504_crop.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "smk:KKS9194",
@@ -362,7 +366,7 @@
    "date": "1905-1907",
    "medium": "Brush and violet ink",
    "page": "https://open.smk.dk/artwork/image/KKS9194",
-   "thumb": "https://iip.smk.dk/iiif/jp2/zs25xc27s_pc4_-_22-11-05_-_034.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kks9194.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi96czI1eGMyN3NfcGM0Xy1fMjItMTEtMDVfLV8wMzQudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktLUzkxOTQiLCJudW0iOiIifV0=/KKS9194.jpg",
    "kind": "JPG",
    "px": [
@@ -376,7 +380,9 @@
    "max_w": 32,
    "max_h": 47,
    "cat": "nude",
-   "why": "Five or six wet strokes of violet ink."
+   "why": "Five or six wet strokes of violet ink.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/zs25xc27s_pc4_-_22-11-05_-_034.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "nga:2012.92.706",
@@ -840,7 +846,7 @@
    "date": "1887",
    "medium": "Etching and drypoint",
    "page": "https://open.smk.dk/artwork/image/KKSgb8818",
-   "thumb": "https://iip.smk.dk/iiif/jp2/rj430867q_kksgb8818.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kksgb8818.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9yajQzMDg2N3Ffa2tzZ2I4ODE4LnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjg4MTgiLCJudW0iOiIifV0=/KKSgb8818.jpg",
    "kind": "JPG",
    "px": [
@@ -854,7 +860,9 @@
    "max_w": 98,
    "max_h": 64,
    "cat": "ink",
-   "why": "Quiet Danish sea with a very sharp file."
+   "why": "Quiet Danish sea with a very sharp file.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/rj430867q_kksgb8818.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "smk:KKSgb8182",
@@ -865,7 +873,7 @@
    "date": "1500-1524",
    "medium": "Woodcut",
    "page": "https://open.smk.dk/artwork/image/KKSgb8182",
-   "thumb": "https://iip.smk.dk/iiif/jp2/zk51vm37g_kksgb8182.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kksgb8182.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi96azUxdm0zN2dfa2tzZ2I4MTgyLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLS1NnYjgxODIiLCJudW0iOiIifV0=/KKSgb8182.jpg",
    "kind": "JPG",
    "px": [
@@ -879,7 +887,9 @@
    "max_w": 115,
    "max_h": 43,
    "cat": "ink",
-   "why": "A picture about looking, and who gets to look."
+   "why": "A picture about looking, and who gets to look.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/zk51vm37g_kksgb8182.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "smk:KMS4585",
@@ -890,7 +900,7 @@
    "date": "1950",
    "medium": "Oil on canvas",
    "page": "https://open.smk.dk/artwork/image/KMS4585",
-   "thumb": "https://iip.smk.dk/iiif/jp2/hm50tw16p_KMSKMS4585.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kms4585.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9obTUwdHcxNnBfS01TS01TNDU4NS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNDU4NSIsIm51bSI6IiJ9XQ==/KMS4585.jpg",
    "kind": "JPG",
    "px": [
@@ -905,7 +915,9 @@
    "max_h": 170,
    "cat": "surprise",
    "why": "Flat colour and no face. Big enough to be the main picture in a room.",
-   "top": true
+   "top": true,
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/hm50tw16p_KMSKMS4585.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "smk:KMS3766",
@@ -916,7 +928,7 @@
    "date": "1889",
    "medium": "Oil on canvas",
    "page": "https://open.smk.dk/artwork/image/KMS3766",
-   "thumb": "https://iip.smk.dk/iiif/jp2/2r36v2063_KMS3766.tif.reconstructed-crop.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kms3766.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8ycjM2djIwNjNfS01TMzc2Ni50aWYucmVjb25zdHJ1Y3RlZC1jcm9wLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMzNzY2IiwibnVtIjoiIn1d/KMS3766.jpg",
    "kind": "JPG",
    "px": [
@@ -930,7 +942,9 @@
    "max_w": 85,
    "max_h": 115,
    "cat": "surprise",
-   "why": "A nude painted almost entirely in greys."
+   "why": "A nude painted almost entirely in greys.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/2r36v2063_KMS3766.tif.reconstructed-crop.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "smk:KMS3872",
@@ -941,7 +955,7 @@
    "date": "1923",
    "medium": "Oil on canvas",
    "page": "https://open.smk.dk/artwork/image/KMS3872",
-   "thumb": "https://iip.smk.dk/iiif/jp2/hh63t1547_kms3872.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kms3872.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9oaDYzdDE1NDdfa21zMzg3Mi50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMzg3MiIsIm51bSI6IiJ9XQ==/KMS3872.jpg",
    "kind": "JPG",
    "px": [
@@ -955,7 +969,9 @@
    "max_w": 106,
    "max_h": 132,
    "cat": "surprise",
-   "why": "Bruised reds and greens, with the studio folding in around her."
+   "why": "Bruised reds and greens, with the studio folding in around her.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/hh63t1547_kms3872.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "smk:KMSr28",
@@ -966,7 +982,7 @@
    "date": "1924",
    "medium": "Oil on canvas",
    "page": "https://open.smk.dk/artwork/image/KMSr28",
-   "thumb": "https://iip.smk.dk/iiif/jp2/1544bs22v_KMSr28.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "thumb": "img/smk-kmsr28.jpg",
    "file": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xNTQ0YnMyMnZfS01TcjI4LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVNyMjgiLCJudW0iOiIifV0=/KMSr28.jpg",
    "kind": "JPG",
    "px": [
@@ -980,7 +996,9 @@
    "max_w": 70,
    "max_h": 86,
    "cat": "surprise",
-   "why": "Dark, solid and not trying to please."
+   "why": "Dark, solid and not trying to please.",
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/1544bs22v_KMSr28.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
+   "small": true
   },
   {
    "id": "cleveland:1954.55.6",
