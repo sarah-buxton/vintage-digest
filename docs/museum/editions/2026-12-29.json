@@ -115,15 +115,15 @@
    "file": "https://iiif.micr.io/cwRJf/full/max/0/default.jpg",
    "kind": "JPG",
    "px": [
-    5552,
-    7758
+    5498,
+    7683
    ],
    "w_cm": 30.0,
    "h_cm": 42.5,
-   "ppi90": 515,
+   "ppi90": 510,
    "need": 150,
-   "max_w": 94,
-   "max_h": 131,
+   "max_w": 93,
+   "max_h": 130,
    "cat": "nude",
    "why": "Loose ink-like washes with a very direct pose."
   },
@@ -327,8 +327,7 @@
    "max_h": 50,
    "cat": "nude",
    "why": "A quick pencil note that still has weight.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/8w32r8135_KKS2014_20.TIF.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/8w32r8135_KKS2014_20.TIF.reconstructed.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "smk:KKSr4504",
@@ -354,8 +353,7 @@
    "max_h": 47,
    "cat": "nude",
    "why": "Brush drawing in blue instead of black.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/db78tg62z_KKSr4504_crop.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/db78tg62z_KKSr4504_crop.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "smk:KKS9194",
@@ -381,8 +379,7 @@
    "max_h": 47,
    "cat": "nude",
    "why": "Five or six wet strokes of violet ink.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/zs25xc27s_pc4_-_22-11-05_-_034.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/zs25xc27s_pc4_-_22-11-05_-_034.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "nga:2012.92.706",
@@ -861,8 +858,7 @@
    "max_h": 64,
    "cat": "ink",
    "why": "Quiet Danish sea with a very sharp file.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/rj430867q_kksgb8818.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/rj430867q_kksgb8818.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "smk:KKSgb8182",
@@ -888,8 +884,7 @@
    "max_h": 43,
    "cat": "ink",
    "why": "A picture about looking, and who gets to look.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/zk51vm37g_kksgb8182.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/zk51vm37g_kksgb8182.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "smk:KMS4585",
@@ -916,8 +911,7 @@
    "cat": "surprise",
    "why": "Flat colour and no face. Big enough to be the main picture in a room.",
    "top": true,
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/hm50tw16p_KMSKMS4585.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/hm50tw16p_KMSKMS4585.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "smk:KMS3766",
@@ -943,8 +937,7 @@
    "max_h": 115,
    "cat": "surprise",
    "why": "A nude painted almost entirely in greys.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/2r36v2063_KMS3766.tif.reconstructed-crop.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/2r36v2063_KMS3766.tif.reconstructed-crop.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "smk:KMS3872",
@@ -970,8 +963,7 @@
    "max_h": 132,
    "cat": "surprise",
    "why": "Bruised reds and greens, with the studio folding in around her.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/hh63t1547_kms3872.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/hh63t1547_kms3872.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "smk:KMSr28",
@@ -997,8 +989,7 @@
    "max_h": 86,
    "cat": "surprise",
    "why": "Dark, solid and not trying to please.",
-   "thumb_src": "https://iip.smk.dk/iiif/jp2/1544bs22v_KMSr28.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg",
-   "small": true
+   "thumb_src": "https://iip.smk.dk/iiif/jp2/1544bs22v_KMSr28.tif.reconstructed.tif.jp2/full/!900,900/0/default.jpg"
   },
   {
    "id": "cleveland:1954.55.6",
