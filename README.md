@@ -47,6 +47,7 @@ A separate page, `docs/museum/`, with its own files. It shares nothing with the 
 - `museum/harvest.py`: gathers candidates from the Rijksmuseum, Cleveland, National Gallery of Art (Washington), SMK (Copenhagen) and the Met, through their public data. Run it with the "Museum candidates" workflow. Results and contact sheets go to the `museum-work` branch, which is overwritten each time.
 - `museum/common.py`: the rules. A picture must be marked public domain, its artist must have died 70+ years ago, and the file must reach 150 ppi at 90% of the real size (200 for pencil, pen and etching, 100 for works over 1 m).
 - `museum/publish.py`: publishes a chosen list as an edition and adds it to the record. It refuses anything already sent, including other copies of the same print.
+- `museum/check_edition.py`: runs by itself after an edition is published. Opens every full-size file, corrects measurements, and stores small display copies for Copenhagen, whose image server is often slow. Results in `docs/museum/check.json`.
 - `data/museum_sent.json`: the record of everything sent. Never delete it.
 - `docs/museum/editions/`: one file per edition.
 

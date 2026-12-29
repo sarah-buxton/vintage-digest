@@ -1,0 +1,35 @@
+name: Museum check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["docs/museum/editions/index.json", "museum/check_edition.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: museum-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - run: python -u museum/check_edition.py
+      - name: Save results
+        run: |
+          git config user.name "museum-picks"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/museum
+          git diff --cached --quiet && exit 0
+          git commit -m "Museum check $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
