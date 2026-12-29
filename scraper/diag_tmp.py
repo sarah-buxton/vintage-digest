@@ -1,40 +1,36 @@
-"""Temporary, read-only: what do pages of unpriced pieces say? One visit per page, stops at a refusal."""
-import collections, json, pathlib, random, re, sys
+"""Temporary, read-only: where do pages of unpriced pieces say 'sold'?"""
+import json, pathlib, re, sys
 import concurrent.futures as cf
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from bs4 import BeautifulSoup
 import run
-from readers import read_detail
+from readers import _piece_text
 R = run.ROOT
-by = collections.defaultdict(list)
-for i in json.loads((R/"docs/data.json").read_text())["items"]:
-    if i["status"] == "live" and not i["price"] and not i["price_note"] and "instagram.com" not in i["url"]:
-        by[i["shop"]].append(i["url"])
-for i in json.loads((R/"docs/new_in.json").read_text())["items"]:
-    if not i.get("price") and not i.get("price_note"):
-        by["design:" + i["shop"]].append(i["url"])
-for m in json.loads((R/"docs/wanted_health.json").read_text())["missing"]:
-    if not m["price"] and m["why"] == "its page states none":
-        by["wanted:" + m["url"].split("/")[2]].append(m["url"])
-rng = random.Random(1)
-def look(sid):
-    out, fetch = [f"#### {sid} ({len(by[sid])})"], run.make_fetch(delay=2)
-    for u in rng.sample(by[sid], min(3, len(by[sid]))):
-        try:
-            h = fetch(u)
+items = [i for i in json.loads((R/"docs/data.json").read_text())["items"] if i["status"] == "live"]
+new = json.loads((R/"docs/new_in.json").read_text())["items"]
+jobs = {s: [i["url"] for i in items if i["shop"] == s and not i["price"] and not i["price_note"]] for s in
+        ("van-ons-nederhemert", "smuk-collectables-roosendaal", "the-millen-house-amsterdam", "retrospect-echt", "wereldspul-landsmeer", "studio-rafe")}
+jobs["retrospect-echt"] = jobs["retrospect-echt"][:2]
+jobs["millen-priced"] = [i["url"] for i in items if i["shop"] == "the-millen-house-amsterdam" and (i["price"] or i["price_note"])][:4]
+jobs["vanons-priced"] = [i["url"] for i in items if i["shop"] == "van-ons-nederhemert" and i["price"]][:4]
+jobs["8h-noprice"] = [i["url"] for i in new if i["shop"] == "8-holland-street" and not i.get("price")]
+jobs["8h-priced"] = [i["url"] for i in new if i["shop"] == "8-holland-street" and i.get("price")][:4]
+def look(n):
+    out, fetch = ["#### " + n], run.make_fetch(delay=1.5)
+    for k, u in enumerate(jobs[n]):
+        try: h = fetch(u)
         except Exception as e:
-            out.append(f"-- {u}\n   FAILED {str(e)[:120]}")
-            if any(c in str(e) for c in ("403", "429")): break
-            continue
-        try: d = read_detail(u, lambda _: h, strict=True)
-        except Exception as e: d = repr(e)
+            out.append(f"{u} FAILED {str(e)[:100]}"); continue
         s = BeautifulSoup(h, "html.parser")
-        raw = re.findall(r'.{0,50}"(?:price|lowPrice|priceAmount|price_amount)"\s*:\s*"?\d.{0,40}', h)[:4]
-        meta = [str(t)[:120] for t in s.select('[itemprop=price],meta[property*="price"]')][:4]
-        for t in s(["script", "style"]): t.decompose()
-        t = re.sub(r"\s+", " ", s.get_text(" "))
-        eu = [t[max(0, m.start()-60):m.end()+40] for m in re.finditer(r"€|\bEUR\b|\beuro\b|\bprijs\b|\bprice\b|on request|op aanvraag|\bsold\b|verkocht", t, re.I)][:7]
-        out.append(f"-- {u}\n   read={ {k: v for k, v in d.items() if k != 'image'} if isinstance(d, dict) else d}\n   raw={raw}\n   meta={meta}\n   text={eu}")
+        for t in s(["script", "style", "noscript"]): t.extract()
+        hits = []
+        for t in s.find_all(string=re.compile(r"\b(sold|verkocht)\b", re.I)):
+            p = t.parent
+            chain = " < ".join(f"{x.name}.{'.'.join(x.get('class') or [])[:40]}{'[style=' + x['style'][:30] + ']' if x.get('style') else ''}{'[hidden]' if x.has_attr('hidden') else ''}" for x in [p, *list(p.parents)[:3]])
+            hits.append((str(t).strip()[-40:], chain))
+        body = _piece_text(s, s.find("h1"))
+        out.append(f"{u}\n  hits={hits[:6]}\n  body={re.sub(chr(8203),'<zw>',body)[:80]!r} ... {body[-160:]!r}")
+        if n == "retrospect-echt": out.append("  FULL " + re.sub(r"\s+", " ", s.get_text(" "))[:700] + " HTMLLEN " + str(len(h)) + str(re.findall(r'.{30}(?:price|prijs|€).{40}', h, re.I)[:8]))
     return "\n".join(out)
-with cf.ThreadPoolExecutor(12) as p:
-    for r in p.map(look, sorted(by)): print(r, flush=True)
+with cf.ThreadPoolExecutor(10) as p:
+    for r in p.map(look, jobs): print(r, flush=True)
