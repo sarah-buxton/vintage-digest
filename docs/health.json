@@ -2,25 +2,14 @@
  "generated": "2026-12-29",
  "totals": {
   "pieces": 19719,
-  "photos_tested": 909,
+  "photos_tested": 1080,
   "photos_broken": 0,
   "no_photo": 0,
   "no_price": 1546,
   "price_not_read_yet": 54,
-  "photos_repaired": 193
+  "photos_repaired": 0
  },
- "problems": [
-  {
-   "shop": "beton-brut",
-   "kind": "photo",
-   "examples": [
-    "https://betonbrut.co.uk/salvino-marsura-marea-mattutina-curtain-stopper/",
-    "https://betonbrut.co.uk/salvino-marsura-mascherina-sculpture/",
-    "https://betonbrut.co.uk/salvino-marsura-onde-candelabra/"
-   ],
-   "text": "design shop: 6 of 6 pieces without a working photo"
-  }
- ],
+ "problems": [],
  "shops": [
   {
    "id": "brocanteurs-amsterdam",
@@ -178,7 +167,7 @@
   {
    "id": "jean-michel-store-venlo",
    "pieces": 151,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -214,7 +203,7 @@
   {
    "id": "studio-nine-design-roosendaal",
    "pieces": 126,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -295,7 +284,7 @@
   {
    "id": "oldenbeuving-vintage-design-den-haag",
    "pieces": 1091,
-   "photos_tested": 0,
+   "photos_tested": 20,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
@@ -385,7 +374,7 @@
   {
    "id": "vintage-design-store-breda",
    "pieces": 172,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -394,7 +383,7 @@
   {
    "id": "55concept-wilp",
    "pieces": 173,
-   "photos_tested": 0,
+   "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -403,7 +392,7 @@
   {
    "id": "vonvintage-eu-udenhout",
    "pieces": 69,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -439,7 +428,7 @@
   {
    "id": "svenska-fynd-zutphen",
    "pieces": 68,
-   "photos_tested": 0,
+   "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
@@ -484,7 +473,7 @@
   {
    "id": "holder-interiors-gytsjerk",
    "pieces": 6,
-   "photos_tested": 0,
+   "photos_tested": 6,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -538,7 +527,7 @@
   {
    "id": "studio-alium-sittard",
    "pieces": 20,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -565,7 +554,7 @@
   {
    "id": "meneer-en-mevrouw-de-boer-utrecht",
    "pieces": 47,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -574,7 +563,7 @@
   {
    "id": "retrorevolution-nl-woudenberg",
    "pieces": 17,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -655,7 +644,7 @@
   {
    "id": "veenbrink-design-den-bosch",
    "pieces": 6,
-   "photos_tested": 0,
+   "photos_tested": 6,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -664,7 +653,7 @@
   {
    "id": "kristof-de-sy",
    "pieces": 33,
-   "photos_tested": 0,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 8,
@@ -673,7 +662,7 @@
   {
    "id": "modern-living-antwerp",
    "pieces": 96,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
@@ -691,7 +680,7 @@
   {
    "id": "7th-sense-furniture-essen",
    "pieces": 6,
-   "photos_tested": 0,
+   "photos_tested": 6,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 6,
@@ -772,7 +761,7 @@
   {
    "id": "gagarin-stuttgart",
    "pieces": 53,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
@@ -799,7 +788,7 @@
   {
    "id": "joink-eemnes",
    "pieces": 74,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 23,
@@ -961,7 +950,7 @@
   {
    "id": "massmoderndesign-roosendaal",
    "pieces": 799,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 27,
@@ -1015,7 +1004,7 @@
   {
    "id": "objekt-asperen",
    "pieces": 207,
-   "photos_tested": 0,
+   "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 13,
