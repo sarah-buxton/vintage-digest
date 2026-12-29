@@ -1,11 +1,11 @@
 {
  "generated": "2026-12-29",
  "totals": {
-  "pieces": 19739,
+  "pieces": 19719,
   "photos_tested": 1080,
   "photos_broken": 0,
   "no_photo": 0,
-  "no_price": 1566,
+  "no_price": 1546,
   "price_not_read_yet": 54,
   "photos_repaired": 0
  },
@@ -103,11 +103,11 @@
   },
   {
    "id": "de-vreugde-design-wilnis",
-   "pieces": 441,
+   "pieces": 440,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -418,11 +418,11 @@
   },
   {
    "id": "decennia-design-tilburg",
-   "pieces": 1045,
+   "pieces": 1044,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 2,
+   "no_price": 1,
    "price_not_read_yet": 0
   },
   {
@@ -436,11 +436,11 @@
   },
   {
    "id": "huis-van-geluk-zierikzee",
-   "pieces": 24,
+   "pieces": 23,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -706,11 +706,11 @@
   },
   {
    "id": "galerie-gaudium-wilnis",
-   "pieces": 236,
+   "pieces": 235,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 1,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -733,11 +733,11 @@
   },
   {
    "id": "the-millen-house-amsterdam",
-   "pieces": 80,
+   "pieces": 75,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 41,
+   "no_price": 36,
    "price_not_read_yet": 0
   },
   {
@@ -805,11 +805,11 @@
   },
   {
    "id": "smuk-collectables-roosendaal",
-   "pieces": 70,
+   "pieces": 68,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 2,
+   "no_price": 0,
    "price_not_read_yet": 0
   },
   {
@@ -823,11 +823,11 @@
   },
   {
    "id": "van-ons-nederhemert",
-   "pieces": 156,
+   "pieces": 147,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 12,
+   "no_price": 3,
    "price_not_read_yet": 0
   },
   {
