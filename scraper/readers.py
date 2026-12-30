@@ -275,6 +275,10 @@ def read_instagram_embed(shop, fetch):
 
 
 # ---------------------------------------------------------------- Plain HTML: collect product links from listing pages
+def _host(url):
+    return urlparse(url).netloc.lower().removeprefix("www.")
+
+
 def read_html(shop, fetch):
     cfg = shop["reader"]
     pattern = re.compile(cfg["link_pattern"])
@@ -296,8 +300,8 @@ def read_html(shop, fetch):
             before = len(found)
             for a in soup.find_all("a", href=True):
                 href = urljoin(url, a["href"]).split("#")[0].replace("&amp;", "&")
-                if not pattern.search(href.rstrip("/")):
-                    continue
+                if not pattern.search(href.rstrip("/")) or _host(href) != _host(url):
+                    continue  # a share button (Facebook, X, mail) holds the piece's address but isn't a piece
                 if key_re and key_re.search(href):
                     key = key_re.search(href).group(1)
                     href = _clean_url(href, cfg)

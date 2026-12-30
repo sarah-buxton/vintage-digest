@@ -7,6 +7,9 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f6f4ef">
+<meta name="apple-mobile-web-app-title" content="Vintage">
 <meta name="robots" content="noindex">
 <style>
   :root {
@@ -457,6 +460,12 @@ function renderShops() {
   $("uncoveredSummary").textContent = `${rest.length} more shops not checked yet`;
   $("uncovered").innerHTML = rest.map(s => `<li>${s.website ? `<a href="${esc(s.website)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}, ${esc(s.town)}${s.country !== "Netherlands" ? ", " + esc(s.country) : ""} (${s.km == null ? "distance unknown" : s.km + " km"})${s.note ? " ⚠ " + esc(s.note) : ""}</li>`).join("");
 }
+</script>
+<script>
+// Installed as an app: keep the last copy for offline use, and reload when it's reopened after 3 hours (apps have no refresh button).
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+const openedAt = Date.now(), isApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+document.addEventListener("visibilitychange", () => { if (isApp && !document.hidden && Date.now() - openedAt > 3 * 3600e3) location.reload(); });
 </script>
 </body>
 </html>

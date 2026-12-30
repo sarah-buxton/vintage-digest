@@ -1,11 +1,27 @@
 {
- "generated": "2026-12-29",
- "listings": 684,
- "ended": 196,
+ "generated": "2026-12-30",
+ "listings": 704,
+ "ended": 204,
  "not_confirmed": 115,
- "without_photo": 10,
- "without_price": 82,
+ "without_photo": 8,
+ "without_price": 85,
  "missing": [
+  {
+   "url": "https://whoppah.com/products/set-david-marshall-candle-holders-iWCe3VWEV",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com didn't let us read the page (429)"
+  },
+  {
+   "url": "https://www.whoppah.com/products/brutalist-tray-by-david-marshall-GIWUVL4V9RMA",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com didn't let us read the page (429)"
+  },
   {
    "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
    "photo": false,
@@ -29,22 +45,6 @@
    "price": true,
    "confirmed": false,
    "why": "ebay.fr didn't let us read the page (403)"
-  },
-  {
-   "url": "https://proantic.com/en/1409570-folk-art-candle-holder-quotcellar-ratquot-late-18th-early-19th-century.html",
-   "photo": false,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "proantic.com didn't let us read the page (HTTPSConnectionPool(host='proantic.com', port=443): Max retries exceeded with url: /en/1409570-folk-art-candle-holder-quotcellar-ratquot-late-18th-early-19th-"
-  },
-  {
-   "url": "https://www.proantic.com/en/1775289-wrought-iron-cellar-rat-18th-century.html",
-   "photo": false,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "proantic.com didn't let us read the page (HTTPSConnectionPool(host='www.proantic.com', port=443): Max retries exceeded with url: /en/1775289-wrought-iron-cellar-rat-18th-century.html (Caused by Connec"
   },
   {
    "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-dining-chair-michel-de-klerk-1916/id-f_2620852/",
@@ -684,7 +684,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "whoppah.com didn't let us read the page (429)"
+   "why": "whoppah.com refuses automatic visits"
   },
   {
    "url": "https://www.whoppah.com/products/spider-coffee-table-h259-functionalist-table-by-jindrich-halabala-1930s",
@@ -708,7 +708,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de didn't let us read the page (403)"
+   "why": "ebay.de didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.ebay.de/itm/376123764598",
@@ -724,7 +724,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "whoppah.com didn't let us read the page (429)"
+   "why": "whoppah.com refuses automatic visits"
   },
   {
    "url": "https://www.ebay.de/itm/156452944475",
@@ -752,6 +752,14 @@
   },
   {
    "url": "https://incollect.com/listings/furniture/lighting/conrad-fehn-amsterdamse-school-pendant-lamp-by-conrad-fehn-436478",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://bloomberry.eu/furniture/lighting/amsterdam-school-pendant-lamp-conrad-fehn",
    "photo": true,
    "sold": false,
    "price": false,
@@ -1439,6 +1447,22 @@
    "why": "leboncoin.fr refuses automatic visits"
   },
   {
+   "url": "https://www.1stdibs.com/it/furniture/lighting/chandeliers-and-pendants/max-sauze-style-lampadario-9-luci-acciaio-design-modernariato/id-f_39847672",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/beautiful-cassiope-lighting-max-sauze/id-f_2164102/",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
    "url": "https://www.ebay.de/itm/145834785478",
    "photo": true,
    "sold": false,
@@ -1468,7 +1492,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.it didn't let us read the page (a robot check instead of the listing)"
+   "why": "ebay.it didn't let us read the page (403)"
   },
   {
    "url": "https://www.ebay.it/itm/325828465318",

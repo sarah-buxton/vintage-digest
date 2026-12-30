@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Museum picks</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f6f4ef">
+<meta name="apple-mobile-web-app-title" content="Museum">
+<style>
+  :root { --bg:#f6f4ef; --card:#fffdf9; --ink:#1d1c1a; --muted:#6d695f; --line:#e3dfd6; --tag:#ece8df; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif; }
+  header, main { max-width:1400px; margin:0 auto; padding-left:32px; padding-right:32px; }
+  header { padding-top:40px; }
+  h1 { font:400 44px/1.1 Georgia,"Times New Roman",serif; letter-spacing:-.01em; margin:0; }
+  h2 { font:400 24px/1.2 Georgia,serif; margin:44px 0 4px; }
+  .sub { color:var(--muted); margin:6px 0 0; max-width:75ch; }
+  .bar { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); margin-top:18px; }
+  .bar > div { max-width:1400px; margin:0 auto; padding:12px 32px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .bar #views { flex-wrap:nowrap; padding-bottom:0; }
+  #views button { flex:none; }
+  #dates { display:flex; gap:8px; overflow-x:auto; min-width:0; scrollbar-width:none; border-left:1px solid var(--line); padding-left:8px; }
+  button { font:inherit; font-size:14px; min-height:36px; padding:5px 13px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink); cursor:pointer; }
+  button[aria-pressed=true] { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+  main { padding-bottom:70px; }
+  .grid { columns:300px; column-gap:22px; margin-top:16px; }
+  .top .grid { columns:400px; }
+  article { position:relative; break-inside:avoid; margin:0 0 26px; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  article a.pic { display:block; background:var(--tag); }
+  article img { display:block; width:100%; height:auto; }
+  .heart, .heart[aria-pressed=true] { position:absolute; top:10px; right:10px; width:44px; height:44px; padding:0; font-size:23px; line-height:1; background:var(--card); color:var(--ink); border-color:var(--line); }
+  .heart[aria-pressed=true] { color:#b3261e; }
+  .empty { margin-top:44px; color:var(--muted); }
+  .b { padding:12px 14px 14px; }
+  .b h3 { font:400 18px/1.25 Georgia,serif; margin:0; }
+  .b p { margin:4px 0 0; } .m { color:var(--muted); font-size:13px; }
+  .links { display:flex; flex-wrap:wrap; gap:4px 16px; margin-top:10px !important; font-size:14px; }
+  a { color:inherit; }
+  @media (max-width:600px) { header, main { padding-left:16px; padding-right:16px; } .bar > div { padding:10px 16px; } h1 { font-size:34px; } }
+</style>
+</head>
+<body>
+<header><h1>Museum picks</h1><p class="sub" id="sub">Loading…</p></header>
+<div class="bar"><div id="views"></div><div id="bar"></div></div>
+<main id="main"></main>
+<script>
+const $ = id => document.getElementById(id), KINDS = [["all","All"],["nude","Nudes"],["ink","Black and white"],["surprise","Surprises"]];
+const el = (t, props = {}, ...kids) => { const e = Object.assign(document.createElement(t), props); e.append(...kids); return e; };
+let kind = "all", view, asked, list = [], editions = {};
+const KEY = "museumFavourites"; // { picture id: { ed: edition date, at: time favourited } }, kept in this browser
+const favs = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+const niceDate = d => new Date(d + "T12:00").toLocaleDateString("en-GB", { day:"numeric", month:"long", year:"numeric" });
+const shortDate = d => new Date(d + "T12:00").toLocaleDateString("en-GB", { day:"numeric", month:"long", ...(d.slice(0, 4) === String(new Date().getFullYear()) ? {} : { year:"numeric" }) });
+const getEdition = async d => editions[d] ||= await (async () => { const r = await fetch(`editions/${d}.json`, { cache:"no-cache" }); if (!r.ok) throw new Error(d); return r.json(); })();
+function toggle(p, button) {
+  const f = favs(); // read again each time, in case another tab changed it
+  if (f[p.id]) delete f[p.id]; else f[p.id] = { ed:p.ed, at:new Date().toISOString() };
+  try { localStorage.setItem(KEY, JSON.stringify(f)); } catch (e) { alert("This browser won't let the page save favourites."); return; }
+  navigator.storage?.persist?.().catch(() => {});
+  setHeart(button, p, !!f[p.id]); drawBar(); // in Favourites the card stays until you leave, so a mis-tap can be undone
+}
+function setHeart(b, p, on) { b.ariaPressed = String(on); b.textContent = on ? "\u2665\uFE0E" : "\u2661\uFE0E"; b.ariaLabel = b.title = on ? "Remove from favourites" : "Add to favourites"; }
+function card(p) {
+  const link = (href, text) => el("a", { href, target:"_blank", rel:"noopener" }, text);
+  const pic = link(p.page, ""); pic.className = "pic";
+  pic.append(el("img", { src:p.thumb, loading:"lazy", alt:`${p.title}, ${p.artist}`, width:p.px[0], height:p.px[1] }));
+  const heart = el("button", { className:"heart", onclick:() => toggle(p, heart) }); setHeart(heart, p, !!favs()[p.id]);
+  return el("article", {}, pic, heart, el("div", { className:"b" },
+    el("h3", {}, p.title), el("p", {}, [p.artist, p.date].filter(Boolean).join(", ")),
+    el("p", {}, p.why || ""),
+    ...(p.movement ? [el("p", { className:"m" }, `Movement: ${p.movement}`)] : []),
+    el("p", { className:"m" }, `${p.medium}. ${p.museum}`),
+    el("p", { className:"m" }, `Original ${p.w_cm} x ${p.h_cm} cm. Prints well up to ${p.max_w} x ${p.max_h} cm. ${p.ppi90} ppi at 90% size (needs ${p.need}).`),
+    el("p", { className:"links" }, link(p.file, `Full-size file (${p.kind})`), link(p.page, "Museum page"))));
+}
+function drawBar() {
+  const f = favs(), isFav = view.name === "fav", items = isFav ? view.items.filter(p => f[p.id]) : view.items, x = $("dates")?.scrollLeft || 0;
+  const pill = (text, on, onclick) => el("button", { onclick, ariaPressed:String(on) }, text);
+  $("views").replaceChildren(pill(`\u2665\uFE0E Favourites ${Object.keys(f).length}`, isFav, () => open("fav")),
+    el("div", { id:"dates", role:"group", ariaLabel:"Date" }, ...list.map(d => pill(shortDate(d), d === view.name, () => open(d)))));
+  $("dates").scrollLeft = x;
+  $("bar").replaceChildren(...KINDS.map(([k, t]) => pill(`${t} ${k === "all" ? items.length : items.filter(p => p.cat === k).length}`, k === kind, () => { kind = k; draw(); })));
+  $("sub").textContent = isFav ? "Everything you've favourited, newest first. Saved in this browser only."
+    : `${items.length} pictures, ${niceDate(view.name)}. All free to print and large enough to print at 90% of their real size.`;
+}
+function draw() {
+  const f = favs(), isFav = view.name === "fav";
+  if (isFav) view.items = view.items.filter(p => f[p.id]);
+  drawBar();
+  const show = view.items.filter(p => kind === "all" || p.cat === kind), sec = (t, items, c) => items.length ? [el("section", { className:c || "" }, el("h2", {}, t), el("div", { className:"grid" }, ...items.map(card)))] : [];
+  if (isFav) {
+    const month = p => new Date(p.at).toLocaleDateString("en-GB", { month:"long", year:"numeric" });
+    $("main").replaceChildren(...[...new Set(show.map(month))].flatMap(m => sec(m, show.filter(p => month(p) === m))));
+    if (!show.length) $("main").append(el("p", { className:"empty" }, view.items.length ? "No favourites of this kind yet." : "No favourites yet. Tap the heart on a picture to keep it here."));
+  } else $("main").replaceChildren(...sec("The six to look at first", show.filter(p => p.top), "top"), ...KINDS.slice(1).flatMap(([k, t]) => sec(t, show.filter(p => p.cat === k && !p.top))));
+}
+async function open(name) {
+  asked = name;
+  try {
+    let items;
+    if (name === "fav") {
+      const f = favs(), eds = await Promise.all([...new Set(Object.values(f).map(v => v.ed))].map(getEdition));
+      items = eds.flatMap(e => e.items.filter(p => f[p.id]).map(p => ({ ...p, ed:e.date, at:f[p.id].at }))).sort((a, b) => b.at.localeCompare(a.at));
+    } else items = (await getEdition(name)).items.map(p => ({ ...p, ed:name }));
+    if (asked !== name) return; // something else was tapped while this loaded
+    view = { name, items }; draw(); scrollTo(0, 0);
+  } catch (e) { $("sub").textContent = "The pictures didn't load. Try refreshing the page."; }
+}
+(async () => { try { list = await (await fetch("editions/index.json", { cache:"no-cache" })).json(); } catch (e) {} await open(list[0]); })();
+</script>
+<script>
+// Installed as an app: keep the last copy for offline use, and reload when it's reopened after 3 hours (apps have no refresh button).
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js").catch(() => {});
+const openedAt = Date.now(), isApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+document.addEventListener("visibilitychange", () => { if (isApp && !document.hidden && Date.now() - openedAt > 3 * 3600e3) location.reload(); });
+</script>
+</body>
+</html>

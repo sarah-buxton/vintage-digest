@@ -39,3 +39,24 @@ Once every 7 days it reads every shop in full. That is when sold pieces and pric
 - Some shops keep sold pieces in an archive that looks like stock. Those are recognised by their category, address or a sold notice, and left out. Raise `SOLD_RULES` in `run.py` when this improves, so old archive pieces are dropped without being announced as sold today.
 - `image_rule` in a shop's state says how its photos are addressed when the normal way fails. Set it in `data/shops.json` to fix it by hand (Van Ons: its photos showed on GitHub but not in Sarah's browser).
 - A Claude scheduled task, "Digest check", reads both health files every evening and repairs the scraper.
+
+## Museum picks
+
+A separate page, `docs/museum/`, with its own files. It shares nothing with the vintage digest, so neither slows the other.
+
+- `museum/harvest.py`: gathers candidates from the Rijksmuseum, Cleveland, National Gallery of Art (Washington), SMK (Copenhagen) and the Met, through their public data. Run it with the "Museum candidates" workflow. Results and contact sheets go to the `museum-work` branch, which is overwritten each time.
+- `museum/common.py`: the rules. A picture must be marked public domain, its artist must have died 70+ years ago, and the file must reach 150 ppi at 90% of the real size (200 for pencil, pen and etching, 100 for works over 1 m).
+- `museum/publish.py`: publishes a chosen list as an edition and adds it to the record. It refuses anything already sent, including other copies of the same print.
+- `museum/check_edition.py`: runs by itself after an edition is published. Opens every full-size file, corrects measurements, and stores small display copies for Copenhagen, whose image server is often slow. Results in `docs/museum/check.json`.
+- `data/museum_sent.json`: the record of everything sent. Never delete it.
+- `docs/museum/editions/`: one file per edition.
+
+Each edition is 50: 15 female nudes, 20 black and white, 15 surprises, at most 3 by one artist, with 6 marked `top`. The one-line `why` describes the picture only: never compare it to other artists Sarah likes or owns ("closest to your Munakata").
+
+`movement` is shown only when the museum itself states it for that work; never fill it in from general knowledge. Washington's comes from its catalogue data automatically. For the others, read the museum page (Cleveland's text is in `about`) and add `movement` to the pick if it is stated.
+
+Every edition appears as a date button on the page. Favourites are kept in the browser (`localStorage`, key `museumFavourites`) by picture id and edition date, so never delete or rename an edition file or change an id.
+
+## Installing as apps
+
+The digest and Museum picks each install as an app from the browser (iPhone: Share, Add to Home Screen; Mac Safari: File, Add to Dock). `manifest.webmanifest` in each folder gives the name and icon. `docs/sw.js` always asks the website first and only uses its saved copy when there's no connection, so the apps update themselves. Shop photos come from the shops' own websites and don't show offline.
