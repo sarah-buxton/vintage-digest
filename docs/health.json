@@ -1,55 +1,71 @@
 {
  "generated": "2026-12-30",
  "totals": {
-  "pieces": 19747,
-  "photos_tested": 1049,
-  "photos_broken": 0,
-  "no_photo": 2,
-  "no_price": 1498,
+  "pieces": 19712,
+  "photos_tested": 789,
+  "photos_broken": 1,
+  "no_photo": 0,
+  "no_price": 1494,
   "price_not_read_yet": 3,
   "photos_repaired": 0
  },
  "problems": [
   {
-   "shop": "nuvintage-delft",
-   "kind": "photo",
-   "text": "2 pieces have no photo",
+   "shop": null,
+   "kind": "check",
    "examples": [
-    "https://twitter.com/intent/tweet?text=Check+deze+Nieuw+Amsterdam+DH01+wall+coat+rack+by+Willem+van+Gelderen+for+%27t+Spectrum+%2C+1960s+op+&url=https://nuvintage.nl/product/nieuw-amsterdam-dh01-wall-coat-rack-by-willem-van-gelderen-for-t-spectrum-1960s",
-    "mailto:?subject=Gevonden op https://nuvintage.nl&body=Gevonden op https://nuvintage.nl: https://nuvintage.nl/product/nieuw-amsterdam-dh01-wall-coat-rack-by-willem-van-gelderen-for-t-spectrum-1960s"
+    "vintage-boutique-abcoude-abcoude",
+    "modern-artifacts-hoofddorp",
+    "de-vreugde-design-wilnis",
+    "just-design-classics-amsterdam",
+    "bij-de-tijd-groningen",
+    "het-item-zeist",
+    "de-gravintage-buren",
+    "tim-tom-lemmer",
+    "vintage-venue-furniture-oosterhout",
+    "studio-rafe",
+    "galerie-gaudium-wilnis",
+    "novac-vintage-steenwijk",
+    "tussen-cor-kitsch-maassluis",
+    "studio-cadmium-echt",
+    "tijdperk-tubbergen",
+    "sitonvintage-asperen"
+   ],
+   "text": "The photos of 16 shops failed at once, so the check probably couldn't reach them. Their photos were not changed."
+  },
+  {
+   "shop": "ritter-studio-brussels",
+   "kind": "photo",
+   "text": "1 of 8 tested photos don't load and no other address worked",
+   "examples": [
+    "https://www.ritter-studio.com/produit/set-of-2-brutalist-easy-chairs/"
    ]
   },
   {
-   "shop": "vintage-design-store-breda",
-   "kind": "shop",
+   "shop": "beton-brut",
+   "kind": "photo",
    "examples": [
-    "https://www.vintagedesignstore.nl"
+    "https://betonbrut.co.uk/salvino-marsura-onde-candelabra/",
+    "https://betonbrut.co.uk/salvino-marsura-spira-ii-handle/",
+    "https://betonbrut.co.uk/salvino-marsura-mascherina-sculpture/"
    ],
-   "text": "Not read since 2026-12-29: www.vintagedesignstore.nl didn't answer (ConnectionError)"
+   "text": "design shop: 6 of 6 pieces without a working photo"
   },
   {
-   "shop": "studio-nine-design-roosendaal",
+   "shop": "het-item-zeist",
    "kind": "shop",
    "examples": [
-    "https://www.studioninedesign.nl"
+    "https://www.hetitem.com"
    ],
-   "text": "Not read since 2026-12-29: www.studioninedesign.nl didn't answer (ConnectionError)"
+   "text": "Not read since 2026-12-30: RuntimeError: couldn't recognise this website's shop pages"
   },
   {
-   "shop": "massmoderndesign-roosendaal",
+   "shop": "tim-tom-lemmer",
    "kind": "shop",
    "examples": [
-    "https://www.massmoderndesign.com"
+    "https://www.tim-tom.nl"
    ],
-   "text": "Not read since 2026-12-29: massmoderndesign.com didn't answer (ConnectionError)"
-  },
-  {
-   "shop": "objekt-asperen",
-   "kind": "shop",
-   "examples": [
-    "https://www.objekt-vintage.nl"
-   ],
-   "text": "Not read since 2026-12-29: www.objekt-vintage.nl didn't answer (ConnectionError)"
+   "text": "Not read since 2026-12-30: RuntimeError: couldn't recognise this website's shop pages"
   }
  ],
  "shops": [
@@ -110,7 +126,7 @@
   {
    "id": "vintage-boutique-abcoude-abcoude",
    "pieces": 90,
-   "photos_tested": 12,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -128,7 +144,7 @@
   {
    "id": "modern-artifacts-hoofddorp",
    "pieces": 104,
-   "photos_tested": 34,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -146,7 +162,7 @@
   {
    "id": "de-vreugde-design-wilnis",
    "pieces": 440,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -173,7 +189,7 @@
   {
    "id": "just-design-classics-amsterdam",
    "pieces": 5,
-   "photos_tested": 5,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -209,7 +225,7 @@
   {
    "id": "jean-michel-store-venlo",
    "pieces": 150,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -227,7 +243,7 @@
   {
    "id": "bij-de-tijd-groningen",
    "pieces": 514,
-   "photos_tested": 18,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 3,
@@ -245,7 +261,7 @@
   {
    "id": "studio-nine-design-roosendaal",
    "pieces": 126,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -299,7 +315,7 @@
   {
    "id": "het-item-zeist",
    "pieces": 24,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
@@ -362,7 +378,7 @@
   {
    "id": "de-gravintage-buren",
    "pieces": 248,
-   "photos_tested": 11,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -389,7 +405,7 @@
   {
    "id": "tim-tom-lemmer",
    "pieces": 200,
-   "photos_tested": 19,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -407,7 +423,7 @@
   {
    "id": "vintage-venue-furniture-oosterhout",
    "pieces": 27,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -416,7 +432,7 @@
   {
    "id": "vintage-design-store-breda",
    "pieces": 172,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -425,7 +441,7 @@
   {
    "id": "55concept-wilp",
    "pieces": 171,
-   "photos_tested": 9,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -434,7 +450,7 @@
   {
    "id": "vonvintage-eu-udenhout",
    "pieces": 69,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -470,7 +486,7 @@
   {
    "id": "svenska-fynd-zutphen",
    "pieces": 67,
-   "photos_tested": 11,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
@@ -515,7 +531,7 @@
   {
    "id": "holder-interiors-gytsjerk",
    "pieces": 6,
-   "photos_tested": 6,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -569,7 +585,7 @@
   {
    "id": "studio-alium-sittard",
    "pieces": 20,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -596,7 +612,7 @@
   {
    "id": "meneer-en-mevrouw-de-boer-utrecht",
    "pieces": 47,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -605,7 +621,7 @@
   {
    "id": "retrorevolution-nl-woudenberg",
    "pieces": 17,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -668,7 +684,7 @@
   {
    "id": "studio-rafe",
    "pieces": 42,
-   "photos_tested": 9,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -686,7 +702,7 @@
   {
    "id": "veenbrink-design-den-bosch",
    "pieces": 6,
-   "photos_tested": 6,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -704,7 +720,7 @@
   {
    "id": "modern-living-antwerp",
    "pieces": 96,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
@@ -722,7 +738,7 @@
   {
    "id": "7th-sense-furniture-essen",
    "pieces": 6,
-   "photos_tested": 6,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 6,
@@ -739,17 +755,17 @@
   },
   {
    "id": "nuvintage-delft",
-   "pieces": 1083,
-   "photos_tested": 30,
+   "pieces": 1048,
+   "photos_tested": 8,
    "photos_broken": 0,
-   "no_photo": 2,
-   "no_price": 23,
+   "no_photo": 0,
+   "no_price": 19,
    "price_not_read_yet": 0
   },
   {
    "id": "galerie-gaudium-wilnis",
    "pieces": 235,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -795,7 +811,7 @@
    "id": "ritter-studio-brussels",
    "pieces": 141,
    "photos_tested": 8,
-   "photos_broken": 0,
+   "photos_broken": 1,
    "no_photo": 0,
    "no_price": 141,
    "price_not_read_yet": 0
@@ -830,7 +846,7 @@
   {
    "id": "joink-eemnes",
    "pieces": 74,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 23,
@@ -875,7 +891,7 @@
   {
    "id": "novac-vintage-steenwijk",
    "pieces": 338,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 15,
@@ -911,7 +927,7 @@
   {
    "id": "tussen-cor-kitsch-maassluis",
    "pieces": 40,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
@@ -956,7 +972,7 @@
   {
    "id": "studio-cadmium-echt",
    "pieces": 126,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 126,
@@ -992,7 +1008,7 @@
   {
    "id": "massmoderndesign-roosendaal",
    "pieces": 799,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 27,
@@ -1019,7 +1035,7 @@
   {
    "id": "tijdperk-tubbergen",
    "pieces": 128,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -1028,7 +1044,7 @@
   {
    "id": "sitonvintage-asperen",
    "pieces": 144,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 144,
@@ -1046,7 +1062,7 @@
   {
    "id": "objekt-asperen",
    "pieces": 207,
-   "photos_tested": 0,
+   "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 13,
