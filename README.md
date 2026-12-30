@@ -51,7 +51,9 @@ A separate page, `docs/museum/`, with its own files. It shares nothing with the 
 - `data/museum_sent.json`: the record of everything sent. Never delete it.
 - `docs/museum/editions/`: one file per edition.
 
-Each edition is 50: 15 female nudes, 20 black and white, 15 surprises, at most 3 by one artist, with 6 marked `top`.
+Each edition is 50: 15 female nudes, 20 black and white, 15 surprises, at most 3 by one artist, with 6 marked `top`. The one-line `why` describes the picture only: never compare it to other artists Sarah likes or owns ("closest to your Munakata").
+
+Every edition appears as a date button on the page. Favourites are kept in the browser (`localStorage`, key `museumFavourites`) by picture id and edition date, so never delete or rename an edition file or change an id.
 
 ## Installing as apps
 
