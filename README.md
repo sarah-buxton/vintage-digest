@@ -52,3 +52,7 @@ A separate page, `docs/museum/`, with its own files. It shares nothing with the 
 - `docs/museum/editions/`: one file per edition.
 
 Each edition is 50: 15 female nudes, 20 black and white, 15 surprises, at most 3 by one artist, with 6 marked `top`.
+
+## Installing as apps
+
+The digest and Museum picks each install as an app from the browser (iPhone: Share, Add to Home Screen; Mac Safari: File, Add to Dock). `manifest.webmanifest` in each folder gives the name and icon. `docs/sw.js` always asks the website first and only uses its saved copy when there's no connection, so the apps update themselves. Shop photos come from the shops' own websites and don't show offline.

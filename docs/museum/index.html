@@ -6,6 +6,10 @@
 <title>Museum picks</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f6f4ef">
+<meta name="apple-mobile-web-app-title" content="Museum">
 <style>
   :root { --bg:#f6f4ef; --card:#fffdf9; --ink:#1d1c1a; --muted:#6d695f; --line:#e3dfd6; --tag:#ece8df; }
   * { box-sizing:border-box; }
@@ -65,6 +69,12 @@ function draw() {
 async function load(d) { edition = await (await fetch(`editions/${d}.json`)).json(); draw(); scrollTo(0, 0); }
 (async () => { try { list = await (await fetch("editions/index.json", { cache:"no-cache" })).json(); await load(list[0]); }
   catch (e) { $("sub").textContent = "The pictures didn't load. Try refreshing the page."; } })();
+</script>
+<script>
+// Installed as an app: keep the last copy for offline use, and reload when it's reopened after 3 hours (apps have no refresh button).
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js").catch(() => {});
+const openedAt = Date.now(), isApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+document.addEventListener("visibilitychange", () => { if (isApp && !document.hidden && Date.now() - openedAt > 3 * 3600e3) location.reload(); });
 </script>
 </body>
 </html>
