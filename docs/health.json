@@ -1,57 +1,15 @@
 {
  "generated": "2026-12-30",
  "totals": {
-  "pieces": 19747,
-  "photos_tested": 1049,
+  "pieces": 19712,
+  "photos_tested": 1063,
   "photos_broken": 0,
-  "no_photo": 2,
-  "no_price": 1498,
+  "no_photo": 0,
+  "no_price": 1494,
   "price_not_read_yet": 3,
   "photos_repaired": 0
  },
- "problems": [
-  {
-   "shop": "nuvintage-delft",
-   "kind": "photo",
-   "text": "2 pieces have no photo",
-   "examples": [
-    "https://twitter.com/intent/tweet?text=Check+deze+Nieuw+Amsterdam+DH01+wall+coat+rack+by+Willem+van+Gelderen+for+%27t+Spectrum+%2C+1960s+op+&url=https://nuvintage.nl/product/nieuw-amsterdam-dh01-wall-coat-rack-by-willem-van-gelderen-for-t-spectrum-1960s",
-    "mailto:?subject=Gevonden op https://nuvintage.nl&body=Gevonden op https://nuvintage.nl: https://nuvintage.nl/product/nieuw-amsterdam-dh01-wall-coat-rack-by-willem-van-gelderen-for-t-spectrum-1960s"
-   ]
-  },
-  {
-   "shop": "vintage-design-store-breda",
-   "kind": "shop",
-   "examples": [
-    "https://www.vintagedesignstore.nl"
-   ],
-   "text": "Not read since 2026-12-29: www.vintagedesignstore.nl didn't answer (ConnectionError)"
-  },
-  {
-   "shop": "studio-nine-design-roosendaal",
-   "kind": "shop",
-   "examples": [
-    "https://www.studioninedesign.nl"
-   ],
-   "text": "Not read since 2026-12-29: www.studioninedesign.nl didn't answer (ConnectionError)"
-  },
-  {
-   "shop": "massmoderndesign-roosendaal",
-   "kind": "shop",
-   "examples": [
-    "https://www.massmoderndesign.com"
-   ],
-   "text": "Not read since 2026-12-29: massmoderndesign.com didn't answer (ConnectionError)"
-  },
-  {
-   "shop": "objekt-asperen",
-   "kind": "shop",
-   "examples": [
-    "https://www.objekt-vintage.nl"
-   ],
-   "text": "Not read since 2026-12-29: www.objekt-vintage.nl didn't answer (ConnectionError)"
-  }
- ],
+ "problems": [],
  "shops": [
   {
    "id": "brocanteurs-amsterdam",
@@ -245,7 +203,7 @@
   {
    "id": "studio-nine-design-roosendaal",
    "pieces": 126,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -416,7 +374,7 @@
   {
    "id": "vintage-design-store-breda",
    "pieces": 172,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -739,11 +697,11 @@
   },
   {
    "id": "nuvintage-delft",
-   "pieces": 1083,
-   "photos_tested": 30,
+   "pieces": 1048,
+   "photos_tested": 8,
    "photos_broken": 0,
-   "no_photo": 2,
-   "no_price": 23,
+   "no_photo": 0,
+   "no_price": 19,
    "price_not_read_yet": 0
   },
   {
@@ -992,7 +950,7 @@
   {
    "id": "massmoderndesign-roosendaal",
    "pieces": 799,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 27,
@@ -1046,7 +1004,7 @@
   {
    "id": "objekt-asperen",
    "pieces": 207,
-   "photos_tested": 0,
+   "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 13,
