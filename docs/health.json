@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-30",
  "totals": {
-  "pieces": 19747,
-  "photos_tested": 1049,
+  "pieces": 19746,
+  "photos_tested": 1084,
   "photos_broken": 0,
   "no_photo": 2,
   "no_price": 1498,
@@ -20,36 +20,12 @@
    ]
   },
   {
-   "shop": "vintage-design-store-breda",
+   "shop": "nuvintage-delft",
    "kind": "shop",
    "examples": [
-    "https://www.vintagedesignstore.nl"
+    "https://nuvintage.nl"
    ],
-   "text": "Not read since 2026-12-29: www.vintagedesignstore.nl didn't answer (ConnectionError)"
-  },
-  {
-   "shop": "studio-nine-design-roosendaal",
-   "kind": "shop",
-   "examples": [
-    "https://www.studioninedesign.nl"
-   ],
-   "text": "Not read since 2026-12-29: www.studioninedesign.nl didn't answer (ConnectionError)"
-  },
-  {
-   "shop": "massmoderndesign-roosendaal",
-   "kind": "shop",
-   "examples": [
-    "https://www.massmoderndesign.com"
-   ],
-   "text": "Not read since 2026-12-29: massmoderndesign.com didn't answer (ConnectionError)"
-  },
-  {
-   "shop": "objekt-asperen",
-   "kind": "shop",
-   "examples": [
-    "https://www.objekt-vintage.nl"
-   ],
-   "text": "Not read since 2026-12-29: www.objekt-vintage.nl didn't answer (ConnectionError)"
+   "text": "Not read since 2026-12-30: HTTPError: 500 Server Error: Internal Server Error for url: https://nuvintage.nl/wp-json/wc/store/v1/products?per_page=100&page=1&orderby=date&order=desc"
   }
  ],
  "shops": [
@@ -245,7 +221,7 @@
   {
    "id": "studio-nine-design-roosendaal",
    "pieces": 126,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -416,7 +392,7 @@
   {
    "id": "vintage-design-store-breda",
    "pieces": 172,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -514,8 +490,8 @@
   },
   {
    "id": "holder-interiors-gytsjerk",
-   "pieces": 6,
-   "photos_tested": 6,
+   "pieces": 5,
+   "photos_tested": 5,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -992,7 +968,7 @@
   {
    "id": "massmoderndesign-roosendaal",
    "pieces": 799,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 27,
@@ -1046,7 +1022,7 @@
   {
    "id": "objekt-asperen",
    "pieces": 207,
-   "photos_tested": 0,
+   "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 13,
