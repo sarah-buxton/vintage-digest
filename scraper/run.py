@@ -33,6 +33,7 @@ PRICE_CAP = 300             # product pages opened per shop and run to look for 
 PRICE_MINUTES = 75          # ... and time for that per run, all shops together; the rest waits for the next run
 PRICE_RECHECK_DAYS = 14     # a page that stated no price is looked at again after this
 SOLD_RULES = 3              # raise when sold-detection improves: the shop's old sold stock is then dropped quietly
+FEED_PATIENCE_DAYS = 7      # a shop's product feed must fail this long before its pages are read another way
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
 
@@ -137,6 +138,11 @@ def load(path, default):
     return json.loads(path.read_text(encoding="utf8")) if path.exists() else default
 
 
+def site_path(url):
+    u = urlparse(url)
+    return u.netloc.lower().removeprefix("www."), u.path.rstrip("/"), u.query
+
+
 def newest_first(reader):
     """Whether this shop's feed is sorted by date. A shop's hand-picked collections or own sorting may not be."""
     return reader.get("type") in NEWEST_FIRST_READERS and not reader.get("collections") and "orderby" not in reader.get("params", "")
@@ -166,6 +172,8 @@ def run(today, fetch, only=None, full=None):
         first_run = not sstate["baseline_done"]
         rules = shop.get("rules", SOLD_RULES)  # raised for one shop when the way it is read improves
         new_rules = sstate.get("sold_rules") != rules
+        if reader["type"] != "auto":
+            sstate.pop("detected", None)  # set by hand in shops.json since
         actual = sstate.get("detected") or reader
         shop.pop("_known", None)
         light = not full and not first_run and newest_first(actual)
@@ -179,6 +187,13 @@ def run(today, fetch, only=None, full=None):
                     if isinstance(e, Unreachable) or http_status(e) in (403, 429):
                         raise  # the website itself is the problem, not our saved way of reading it
                     found = READERS["auto"](shop, fetch)
+                    # A product feed that is down for a moment is not a new website. Reading the homepage instead
+                    # gives a handful of pieces under other ids, shown twice and as new (Nuvintage, 2026-12-30).
+                    ok = sstate.get("last_ok")
+                    if sstate["detected"]["type"] in FULL_STOCK_READERS and shop["_detected"]["type"] == "html" \
+                            and ok and (dt.date.fromisoformat(today) - dt.date.fromisoformat(ok)).days < FEED_PATIENCE_DAYS:
+                        shop.pop("_detected")
+                        raise e
             else:
                 found = READERS[reader["type"]](shop, fetch)
             if shop.get("_detected"):
@@ -342,10 +357,14 @@ def run(today, fetch, only=None, full=None):
         warning = None
         if looks_broken:
             warning = f"Found {len(live_ids)} items, last time {last_count}. Disappearances ignored this week."
+        listed = {site_path(items[i]["url"]) for i in live_ids}
+        hosts = {p[0] for p in listed}
         for iid, prev in items.items():
             if prev["shop"] != sid or prev["status"] != "live" or iid in live_ids or looks_broken:
                 continue
-            if reader["type"] in FULL_STOCK_READERS:
+            if site_path(prev["url"]) in listed or (listed and site_path(prev["url"])[0] not in hosts):
+                prev.update(status="gone")  # still for sale under another id, or never a piece (a share button): not sold
+            elif reader["type"] in FULL_STOCK_READERS:
                 prev.update(status="sold", sold_on=today)
             else:
                 prev.update(status="gone")  # only partial listing: can't tell sold from moved
