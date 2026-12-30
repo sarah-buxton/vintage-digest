@@ -48,7 +48,7 @@ def cleveland():
         if not pr or not im.get("web"): continue
         dm = [(num(v.get("width")) * 100, num(v.get("height")) * 100) for v in (o.get("dimensions") or {}).values() if isinstance(v, dict) and num(v.get("width")) and num(v.get("height"))]
         base = dict(id="cleveland:" + o["accession_number"], museum="Cleveland Museum of Art", number=o["accession_number"], title=o["title"], artist=re.sub(r"\s*\(.*", "", cr.get("description") or "Unknown artist"),
-            died=num(cr.get("death_year")), date=o.get("creation_date") or "", medium=o.get("technique") or "", page=o["url"], thumb=im["web"]["url"], dims=dm)
+            died=num(cr.get("death_year")), date=o.get("creation_date") or "", medium=o.get("technique") or "", page=o["url"], about=" ".join(o.get(k) or "" for k in ("description", "did_you_know")).strip(), thumb=im["web"]["url"], dims=dm)
         c = {**base, "px": (int(pr["width"]), int(pr["height"])), "file": pr["url"], "kind": "JPG"}
         q = C.quality(*c["px"], dm, base["medium"])
         if fu and not (q and q["ok"]): c.update(px=(int(fu["width"]), int(fu["height"])), file=fu["url"], kind="TIF, " + str(int(fu.get("filesize") or 0) // 10**6) + " MB")
@@ -79,6 +79,7 @@ def nga():
     rd = lambda f: csv.DictReader(io.StringIO(get(b + f).content.decode("utf8")))
     im = {r["depictstmsobjectid"]: r for r in rd("published_images.csv") if r["openaccess"] == "1" and r["viewtype"] == "primary"}
     died = {r["constituentid"]: num(r["endyear"]) for r in rd("constituents.csv")}
+    style = {r["objectid"]: r["term"] for r in rd("objects_terms.csv") if r["termtype"] == "Style"}
     who = {}
     for r in rd("objects_constituents.csv"):
         if r["roletype"] == "artist" and r["displayorder"] in ("1", "0") : who.setdefault(r["objectid"], died.get(r["constituentid"]))
@@ -89,7 +90,7 @@ def nga():
         if not w or not h: continue
         k = min(1, 4096 / max(w, h))          # the museum's server gives at most 4096 px on the long side
         yield dict(id="nga:" + r["accessionnum"], museum="National Gallery of Art, Washington", number=r["accessionnum"], title=r["title"], artist=r["attribution"], died=who.get(r["objectid"]), date=r["displaydate"], medium=r["medium"],
-            page=f"https://www.nga.gov/artworks/{r['objectid']}", thumb=i["iiifurl"] + "/full/!900,900/0/default.jpg", dims=pairs(r["dimensions"]), px=(int(w * k), int(h * k)), file=i["iiifurl"] + "/full/max/0/default.jpg", kind="JPG")
+            page=f"https://www.nga.gov/collection/art-object-page.{r['objectid']}.html", movement=style.get(r["objectid"], ""), thumb=i["iiifurl"] + "/full/!900,900/0/default.jpg", dims=pairs(r["dimensions"]), px=(int(w * k), int(h * k)), file=i["iiifurl"] + "/full/max/0/default.jpg", kind="JPG")
 
 def met():
     r = S.get("https://media.githubusercontent.com/media/metmuseum/openaccess/master/MetObjects.csv", timeout=600)
@@ -109,7 +110,7 @@ def met():
                 if p.image: break
             rr.close(); px = p.image.size
         except Exception: continue
-        yield dict(id="met:" + o["accessionNumber"], museum="The Met, New York", number=o["accessionNumber"], title=o["title"], artist=o["artistDisplayName"] or "Unknown artist", died=num((o.get("artistEndDate") or "").strip()[:4]), date=o["objectDate"], medium=o["medium"],
+        yield dict(id="met:" + o["accessionNumber"], museum="The Met, New York", number=o["accessionNumber"], title=o["title"], artist=" ".join(x for x in (o.get("artistPrefix"), o["artistDisplayName"]) if x) or "Unknown artist", died=num((o.get("artistEndDate") or "").strip()[:4]), date=o["objectDate"], medium=o["medium"],
             page=o["objectURL"], thumb=requests.utils.requote_uri(o["primaryImageSmall"]), dims=pairs(o["dimensions"]), px=px, file=requests.utils.requote_uri(o["primaryImage"]), kind="JPG")
 
 RIJKS = {"Samuel Jessurun de Mesquita":1944,"Julie de Graag":1924,"Jan Toorop":1928,"Leo Gestel":1941,"Isaac Israels":1934,"George Hendrik Breitner":1923,"Theo van Hoytema":1917,"Félix Vallotton":1925,"Käthe Kollwitz":1945,"Hashiguchi Goyô":1921,

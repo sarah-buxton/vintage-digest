@@ -13,7 +13,7 @@ for p in picks:
     r = C.repeat_of(c, sent)
     if r: bad.append(f"{c['id']}: repeats {r['id']} sent {r['sent']}"); continue
     if not c["ok"] or c["died"] > C.cutoff(): bad.append(c["id"] + ": fails the print or copyright rule"); continue
-    items.append({**{k: c[k] for k in ("id","museum","number","title","artist","date","medium","page","thumb","file","kind","px","w_cm","h_cm","ppi90","need","max_w","max_h","cat")}, **{k: v for k, v in p.items() if k in ("why","top","cat","title","medium")}})
+    items.append({**{k: c[k] for k in ("id","museum","number","title","artist","date","medium","page","thumb","file","kind","px","w_cm","h_cm","ppi90","need","max_w","max_h","cat")}, **({"movement": c["movement"]} if c.get("movement") else {}), **{k: v for k, v in p.items() if k in ("why","top","cat","title","medium","movement")}})
     sent.append({"id": c["id"], "artist": c["artist"], "title": c["title"], "museum": c["museum"], "hash": c["hash"], "sent": date})
 if bad: sys.exit("Nothing published:\n" + "\n".join(bad))
 ED.mkdir(parents=True, exist_ok=True)

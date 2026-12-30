@@ -72,6 +72,7 @@ function card(p) {
   return el("article", {}, pic, heart, el("div", { className:"b" },
     el("h3", {}, p.title), el("p", {}, [p.artist, p.date].filter(Boolean).join(", ")),
     el("p", {}, p.why || ""),
+    ...(p.movement ? [el("p", { className:"m" }, `Movement: ${p.movement}`)] : []),
     el("p", { className:"m" }, `${p.medium}. ${p.museum}`),
     el("p", { className:"m" }, `Original ${p.w_cm} x ${p.h_cm} cm. Prints well up to ${p.max_w} x ${p.max_h} cm. ${p.ppi90} ppi at 90% size (needs ${p.need}).`),
     el("p", { className:"links" }, link(p.file, `Full-size file (${p.kind})`), link(p.page, "Museum page"))));

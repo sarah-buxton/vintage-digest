@@ -286,7 +286,7 @@
    "artist": "Camille Pissarro",
    "date": "c. 1895",
    "medium": "lithograph (zinc) in black on chine collé",
-   "page": "https://www.nga.gov/artworks/79180",
+   "page": "https://www.nga.gov/collection/art-object-page.79180.html",
    "thumb": "https://api.nga.gov/iiif/7a34a306-19f7-4adf-8135-4b1d47031c5e/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/7a34a306-19f7-4adf-8135-4b1d47031c5e/full/max/0/default.jpg",
    "kind": "JPG",
@@ -301,7 +301,8 @@
    "max_w": 69,
    "max_h": 54,
    "cat": "nude",
-   "why": "Black foliage doing most of the work."
+   "why": "Black foliage doing most of the work.",
+   "movement": "Impressionist"
   },
   {
    "id": "smk:KKS2014-20",
@@ -389,7 +390,7 @@
    "artist": "Ernst Ludwig Kirchner",
    "date": "1937",
    "medium": "woodcut printed in black",
-   "page": "https://www.nga.gov/artworks/154363",
+   "page": "https://www.nga.gov/collection/art-object-page.154363.html",
    "thumb": "https://api.nga.gov/iiif/eef8342c-696f-40e2-be72-685e93e33257/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/eef8342c-696f-40e2-be72-685e93e33257/full/max/0/default.jpg",
    "kind": "JPG",
@@ -415,7 +416,7 @@
    "artist": "Paul Klee",
    "date": "1912",
    "medium": "pen and black ink with wash on cream paper, laid on cardboard",
-   "page": "https://www.nga.gov/artworks/130832",
+   "page": "https://www.nga.gov/collection/art-object-page.130832.html",
    "thumb": "https://api.nga.gov/iiif/1dc697cb-0b47-42a1-9392-9720066f2508/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/1dc697cb-0b47-42a1-9392-9720066f2508/full/max/0/default.jpg",
    "kind": "JPG",
@@ -440,7 +441,7 @@
    "artist": "Paul Gauguin",
    "date": "1894, printed 1941",
    "medium": "woodcut on coated wove paper",
-   "page": "https://www.nga.gov/artworks/129914",
+   "page": "https://www.nga.gov/collection/art-object-page.129914.html",
    "thumb": "https://api.nga.gov/iiif/6b6af597-0f43-44a8-bd77-c1c9ec6298fd/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/6b6af597-0f43-44a8-bd77-c1c9ec6298fd/full/max/0/default.jpg",
    "kind": "JPG",
@@ -465,7 +466,7 @@
    "artist": "Lovis Corinth",
    "date": "1916",
    "medium": "drypoint in black on wove paper",
-   "page": "https://www.nga.gov/artworks/74064",
+   "page": "https://www.nga.gov/collection/art-object-page.74064.html",
    "thumb": "https://api.nga.gov/iiif/80c18770-37fd-43cd-a13c-a40dac77e4d7/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/80c18770-37fd-43cd-a13c-a40dac77e4d7/full/max/0/default.jpg",
    "kind": "JPG",
@@ -764,7 +765,7 @@
    "museum": "The Met, New York",
    "number": "56.121.34",
    "title": "Snails and Tawashi Scrubber",
-   "artist": "Katsushika Hokusai",
+   "artist": "School of Katsushika Hokusai",
    "date": "18th–19th century",
    "medium": "Ink on paper",
    "page": "https://www.metmuseum.org/art/collection/search/57284",
@@ -1049,7 +1050,7 @@
    "artist": "Paul Cezanne",
    "date": "1900/1904",
    "medium": "watercolor over graphite on wove paper",
-   "page": "https://www.nga.gov/artworks/93004",
+   "page": "https://www.nga.gov/collection/art-object-page.93004.html",
    "thumb": "https://api.nga.gov/iiif/d69369a6-7f12-4b92-bb5c-5d2f2b36fb7b/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/d69369a6-7f12-4b92-bb5c-5d2f2b36fb7b/full/max/0/default.jpg",
    "kind": "JPG",
@@ -1064,7 +1065,8 @@
    "max_w": 36,
    "max_h": 52,
    "cat": "surprise",
-   "why": "Unfinished in the right places."
+   "why": "Unfinished in the right places.",
+   "movement": "Post-Impressionist"
   },
   {
    "id": "nga:1942.5.36",
@@ -1074,7 +1076,7 @@
    "artist": "Auguste Rodin",
    "date": "1905",
    "medium": "graphite and watercolor",
-   "page": "https://www.nga.gov/artworks/1029",
+   "page": "https://www.nga.gov/collection/art-object-page.1029.html",
    "thumb": "https://api.nga.gov/iiif/0adf2222-6482-4e01-8139-0b2f9649c133/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/0adf2222-6482-4e01-8139-0b2f9649c133/full/max/0/default.jpg",
    "kind": "JPG",
@@ -1089,7 +1091,8 @@
    "max_w": 40,
    "max_h": 52,
    "cat": "surprise",
-   "why": "One leg, one curve, a wash of skin colour."
+   "why": "One leg, one curve, a wash of skin colour.",
+   "movement": "Romantic"
   },
   {
    "id": "nga:1959.12.10",
@@ -1099,7 +1102,7 @@
    "artist": "Edgar Degas",
    "date": "c. 1898",
    "medium": "washed pastel and transferred pastel",
-   "page": "https://www.nga.gov/artworks/45976",
+   "page": "https://www.nga.gov/collection/art-object-page.45976.html",
    "thumb": "https://api.nga.gov/iiif/28943d67-e0f6-4424-9e05-bd667e59de4f/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/28943d67-e0f6-4424-9e05-bd667e59de4f/full/max/0/default.jpg",
    "kind": "JPG",
@@ -1114,7 +1117,8 @@
    "max_w": 52,
    "max_h": 69,
    "cat": "surprise",
-   "why": "Blue shadows bleeding out of the horse."
+   "why": "Blue shadows bleeding out of the horse.",
+   "movement": "Impressionist"
   },
   {
    "id": "nga:1963.10.102",
@@ -1124,7 +1128,7 @@
    "artist": "Paul Cezanne",
    "date": "1873",
    "medium": "oil on canvas",
-   "page": "https://www.nga.gov/artworks/46577",
+   "page": "https://www.nga.gov/collection/art-object-page.46577.html",
    "thumb": "https://api.nga.gov/iiif/f787246b-badc-4a5a-90b9-16b727c7fea1/full/!900,900/0/default.jpg",
    "file": "https://api.nga.gov/iiif/f787246b-badc-4a5a-90b9-16b727c7fea1/full/max/0/default.jpg",
    "kind": "JPG",
@@ -1139,7 +1143,8 @@
    "max_w": 56,
    "max_h": 69,
    "cat": "surprise",
-   "why": "Dense, wet greens."
+   "why": "Dense, wet greens.",
+   "movement": "Post-Impressionist"
   },
   {
    "id": "rijks:RP-P-1961-152",
