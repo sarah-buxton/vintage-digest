@@ -254,7 +254,7 @@ def run(today, fetch, only=None, full=None):
         if reader["type"] in PRICE_ON_PAGE:
             def due(it):
                 known = items.get(f"{sid}:{it['key']}") or {}
-                if known.get("sold_page"):
+                if known.get("sold_page") or (it.get("_stock_unknown") and known.get("status") == "sold"):
                     return False
                 last = known.get("price_checked")
                 if it.get("price_note"):
@@ -328,6 +328,8 @@ def run(today, fetch, only=None, full=None):
                                                                     or not (prev.get("price") or prev.get("price_checked")))
                     prev.update(status="gone") if archive else prev.update(status="sold", sold_on=today)
                 continue
+            if it.get("_stock_unknown") and prev["status"] == "sold":
+                continue  # this list doesn't say whether it is back in stock
             if prev.get("sold_page") and not it.get("_read"):
                 prev["last_seen"] = today
                 continue

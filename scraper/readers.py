@@ -135,7 +135,12 @@ def read_woo(shop, fetch):
     for page in range(1, 51):
         if page > 1 and _caught_up(shop, products):
             break
-        products = json.loads(fetch(f"{base}/wp-json/wc/store/v1/products?per_page=100&page={page}&orderby=date&order=desc"))
+        try:
+            products = json.loads(fetch(f"{base}/wp-json/wc/store/v1/products?per_page=100&page={page}&orderby=date&order=desc"))
+        except Exception as e:
+            if page > 1 or not 500 <= (http_status(e) or 0) < 600:
+                raise
+            return _read_woo_backup(shop, fetch, e)
         if not products:
             break
         for p in products:
@@ -162,6 +167,25 @@ def read_woo(shop, fetch):
             })
         if len(products) < 100:
             break
+    return items
+
+
+def _read_woo_backup(shop, fetch, failure):
+    """The shop's product feed is broken: WordPress's own list has the same pieces under the same ids,
+    without prices or stock. Known pieces keep their price; new ones get it from their own page."""
+    print(f"  product feed broken ({str(failure)[:80]}): reading the WordPress list instead")
+    reader = {"type": "wp_posts", "base": shop["reader"]["base"], "post_type": "product"}
+    try:
+        items = read_wp_posts(dict(shop, reader=reader), fetch)
+    except Unreachable:
+        raise
+    except Exception:
+        raise failure
+    if not items:
+        raise failure
+    for it in items:
+        it.update(price=None, _stock_unknown=True)
+        it.pop("source_date", None)
     return items
 
 
