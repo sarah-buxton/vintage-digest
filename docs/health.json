@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-30",
  "totals": {
-  "pieces": 19755,
-  "photos_tested": 1080,
+  "pieces": 19747,
+  "photos_tested": 1049,
   "photos_broken": 0,
   "no_photo": 2,
   "no_price": 1498,
@@ -20,12 +20,28 @@
    ]
   },
   {
+   "shop": "vintage-design-store-breda",
+   "kind": "shop",
+   "examples": [
+    "https://www.vintagedesignstore.nl"
+   ],
+   "text": "Not read since 2026-12-29: www.vintagedesignstore.nl didn't answer (ConnectionError)"
+  },
+  {
+   "shop": "studio-nine-design-roosendaal",
+   "kind": "shop",
+   "examples": [
+    "https://www.studioninedesign.nl"
+   ],
+   "text": "Not read since 2026-12-29: www.studioninedesign.nl didn't answer (ConnectionError)"
+  },
+  {
    "shop": "massmoderndesign-roosendaal",
    "kind": "shop",
    "examples": [
     "https://www.massmoderndesign.com"
    ],
-   "text": "Not read since 2026-12-29: HTTPError: 500 Server Error: Internal Server Error for url: https://massmoderndesign.com/gallery/"
+   "text": "Not read since 2026-12-29: massmoderndesign.com didn't answer (ConnectionError)"
   },
   {
    "shop": "objekt-asperen",
@@ -33,15 +49,7 @@
    "examples": [
     "https://www.objekt-vintage.nl"
    ],
-   "text": "Not read since 2026-12-29: HTTPError: 503 Server Error: Service Unavailable for url: https://www.objekt-vintage.nl/wp-json/wp/v2/portfolio?per_page=100&page=1&_embed=1&portfolio_category_exclude=62"
-  },
-  {
-   "shop": "nuvintage-delft",
-   "kind": "shop",
-   "examples": [
-    "https://nuvintage.nl"
-   ],
-   "text": "Found 20 items, last time 1059. Disappearances ignored this week."
+   "text": "Not read since 2026-12-29: www.objekt-vintage.nl didn't answer (ConnectionError)"
   }
  ],
  "shops": [
@@ -237,7 +245,7 @@
   {
    "id": "studio-nine-design-roosendaal",
    "pieces": 126,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -345,7 +353,7 @@
   {
    "id": "vangee-studio-dronten",
    "pieces": 44,
-   "photos_tested": 8,
+   "photos_tested": 9,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -408,7 +416,7 @@
   {
    "id": "vintage-design-store-breda",
    "pieces": 172,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -731,8 +739,8 @@
   },
   {
    "id": "nuvintage-delft",
-   "pieces": 1091,
-   "photos_tested": 38,
+   "pieces": 1083,
+   "photos_tested": 30,
    "photos_broken": 0,
    "no_photo": 2,
    "no_price": 23,
@@ -984,7 +992,7 @@
   {
    "id": "massmoderndesign-roosendaal",
    "pieces": 799,
-   "photos_tested": 8,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 27,

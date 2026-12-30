@@ -2518,7 +2518,8 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "woo",
+    "base": "https://nuvintage.nl"
    },
    "note": null,
    "design_icons": true,
