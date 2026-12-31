@@ -487,7 +487,10 @@
     "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/fully-renovated-walnut-spider-table-h259-jindrich-halabala-1950-s/id-f_35827972": "https://a.1stdibscdn.com/fully-renovated-walnut-spider-table-h259-by-jindrich-halabala-1950-s-for-sale/1121189/f_358279721692946348581/35827972_datamatics.jpg?width=768",
     "https://www.1stdibs.com/furniture/tables/game-tables/restored-art-deco-h259-game-table-jindrich-halabala-up-zavody-1930s/id-f_35759362": "https://a.1stdibscdn.com/restored-art-deco-h259-game-table-by-jindrich-halabala-for-up-zavody-1930s-for-sale/1121189/f_357593621692595477857/35759362_datamatics.jpg?width=768",
     "https://www.1stdibs.com/furniture/tables/end-tables/spider-table-jindrich-halabala-circa-1940s/id-f_14967611/": "https://a.1stdibscdn.com/spider-table-by-jindrich-halabala-circa-1940s-for-sale/1121189/f_149676111559715774184/14967611_master.jpg?width=768",
-    "https://www.proantic.com/en/1775289-wrought-iron-cellar-rat-18th-century.html": "https://www.proantic.com/galerie/giron/img/1775289-main-6a2832b36d37e.jpg"
+    "https://www.proantic.com/en/1775289-wrought-iron-cellar-rat-18th-century.html": "https://www.proantic.com/galerie/giron/img/1775289-main-6a2832b36d37e.jpg",
+    "https://www.marktplaats.nl/v/antiek-en-kunst/kunst-overige-kunst/m2481786715-wendingen-4e-serie-1921-nummer-4-5-architectura-et-amicitia": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ff198229-cee9-4ee3-901c-f716261c420e?rule=ecg_mp_eps$_86",
+    "https://www.marktplaats.nl/v/antiek-en-kunst/kunst-overige-kunst/m2481792401-wendingen-4e-serie-1921-nummer-1-2-willem-van-konijnenburg": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1c8d85b2-19d1-4d9a-9b7e-ca364dfa0265?rule=ecg_mp_eps$_86",
+    "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-hanglampen/m2482723298-vintage-space-age-plafondlamp-vaste-prijs-ophalen": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/df9eac2f-a422-41ab-ab01-61018de20875?rule=ecg_mp_eps$_86"
   },
   "listings": {
     "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/art-deco-amsterdamse-school-coffee-table-piet-kramer-randoe-circa-1919/id-f_51321812/": {
@@ -1787,8 +1790,14 @@
     "https://www.whoppah.com/products/spider-coffee-table-h-259-by-jindrich-halabala-for-up-zavody-mid-century-modern-design-1960s-czechoslovakia": {},
     "https://www.whoppah.com/products/spider-coffee-table-h259-functionalist-table-by-jindrich-halabala-1930s": {},
     "https://www.ebay.de/itm/267606312503": {},
-    "https://www.ebay.de/itm/166469876792": {},
-    "https://www.ebay.de/itm/376123764598": {},
+    "https://www.ebay.de/itm/166469876792": {
+      "price": "€399",
+      "checked": "2026-12-31"
+    },
+    "https://www.ebay.de/itm/376123764598": {
+      "price": "€320",
+      "checked": "2026-12-31"
+    },
     "https://www.incollect.com/node/631944": {
       "checked": "2026-12-31"
     },
@@ -3220,6 +3229,144 @@
     "https://www.ebay.it/itm/325828465318": {
       "price": "€435",
       "checked": "2026-12-31"
+    },
+    "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/osvaldo-borsani-blond-walnut-center-table-coffee-table-italy-1940s/id-f_34112152/": {
+      "price": "€2,700",
+      "posted": "2023-05-03",
+      "checked": "2026-12-31"
+    },
+    "https://www.marktplaats.nl/v/antiek-en-kunst/kunst-overige-kunst/m2481786715-wendingen-4e-serie-1921-nummer-4-5-architectura-et-amicitia": {
+      "posted": "2026-12-28",
+      "checked": "2026-12-31"
+    },
+    "https://www.smeerling-antiek.nl/product/1035/hallamp-amsterdamse-school-v.-d-10": {
+      "price": "€125",
+      "checked": "2026-12-31"
+    },
+    "https://www.proantic.com/en/1613335-amsterdam-school-style-hand-chased-copper-wall-lamp.html": {
+      "price": "€325",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-standing-lamp-1920s-1": {
+      "price": "€3,300",
+      "checked": "2026-12-31"
+    },
+    "https://www.theoldcinema.co.uk/midcentury-spider-table-model-h-259-by-jindrich-halabala-c-1950.html": {
+      "price": "£500",
+      "checked": "2026-12-31"
+    },
+    "https://www.sdvu.be/produit/69577/": {
+      "checked": "2026-12-31"
+    },
+    "https://www.1stdibs.com/de/m%C3%B6bel/tische/couch-und-cocktailtische/mid-century-1930er-jahre-art-deco-couchtisch-gaetano-borsani-beschriftet-von-osvaldo/id-f_6793581": {
+      "price": "€3,507",
+      "posted": "2017-03-19",
+      "checked": "2026-12-31"
+    },
+    "https://www.marktplaats.nl/v/antiek-en-kunst/kunst-overige-kunst/m2481792401-wendingen-4e-serie-1921-nummer-1-2-willem-van-konijnenburg": {
+      "posted": "2026-12-28",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-floor-lamp-1920s": {
+      "price": "€3,000",
+      "checked": "2026-12-31"
+    },
+    "https://www.1stdibs.com/furniture/lighting/table-lamps/dutch-art-deco-batik-wood-table-lamp-louis-bogtman-circa-1925/id-f_53901172/": {
+      "price": "€1,850",
+      "posted": "2026-12-27",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-standing-lamp-1920s-4": {
+      "price": "€4,200",
+      "checked": "2026-12-31"
+    },
+    "https://www.marktplaats.nl/v/huis-en-inrichting/lampen-hanglampen/m2482723298-vintage-space-age-plafondlamp-vaste-prijs-ophalen": {
+      "posted": "2026-12-31",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-table-lamp-1920s-5": {
+      "price": "€3,600",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-table-lamp-1920s-4": {
+      "price": "€3,000",
+      "checked": "2026-12-31"
+    },
+    "https://www.ebay.de/itm/135309125448": {
+      "price": "€472",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/standing-lamp-from-amsterdam-school-1920s": {
+      "price": "€3,300",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-metal-and-parchment-desk-lamp-1920s": {
+      "price": "€1,750",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/vintage-amsterdam-school-standing-lamp-1920s": {
+      "price": "€3,300",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/art-deco-amsterdam-school-copper-printed-glass-pendant-lamp-1920s": {
+      "price": "€2,400",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-art-deco-wooden-table-lamp-1930s": {
+      "price": "€2,100",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-art-deco-hexagonal-hallway-lamp-with-painted-glass-1920": {
+      "price": "€450",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/dutch-art-deco-amsterdam-school-table-lamp-1920s": {
+      "price": "€1,250",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/art-deco-dutch-amsterdam-school-ceiling-lamp-with-floral-motifs-1930s": {
+      "price": "€225",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/art-deco-amsterdam-school-hammered-metal-table-lamp-by-johan-verhey-1930s": {
+      "price": "€1,150",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/amsterdam-school-copper-and-linen-pendant-by-johanna-van-eijbergen-for-g-dikkers-co-1920s": {
+      "price": "€1,745",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/large-amsterdam-school-art-deco-stained-glass-pendant-lamp-with-bronze-frame-in-the-style-of-tuschinski": {
+      "price": "€595",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/hand-painted-amsterdamse-school-table-lamps-by-h-steinpatz-1940s-set-of-2": {
+      "price": "€3,250",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/art-deco-amsterdamse-school-geometric-chandelier-with-satinated-tubes-1930": {
+      "price": "€2,178",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/art-deco-amsterdam-school-painted-glass-chandelier-the-netherlands-1930s": {
+      "price": "€1,550",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/art-deco-amsterdamse-school-pendant-lamp-in-wrought-iron-and-glass-by-a-d-copier-1930s": {
+      "price": "€1,125",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/large-thalia-theater-ijmuiden-wall-lamp-1930s": {
+      "price": "€15,000",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/1930s-amsterdamse-school-standing-lamp": {
+      "price": "€3,000",
+      "checked": "2026-12-31"
+    },
+    "https://www.pamono.eu/copper-cassiope-9-level-suspension-lamps-by-sebastien-sauze-set-of-2-1": {
+      "price": "€30,492",
+      "checked": "2026-12-31"
     }
   },
   "verified": {
@@ -3855,7 +4002,74 @@
     "https://images1.vinted.net/t/05_017e6_i7MA8A6UVNBKYTWWrLd4QHQB/f800/427ab032.webp?s=8184da03310a2273dd22079063dea754e4999122": "2026-12-31",
     "https://i.ebayimg.com/images/g/GtUAAOSwHVdkyBa-/s-l400.jpg": "2026-12-31",
     "https://img.leboncoin.fr/api/v1/lbcpb1/images/bb/f8/e6/bbf8e6b369be891c3271ebd9fa2706ea6770b9a7.jpg?rule=ad-large": "2026-12-31",
-    "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/77/a6/a477a62e6d3788e5e5dbf29d6a772a9731929306.jpg?rule=ad-large": "2026-12-31"
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/77/a6/a477a62e6d3788e5e5dbf29d6a772a9731929306.jpg?rule=ad-large": "2026-12-31",
+    "https://a.1stdibscdn.com/osvaldo-borsani-blond-walnut-center-table-coffee-table-italy-1930s-for-sale/f_30673/f_341121521683137117646/f_34112152_1683137118376_bg_processed.jpg": "2026-12-31",
+    "https://a.1stdibscdn.com/archivesE/upload/3663232/f_67935811490039450441/tavolino_tondo_vintage_design_osvaldo_borsani_MAI48_1_org_master.jpg": "2026-12-31",
+    "https://i.ebayimg.com/images/g/OWAAAOSwrxpd7LDc/s-l400.jpg": "2026-12-31",
+    "https://cms.smeerling-antiek.nl/local/upload/p_15c8bb506b406d0.40303481.jpg": "2026-12-31",
+    "https://a.1stdibscdn.com/archivesE/upload/f_80962/f_539011721798357327267/6f44fe5c-b21c-4af4-b37c-f98a841acc56/DSC06010_bg_processed.JPG?width=768": "2026-12-31",
+    "https://www.proantic.com/galerie/koos-limburg-jnr/img/1613335-main-68c1ad75de073.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/4/2414951_2l2q7oqz0q/amsterdam-school-standing-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/6/2666982_3dzlv7gbdd/amsterdam-school-floor-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/5/2598391_0h88jl5ymc/amsterdam-school-standing-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/7/2719849_twgqrxflk9/amsterdam-school-table-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/7/2719850_xsolt8eqnc/amsterdam-school-table-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/6/2666983_72zgcjysp3/standing-lamp-from-amsterdam-school-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/6/2656564_ijyp3xmv16/amsterdam-school-metal-and-parchment-desk-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/7/2714155_14m0b8hyok/vintage-amsterdam-school-standing-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/3/2399388_liqqshg7l4/art-deco-amsterdam-school-copper-printed-glass-pendant-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/6/2627560_jwiiaygf4m/amsterdam-school-art-deco-wooden-table-lamp-1930s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/5/2576363_3bcdnmv5b9/amsterdam-school-art-deco-hexagonal-hallway-lamp-with-painted-glass-1920.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/1/2159766_j1ovlo8j02/dutch-art-deco-amsterdam-school-table-lamp-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/7/2726953_r7enqn53sg/art-deco-dutch-amsterdam-school-ceiling-lamp-with-floral-motifs-1930s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/9/1/912526_hq9adylws3/art-deco-amsterdam-school-hammered-metal-table-lamp-by-johan-verhey-1930s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/4/2420762_urvm5yfyqs/amsterdam-school-copper-and-linen-pendant-by-johanna-van-eijbergen-for-g-dikkers-co-1920s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/6/2612932_36ljxx814o/large-amsterdam-school-art-deco-stained-glass-pendant-lamp-with-bronze-frame-in-the-style-of-tuschinski.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/2/2269689_ooj78tr1l5/hand-painted-amsterdamse-school-table-lamps-by-h-steinpatz-1940s-set-of-2.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/5/2558020_7ggf41na65/art-deco-amsterdamse-school-geometric-chandelier-with-satinated-tubes-1930.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/2/2243177_3yr6rnpmx4/art-deco-amsterdam-school-painted-glass-chandelier-the-netherlands-1930s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/1/7/1703787_z860iweotc/art-deco-amsterdamse-school-pendant-lamp-in-wrought-iron-and-glass-by-a-d-copier-1930s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/1/9/1948795_0vf0fusr9l/large-thalia-theater-ijmuiden-wall-lamp-1930s.jpg": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/2/1/2117721_rsarkxgkug/1930s-amsterdamse-school-standing-lamp.jpg": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/lamp-amsterdamse-school-K0AHBIBY6PKO.jpg?v=1vi5ivp": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/art-deco-amsterdamse-school-lamp-vloerlamp-jaren-twintig-LTITFX34F7Q8.jpg?v=1i1ittf": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/art-deco-amsterdamse-school-lamp-glas-in-lood-1920s-9IR4R6PUMN85.jpg?v=1o2ghlw": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-lantaarnlampmessingkoperfacet-geslepen-glas-QWUHH7IQQD6J.jpg?v=1exgzn": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/art-deco-amsterdamse-school-smeedijzeren-lamp-jaren-twintig-RPOZEA0ZXJHQ.jpg?v=fx7npk": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/art-deco-amsterdamse-school-smeedijzeren-lamp-glas-in-lood-kap-DMM94AIONMJS.jpg?v=1h30gma": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/prachtige-staande-lamp-uit-de-amsterdamse-school-periode.jpg?v=zx9uo9": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-metalen-perkamenten-bureaulamp-jaren-20-OL3MJ5I8ME0R.jpg?v=8wo3bi": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/antieke-nederlandse-amsterdamse-school-art-deco-hanglamp-jaren-20-40-cm-glas-in-lood-toegeschreven-aan-de-nieuwe-ho-3IQVZLB1T02G.jpg?v=1offwr7": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-vloerlamp-smeedijzer-glas-in-lood-44BNTEXY2JBI.jpg?v=1xr31vp": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-glas-in-lood-hanglamp-GLZJR76CBJ2Y.jpg?v=3o1j9a": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/qamsterdamse-school-lantaarn-met-geslepen-glas-1F8MV2I24G3L.jpg?v=cqlc7u": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdams-school-stijl-lantaarn-hanglamp-glas-messing-1930s-2TRO1SPIEF5Q.jpg?v=cpfqcj": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-kunst-ambachten-smeedijzeren-vloerlamp-RL3CUH3WV2U4.jpg?v=v4buih": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-art-deco-vloerlamp-gebrandschilderd-glazen-kap-geometrisch-design-eikenhout-voet-G90WLRG3ZBK7.jpg?v=p5n0le": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/art-deco-amsterdamse-school-pagode-stijl-hanglampje-20s-30s-FIQ0O0VWZXFW.jpg?v=h55ha3": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-lantaarnlamp-hanglamp-koper-glas-1e-kwart-20e-eeuw-XUUDZE0KIE3U.jpg?v=r6pu28": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amsterdamse-school-tafellamp-palisander-porselein-2e-kwart-20e-eeuw-L8CXTXDOHV9O.jpg?v=jbiimn": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/amberkleurige-art-deco-art-nouveau-amsterdamse-school-pagode-stijl-hanglamp-ECIIMLN1BIP7.jpg?v=rhzeu5": "2026-12-31",
+    "https://www.whoppah.com/nl/share/product/antieke-xl-art-deco-amsterdamse-school-hanglamp-1920s-EVIS58UYAQQ8.jpg?v=18kzhxr": "2026-12-31",
+    "https://theoldcinema.b-cdn.net/media/catalog/product/cache/f2aad3f321f2f605da1df7e16dac5b17/1/9/1950-jindrich-halabala-coffee-table-model-h-259-spider-dark_33_40489e.jpg": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/6f/a9/9b/6fa99b339d91bc80283e61796a56cd308e9b1a00.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/6a/2b/f0/6a2bf04157efab08a949a9f4ddc296fecf685595.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/e5/98/ec/e598ec01ef71f1d185fce8e8223ad6ffc3032823.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/f9/70/a4/f970a45aeba8a00c8a7a4ef0d10e82ed9f4e7a9c.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/eb/e3/42/ebe3422718990b0ea3b838cd306f74adaa125fb1.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/35/52/48/3552488b0cb02c42743264bcc3a1de2c344bae85.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/94/6c/c7/946cc7b9fcc0e218343290dad22207ba7150c408.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/5a/8c/d5/5a8cd5f4666313158387aa35bef05fa3c018e60a.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/57/b1/8b/57b18b443891d3ce76ee38aaeecf68c7d9d3c7e7.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/ae/48/8a/ae488a19562c2cd1c73ed9231315d38259a0cac4.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/24/53/c4/2453c41e7233593c312dbcea211ee49a87adf246.jpg?rule=ad-image": "2026-12-31",
+    "https://img.leboncoin.fr/api/v1/lbcpb1/images/a9/bd/50/a9bd50c668e347373e68c6ff153b898091541c64.jpg?rule=ad-image": "2026-12-31",
+    "https://cdn20.pamono.com/p/s/1/6/1684041_texg3ws8f1/copper-cassiope-9-level-suspension-lamps-by-sebastien-sauze-set-of-2.jpg": "2026-12-31",
+    "https://www.sdvu.be/wp-content/uploads/2026/12/PB040093.jpg": "2026-12-31",
+    "https://i.ebayimg.com/images/g/~8wAAOSwaZZl7H19/s-l400.jpg": "2026-12-31",
+    "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ff198229-cee9-4ee3-901c-f716261c420e?rule=ecg_mp_eps$_86": "2026-12-31",
+    "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1c8d85b2-19d1-4d9a-9b7e-ca364dfa0265?rule=ecg_mp_eps$_86": "2026-12-31",
+    "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/df9eac2f-a422-41ab-ab01-61018de20875?rule=ecg_mp_eps$_86": "2026-12-31"
   },
   "broken": [
     "https://a.1stdibscdn.com/1900-1920-brass-glass-amsterdam-school-lantern-for-sale/f_21643/f_258640221635285444373776/f_25864022_1635285444102_bg_processed.jpg?width=768",

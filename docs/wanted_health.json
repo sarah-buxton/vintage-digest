@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-31",
- "listings": 708,
+ "listings": 776,
  "ended": 209,
- "not_confirmed": 117,
+ "not_confirmed": 149,
  "without_photo": 8,
  "without_price": 85,
  "missing": [
@@ -44,7 +44,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "whoppah.com didn't let us read the page (429)"
+   "why": "whoppah.com refuses automatic visits"
   },
   {
    "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
@@ -60,7 +60,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (a robot check instead of the listing)"
+   "why": "ebay.fr didn't let us read the page (403)"
   },
   {
    "url": "https://www.ebay.fr/itm/313130864388",
@@ -68,7 +68,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (403)"
+   "why": "ebay.fr didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-dining-chair-michel-de-klerk-1916/id-f_2620852/",
@@ -133,6 +133,14 @@
    "price": false,
    "confirmed": true,
    "why": "its page states none"
+  },
+  {
+   "url": "https://www.ebay.ie/itm/402001330384",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.ie didn't let us read the page (403)"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/winkelman-van-der-bijl-amsterdam-school-of-design-metal-cut-out-table-lamp-winkelman-van-der-bijl-824022",
@@ -527,6 +535,166 @@
    "why": "its page states none"
   },
   {
+   "url": "https://www.whoppah.com/nl/producten/lamp-amsterdamse-school",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com didn't let us read the page (429)"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/art-deco-amsterdamse-school-lamp-vloerlamp-jaren-twintig",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com didn't let us read the page (429)"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/art-deco-amsterdamse-school-lamp-glas-in-lood-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdamse-school-lantaarnlampmessingkoperfacet-geslepen-glas",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/art-deco-amsterdamse-school-smeedijzeren-lamp-jaren-twintig",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/art-deco-amsterdamse-school-smeedijzeren-lamp-glas-in-lood-kap",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/beautiful-floor-lamp-from-the-amsterdamse-school-era",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdam-school-metal-parchment-desk-lamp-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/antique-dutch-amsterdam-school-art-deco-pendant-lamp-1920s-40-cm-stained-glass-attributed-to-de-nieuwe-honsel",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdamse-school-vloerlamp-smeedijzer-glas-in-lood",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdamse-school-glas-in-lood-hanglamp",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/qamsterdamse-school-lantaarn-met-geslepen-glas",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdams-school-stijl-lantaarn-hanglamp-glas-messing-1930s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdam-school-arts-crafts-wrought-iron-floorlamp",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdamse-school-art-deco-vloerlamp-gebrandschilderd-glazen-kap-geometrisch-design-eikenhout-voet",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/art-deco-amsterdamse-school-pagode-stijl-hanglampje-20s-30s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdamse-school-lantaarnlamp-hanglamp-koper-glas-1e-kwart-20e-eeuw-2",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amsterdamse-school-tafellamp-palisander-porselein-2e-kwart-20e-eeuw-2",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/amberkleurige-art-deco-art-nouveau-amsterdamse-school-pagode-stijl-hanglamp",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.whoppah.com/nl/producten/antieke-xl-art-deco-amsterdamse-school-hanglamp-1920s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
    "url": "https://www.whoppah.com/products/art-deco-model-259-spider-table-by-jindrich-halabala-for-up-zavody-1930s-XZ5ZUDRW88SC",
    "photo": true,
    "sold": false,
@@ -724,23 +892,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.de/itm/166469876792",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.de didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.de/itm/376123764598",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.de refuses automatic visits"
+   "why": "ebay.de didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.whoppah.com/products/jindrich-halabala-coffee-table-1940s-czechoslovak-art-deco-LJED3XICDQ9L",
@@ -885,14 +1037,6 @@
    "price": false,
    "confirmed": true,
    "why": "its page states none"
-  },
-  {
-   "url": "https://www.ebay.de/itm/135309125448",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.de refuses automatic visits"
   },
   {
    "url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/max-sauze-orion-ceiling-light-brass/id-f_32663772",
@@ -1100,7 +1244,7 @@
    "sold": false,
    "price": false,
    "confirmed": false,
-   "why": "whoppah.com didn't let us read the page (429)"
+   "why": "whoppah.com refuses automatic visits"
   },
   {
    "url": "https://www.leboncoin.fr/ad/decoration/3321905126",
@@ -1108,7 +1252,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
+   "why": "leboncoin.fr refuses automatic visits"
   },
   {
    "url": "https://www.leboncoin.fr/ad/decoration/3335359984",
@@ -1487,12 +1631,116 @@
    "why": "its page states none"
   },
   {
+   "url": "https://www.leboncoin.fr/ad/decoration/3337411142",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3269573846",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3100123193",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2063223888",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3027952502",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2623880754",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2845416577",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3260060433",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2959037945",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2901839600",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2901849802",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/2900788779",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3254257044",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
    "url": "https://www.ebay.de/itm/145834785478",
    "photo": true,
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de refuses automatic visits"
+   "why": "ebay.de didn't let us read the page (403)"
   },
   {
    "url": "https://www.selency.nl/p/4QAWCYCZ/nestore-desk-lamp-or-floor-lamp-by-carlo-forcolini-for-artemide-1990s-h-max-127cm",
@@ -1540,7 +1788,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de refuses automatic visits"
+   "why": "ebay.de didn't let us read the page (403)"
   },
   {
    "url": "https://www.whoppah.com/products/nestore-terra-xxl-floor-lamp-by-carlo-forcolini-for-artemide-S9BIW8LOI9L8",
@@ -1557,6 +1805,14 @@
    "price": true,
    "confirmed": false,
    "why": "deesup.com didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.ebay.co.uk/itm/226038013566",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.co.uk didn't let us read the page (403)"
   },
   {
    "url": "https://drouot.com/en/l/26111193-pablo-ruiz-picasso-malaga-1881",
