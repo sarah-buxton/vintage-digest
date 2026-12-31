@@ -376,7 +376,8 @@
 "last_count": 68,
 "unreachable": false,
 "last_ok": "2026-12-30",
-"sold_rules": 5
+"sold_rules": 5,
+"image_rule": "no_size"
 },
 "jean-michel-store-venlo": {
 "baseline_done": true,
@@ -1484,35 +1485,14 @@
 },
 "studio-rafe": {
 "baseline_done": true,
-"detected": {
-"type": "html",
-"listings": [
-{
-"url": "https://studio-rafe.com/"
-},
-{
-"url": "https://studio-rafe.com/new"
-},
-{
-"url": "https://studio-rafe.com/products"
-},
-{
-"url": "https://studio-rafe.com/shop"
-},
-{
-"url": "https://studio-rafe.com/shop/"
-}
-],
-"link_pattern": "studio\\-rafe\\.com[^?#]*/products?/[^/?#]+/?$"
-},
 "status": "ok",
 "error": null,
 "warning": null,
 "last_run": "2026-12-31",
-"last_count": 41,
+"last_count": 61,
 "unreachable": false,
 "last_ok": "2026-12-31",
-"sold_rules": 4
+"sold_rules": 5
 },
 "puttenaers-diest": {
 "baseline_done": true,
@@ -1843,8 +1823,8 @@
 "unreachable": false,
 "last_ok": "2026-12-31",
 "last_run": "2026-12-31",
-"last_count": 207,
-"sold_rules": 3
+"last_count": 206,
+"sold_rules": 4
 }
 },
 "items": {
@@ -212675,8 +212655,8 @@ null
 "price": 295.0,
 "type": "Decor & art",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-28",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -212751,8 +212731,8 @@ null
 "price": 15000.0,
 "type": "Storage",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-23",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -212846,8 +212826,8 @@ null
 "price": 3500.0,
 "type": "Decor & art",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -212903,8 +212883,8 @@ null
 "price": 1495.0,
 "type": "Lighting",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -212941,8 +212921,8 @@ null
 "price": 295.0,
 "type": "Lighting",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-25",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -212960,8 +212940,8 @@ null
 "price": 1400.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-27",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -213074,8 +213054,8 @@ null
 "price": 140.0,
 "type": "Decor & art",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -213112,8 +213092,8 @@ null
 "price": 990.0,
 "type": "Lighting",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -213167,8 +213147,8 @@ null
 "price": 495.0,
 "type": "Lighting",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -213477,12 +213457,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-28",
+"2026-12-31",
 null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "studio-rafe:/products/spazio-series-sideboard-by-studio-bbpr-for-olivetti-circa-1960": {
 "shop": "studio-rafe",
@@ -213552,8 +213532,8 @@ null
 "price": 3500.0,
 "type": "Decor & art",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -213569,11 +213549,11 @@ null
 "title": "Danish Teak and brass floor lamp Circa. 1960 €575 incl. BTW",
 "url": "https://studio-rafe.com/products/danish-teak-and-brass-floor-lamp-circa-1960/",
 "image": "https://studio-rafe.com/wp-content/uploads/2026/04/Danish-Teak-and-brass-floor-lamp-Circa.-1960-9.jpg",
-"price": null,
+"price": 575.0,
 "type": "Lighting",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-27",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -213581,7 +213561,8 @@ null
 null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2026-12-31"
 },
 "studio-rafe:/products/modernist-work-from-1983-by-jozef-mees-1889-1987": {
 "shop": "studio-rafe",
@@ -213591,8 +213572,8 @@ null
 "price": 5200.0,
 "type": "Other",
 "first_seen": "2026-12-16",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": true,
 "price_history": [
 [
@@ -251158,8 +251139,8 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-28",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -251177,8 +251158,8 @@ null
 "price_note": null,
 "type": "Other",
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-27",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -251196,8 +251177,8 @@ null
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-28",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -251215,8 +251196,8 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-28",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -251234,8 +251215,8 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -251253,8 +251234,8 @@ null
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -251272,8 +251253,8 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-17",
-"last_seen": "2026-12-28",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -271064,8 +271045,8 @@ null
 "price_note": null,
 "type": "Other",
 "first_seen": "2026-12-19",
-"last_seen": "2026-12-27",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -271659,8 +271640,8 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-20",
-"last_seen": "2026-12-27",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -281694,8 +281675,8 @@ null
 "price_note": null,
 "type": "Other",
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-28",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -281713,8 +281694,8 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-23",
-"last_seen": "2026-12-30",
-"status": "gone",
+"last_seen": "2026-12-31",
+"status": "live",
 "baseline": false,
 "price_history": [
 [
@@ -314295,7 +314276,7 @@ null
 "price": 310.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314354,7 +314335,7 @@ null
 "price": 1100.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314373,7 +314354,7 @@ null
 "price": 460.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314412,7 +314393,7 @@ null
 "price": 280.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314511,7 +314492,7 @@ null
 "price": 1200.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314530,7 +314511,7 @@ null
 "price": 1250.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314549,7 +314530,7 @@ null
 "price": 250.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314588,7 +314569,7 @@ null
 "price": 325.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314607,7 +314588,7 @@ null
 "price": 1300.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314626,7 +314607,7 @@ null
 "price": 330.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314645,7 +314626,7 @@ null
 "price": 165.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314684,7 +314665,7 @@ null
 "price": 500.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314803,7 +314784,7 @@ null
 "price": 845.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314842,7 +314823,7 @@ null
 "price": 225.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314861,7 +314842,7 @@ null
 "price": 295.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314920,7 +314901,7 @@ null
 "price": 520.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -314959,7 +314940,7 @@ null
 "price": 1250.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315118,7 +315099,7 @@ null
 "price": 530.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315137,7 +315118,7 @@ null
 "price": 275.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315216,7 +315197,7 @@ null
 "price": 395.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315235,7 +315216,7 @@ null
 "price": 1850.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315254,7 +315235,7 @@ null
 "price": 1050.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315293,7 +315274,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315312,7 +315293,7 @@ null
 "price": 1950.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315331,7 +315312,7 @@ null
 "price": 775.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315450,7 +315431,7 @@ null
 "price": 650.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315489,7 +315470,7 @@ null
 "price": 450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315528,7 +315509,7 @@ null
 "price": 275.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315667,7 +315648,7 @@ null
 "price": 575.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315766,7 +315747,7 @@ null
 "price": 540.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315785,7 +315766,7 @@ null
 "price": 325.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315804,7 +315785,7 @@ null
 "price": 575.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315923,7 +315904,7 @@ null
 "price": 495.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315962,7 +315943,7 @@ null
 "price": 375.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -315981,7 +315962,7 @@ null
 "price": 4100.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316040,7 +316021,7 @@ null
 "price": 245.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316059,7 +316040,7 @@ null
 "price": 225.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316198,7 +316179,7 @@ null
 "price": 525.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316217,7 +316198,7 @@ null
 "price": 525.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316236,7 +316217,7 @@ null
 "price": 525.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316335,7 +316316,7 @@ null
 "price": 450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316574,7 +316555,7 @@ null
 "price": 420.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316593,7 +316574,7 @@ null
 "price": 2400.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316612,7 +316593,7 @@ null
 "price": 420.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316791,7 +316772,7 @@ null
 "price": 400.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316890,7 +316871,7 @@ null
 "price": 1225.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316929,7 +316910,7 @@ null
 "price": 1100.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -316948,7 +316929,7 @@ null
 "price": 650.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317027,7 +317008,7 @@ null
 "price": 1375.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317066,7 +317047,7 @@ null
 "price": 3300.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317225,7 +317206,7 @@ null
 "price": 850.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317304,7 +317285,7 @@ null
 "price": 165.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317323,7 +317304,7 @@ null
 "price": 525.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317342,7 +317323,7 @@ null
 "price": 950.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317421,7 +317402,7 @@ null
 "price": 485.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317440,7 +317421,7 @@ null
 "price": 5000.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317459,7 +317440,7 @@ null
 "price": 900.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317478,7 +317459,7 @@ null
 "price": 1500.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317497,7 +317478,7 @@ null
 "price": 680.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317536,7 +317517,7 @@ null
 "price": 625.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317555,7 +317536,7 @@ null
 "price": 450.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317574,7 +317555,7 @@ null
 "price": 1500.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317593,7 +317574,7 @@ null
 "price": 540.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317612,7 +317593,7 @@ null
 "price": 1450.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317631,7 +317612,7 @@ null
 "price": 775.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317670,7 +317651,7 @@ null
 "price": 1200.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317709,7 +317690,7 @@ null
 "price": 285.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317748,7 +317729,7 @@ null
 "price": 375.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317827,7 +317808,7 @@ null
 "price": 550.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317926,7 +317907,7 @@ null
 "price": 385.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -317985,7 +317966,7 @@ null
 "price": 1100.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318024,7 +318005,7 @@ null
 "price": 875.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318103,7 +318084,7 @@ null
 "price": 300.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318122,7 +318103,7 @@ null
 "price": 395.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318261,7 +318242,7 @@ null
 "price": 525.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318300,7 +318281,7 @@ null
 "price": 300.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318319,7 +318300,7 @@ null
 "price": 60.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318338,7 +318319,7 @@ null
 "price": 2800.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318597,7 +318578,7 @@ null
 "price": 440.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318796,7 +318777,7 @@ null
 "price": 385.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318855,7 +318836,7 @@ null
 "price": 550.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -318874,7 +318855,7 @@ null
 "price": 135.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319073,7 +319054,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319092,7 +319073,7 @@ null
 "price": 775.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319151,7 +319132,7 @@ null
 "price": 310.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319170,7 +319151,7 @@ null
 "price": 920.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319209,7 +319190,7 @@ null
 "price": 850.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319228,7 +319209,7 @@ null
 "price": 1180.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319267,7 +319248,7 @@ null
 "price": 385.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319286,7 +319267,7 @@ null
 "price": 795.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319325,7 +319306,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319364,7 +319345,7 @@ null
 "price": 1400.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319383,7 +319364,7 @@ null
 "price": 1200.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319442,7 +319423,7 @@ null
 "price": 275.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319541,7 +319522,7 @@ null
 "price": 9500.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319560,7 +319541,7 @@ null
 "price": 795.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319599,7 +319580,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319619,7 +319600,7 @@ null
 "price": 795.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319638,7 +319619,7 @@ null
 "price": 895.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319717,7 +319698,7 @@ null
 "price": 375.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319836,7 +319817,7 @@ null
 "price": 1500.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319875,7 +319856,7 @@ null
 "price": 1800.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319954,7 +319935,7 @@ null
 "price": 750.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319973,7 +319954,7 @@ null
 "price": 465.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -319992,7 +319973,7 @@ null
 "price": 1250.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320031,7 +320012,7 @@ null
 "price": 175.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320050,7 +320031,7 @@ null
 "price": 400.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320069,7 +320050,7 @@ null
 "price": 820.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320088,7 +320069,7 @@ null
 "price": 820.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320107,7 +320088,7 @@ null
 "price": 785.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320206,7 +320187,7 @@ null
 "price": 2600.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320245,7 +320226,7 @@ null
 "price": 2800.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320284,7 +320265,7 @@ null
 "price": 3400.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320403,7 +320384,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320703,7 +320684,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320762,7 +320743,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320821,7 +320802,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320841,7 +320822,7 @@ null
 "price": 925.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -320860,7 +320841,7 @@ null
 "price": 420.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321099,7 +321080,7 @@ null
 "price": 3750.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321238,7 +321219,7 @@ null
 "price": 650.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321297,7 +321278,7 @@ null
 "price": 1150.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321316,7 +321297,7 @@ null
 "price": 650.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321335,7 +321316,7 @@ null
 "price": 420.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321374,7 +321355,7 @@ null
 "price": 395.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321413,7 +321394,7 @@ null
 "price": 575.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321532,7 +321513,7 @@ null
 "price": 820.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321551,7 +321532,7 @@ null
 "price": 950.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321630,7 +321611,7 @@ null
 "price": 345.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321669,7 +321650,7 @@ null
 "price": 1450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321748,7 +321729,7 @@ null
 "price": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321888,7 +321869,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321928,7 +321909,7 @@ null
 "price": 480.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321967,7 +321948,7 @@ null
 "price": 745.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -321986,7 +321967,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322066,7 +322047,7 @@ null
 "price": 1450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322085,7 +322066,7 @@ null
 "price": 440.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322104,7 +322085,7 @@ null
 "price": 950.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322243,7 +322224,7 @@ null
 "price": 225.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322282,7 +322263,7 @@ null
 "price": 625.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322341,7 +322322,7 @@ null
 "price": 2450.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322400,7 +322381,7 @@ null
 "price": 465.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322459,7 +322440,7 @@ null
 "price": 595.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322558,7 +322539,7 @@ null
 "price": 365.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322697,7 +322678,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322716,7 +322697,7 @@ null
 "price": 435.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322735,7 +322716,7 @@ null
 "price": 245.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322954,7 +322935,7 @@ null
 "price": 1900.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -322993,7 +322974,7 @@ null
 "price": 385.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323012,7 +322993,7 @@ null
 "price": 795.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323091,7 +323072,7 @@ null
 "price": 675.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323130,7 +323111,7 @@ null
 "price": 875.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323149,7 +323130,7 @@ null
 "price": 795.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323208,7 +323189,7 @@ null
 "price": null,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323228,7 +323209,7 @@ null
 "price": 485.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323287,7 +323268,7 @@ null
 "price": 850.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323346,7 +323327,7 @@ null
 "price": 385.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323385,7 +323366,7 @@ null
 "price": 750.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323424,7 +323405,7 @@ null
 "price": 1150.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323483,7 +323464,7 @@ null
 "price": 380.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323562,7 +323543,7 @@ null
 "price": 645.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323601,7 +323582,7 @@ null
 "price": 360.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323660,7 +323641,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323739,7 +323720,7 @@ null
 "price": 785.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323878,7 +323859,7 @@ null
 "price": 1550.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323917,7 +323898,7 @@ null
 "price": 1150.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -323976,7 +323957,7 @@ null
 "price": 225.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -324335,7 +324316,7 @@ null
 "price": 450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -324734,7 +324715,7 @@ null
 "price": null,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -324974,7 +324955,7 @@ null
 "price": 2250.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325013,7 +324994,7 @@ null
 "price": 1300.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325032,7 +325013,7 @@ null
 "price": 340.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325151,7 +325132,7 @@ null
 "price": 1450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325230,7 +325211,7 @@ null
 "price": 325.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325469,7 +325450,7 @@ null
 "price": 425.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325608,7 +325589,7 @@ null
 "price": 2800.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325707,7 +325688,7 @@ null
 "price": 950.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325846,7 +325827,7 @@ null
 "price": 1200.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325865,7 +325846,7 @@ null
 "price": 700.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325884,7 +325865,7 @@ null
 "price": 325.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -325983,7 +325964,7 @@ null
 "price": 240.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -326022,7 +326003,7 @@ null
 "price": 325.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -326101,7 +326082,7 @@ null
 "price": 3450.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -326200,7 +326181,7 @@ null
 "price": 950.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -326239,7 +326220,7 @@ null
 "price": 580.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -326418,7 +326399,7 @@ null
 "price": 650.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -326497,7 +326478,7 @@ null
 "price": 295.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -326896,7 +326877,7 @@ null
 "price": 595.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -327595,7 +327576,7 @@ null
 "price": 350.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -327714,7 +327695,7 @@ null
 "price": 465.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -328033,7 +328014,7 @@ null
 "price": 450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -328292,7 +328273,7 @@ null
 "price": 225.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -328791,7 +328772,7 @@ null
 "price": 225.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -328990,7 +328971,7 @@ null
 "price": 360.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329009,7 +328990,7 @@ null
 "price": 465.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329128,7 +329109,7 @@ null
 "price": 225.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329147,7 +329128,7 @@ null
 "price": 275.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329326,7 +329307,7 @@ null
 "price": 265.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329365,7 +329346,7 @@ null
 "price": 450.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329444,7 +329425,7 @@ null
 "price": 360.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329523,7 +329504,7 @@ null
 "price": 820.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329782,7 +329763,7 @@ null
 "price": 750.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329841,7 +329822,7 @@ null
 "price": 295.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -329900,7 +329881,7 @@ null
 "price": 525.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330119,7 +330100,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330139,7 +330120,7 @@ null
 "price": 275.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330198,7 +330179,7 @@ null
 "price": 285.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330217,7 +330198,7 @@ null
 "price": 490.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330236,7 +330217,7 @@ null
 "price": 300.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330775,7 +330756,7 @@ null
 "price": 350.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330894,7 +330875,7 @@ null
 "price": 580.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -330913,7 +330894,7 @@ null
 "price": 1275.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331032,7 +331013,7 @@ null
 "price": 850.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331051,7 +331032,7 @@ null
 "price": 850.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331130,7 +331111,7 @@ null
 "price": 1100.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331149,7 +331130,7 @@ null
 "price": 750.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331168,7 +331149,7 @@ null
 "price": 750.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331207,7 +331188,7 @@ null
 "price": 375.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331426,7 +331407,7 @@ null
 "price": 1260.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331485,7 +331466,7 @@ null
 "price": 545.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331544,7 +331525,7 @@ null
 "price": 995.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331603,7 +331584,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331623,7 +331604,7 @@ null
 "price": 625.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331682,7 +331663,7 @@ null
 "price": 855.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331721,7 +331702,7 @@ null
 "price": 480.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331780,7 +331761,7 @@ null
 "price": 325.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331859,7 +331840,7 @@ null
 "price": 750.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -331978,7 +331959,7 @@ null
 "price": 1275.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -332037,7 +332018,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -332177,7 +332158,7 @@ null
 "price": 470.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -332576,7 +332557,7 @@ null
 "price": 925.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -332675,7 +332656,7 @@ null
 "price": 1000.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -332734,7 +332715,7 @@ null
 "price": 475.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -332873,7 +332854,7 @@ null
 "price": 725.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -332912,7 +332893,7 @@ null
 "price": 340.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -333451,7 +333432,7 @@ null
 "price": 850.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -333510,7 +333491,7 @@ null
 "price": 1550.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -333649,7 +333630,7 @@ null
 "price": 325.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -334248,7 +334229,7 @@ null
 "price": 375.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -334487,7 +334468,7 @@ null
 "price": 975.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -334686,7 +334667,7 @@ null
 "price": 665.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -334765,7 +334746,7 @@ null
 "price": 1250.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -334864,7 +334845,7 @@ null
 "price": 285.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -335163,7 +335144,7 @@ null
 "price": 350.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -335242,7 +335223,7 @@ null
 "price": 5500.0,
 "type": "Other",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -335441,7 +335422,7 @@ null
 "price": 475.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -335800,7 +335781,7 @@ null
 "price": 1350.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -335959,7 +335940,7 @@ null
 "price": 295.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336078,7 +336059,7 @@ null
 "price": 380.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336137,7 +336118,7 @@ null
 "price": 575.0,
 "type": "Storage",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336156,7 +336137,7 @@ null
 "price": 425.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336575,7 +336556,7 @@ null
 "price": 265.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336594,7 +336575,7 @@ null
 "price": 465.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336653,7 +336634,7 @@ null
 "price": 550.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336712,7 +336693,7 @@ null
 "price": 345.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336891,7 +336872,7 @@ null
 "price": 695.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336930,7 +336911,7 @@ null
 "price": 725.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -336949,7 +336930,7 @@ null
 "price": 545.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -337308,7 +337289,7 @@ null
 "price": 950.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -337707,7 +337688,7 @@ null
 "price": 350.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -337986,7 +337967,7 @@ null
 "price": 975.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -338045,7 +338026,7 @@ null
 "price": 645.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -338144,7 +338125,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -338644,7 +338625,7 @@ null
 "price": 500.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -338803,7 +338784,7 @@ null
 "price": 390.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -339522,7 +339503,7 @@ null
 "price": 285.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -340121,7 +340102,7 @@ null
 "price": 420.0,
 "type": "Seating",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -340660,7 +340641,7 @@ null
 "price": 1550.0,
 "type": "Tables & desks",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -341079,7 +341060,7 @@ null
 "price": 595.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -341098,7 +341079,7 @@ null
 "price": 745.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -341457,7 +341438,7 @@ null
 "price": 175.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -341556,7 +341537,7 @@ null
 "price": null,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -341736,7 +341717,7 @@ null
 "price": 345.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -342715,7 +342696,7 @@ null
 "price": 45.0,
 "type": "Decor & art",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -343294,7 +343275,7 @@ null
 "price": 175.0,
 "type": "Lighting",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-28",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -533715,7 +533696,7 @@ null
 "title": "Vittorio Introini P700 Proposal wall-unit system for Saporiti, Italy 1970s",
 "url": "https://www.objekt-vintage.nl/portfolio/vittorio-introini-p700-wall-unit-for-saporiti-italy-1970s/",
 "image": "https://www.objekt-vintage.nl/wp-content/uploads/2026/12/saporiti-wall-unit-small.jpg",
-"price": null,
+"price": 9800.0,
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
@@ -533728,7 +533709,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:38912": {
 "shop": "objekt-asperen",
@@ -534088,7 +534069,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:38057": {
 "shop": "objekt-asperen",
@@ -534399,7 +534380,7 @@ null
 "type": "Seating",
 "first_seen": "2026-12-22",
 "last_seen": "2026-12-30",
-"status": "live",
+"status": "sold",
 "baseline": true,
 "price_history": [
 [
@@ -534407,7 +534388,8 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-28",
+"sold_on": "2026-12-31"
 },
 "objekt-asperen:37754": {
 "shop": "objekt-asperen",
@@ -535498,7 +535480,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535518,7 +535500,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535538,7 +535520,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535558,7 +535540,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535578,7 +535560,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535598,7 +535580,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535618,7 +535600,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535638,7 +535620,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535658,7 +535640,7 @@ null
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535678,7 +535660,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535698,7 +535680,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535718,7 +535700,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535738,7 +535720,7 @@ null
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535758,7 +535740,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535778,7 +535760,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535798,7 +535780,7 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535818,7 +535800,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535838,7 +535820,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535858,7 +535840,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535874,11 +535856,11 @@ null
 "title": "Postmodern lounge chair designed by Dirk van der Kooij, The Netherlands 00s",
 "url": "https://www.objekt-vintage.nl/portfolio/postmodern-lounge-chair-designed-by-dirk-van-der-kooij-the-netherlands-00s/",
 "image": "https://www.objekt-vintage.nl/wp-content/uploads/2025/07/vanderkooij-small.jpg",
-"price": null,
+"price": 6500.0,
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535887,7 +535869,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:34953": {
 "shop": "objekt-asperen",
@@ -535898,7 +535880,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535918,7 +535900,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535938,7 +535920,7 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535958,7 +535940,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535978,7 +535960,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -535998,7 +535980,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536018,7 +536000,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536038,7 +536020,7 @@ null
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536058,7 +536040,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536078,7 +536060,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536098,7 +536080,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536118,7 +536100,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536138,7 +536120,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536154,11 +536136,11 @@ null
 "title": "Large abstract brutalist stone sculpture,  French 1960s",
 "url": "https://www.objekt-vintage.nl/portfolio/abstract-brutalist-stone-sculpture-1970s/",
 "image": "https://www.objekt-vintage.nl/wp-content/uploads/2025/07/brutalist-sculpture-small.jpg",
-"price": null,
+"price": 2700.0,
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536167,7 +536149,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:33818": {
 "shop": "objekt-asperen",
@@ -536178,7 +536160,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536198,7 +536180,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536218,7 +536200,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536238,7 +536220,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536258,7 +536240,7 @@ null
 "price_note": null,
 "type": "Other",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536278,7 +536260,7 @@ null
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536295,10 +536277,10 @@ null
 "url": "https://www.objekt-vintage.nl/portfolio/campana-brothers-papel-sofa-and-chair-by-vitra-switzerland-1993/",
 "image": "https://www.objekt-vintage.nl/wp-content/uploads/2025/03/campana-brothers-set-small.jpg",
 "price": null,
-"price_note": null,
+"price_note": "€ 5500 to 8500",
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536307,7 +536289,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:32896": {
 "shop": "objekt-asperen",
@@ -536318,7 +536300,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536338,7 +536320,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536358,7 +536340,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536378,7 +536360,7 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "gone",
 "baseline": true,
 "price_history": [
@@ -536398,7 +536380,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536418,7 +536400,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536438,7 +536420,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536458,7 +536440,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536467,7 +536449,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:21543": {
 "shop": "objekt-asperen",
@@ -536478,7 +536460,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536498,7 +536480,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536507,7 +536489,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:31517": {
 "shop": "objekt-asperen",
@@ -536518,7 +536500,7 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536538,7 +536520,7 @@ null
 "price_note": null,
 "type": "Decor & art",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536558,7 +536540,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536578,7 +536560,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536598,7 +536580,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536618,7 +536600,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536638,7 +536620,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536658,7 +536640,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536678,7 +536660,7 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536698,7 +536680,7 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536718,7 +536700,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536738,7 +536720,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536758,7 +536740,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536778,7 +536760,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536798,7 +536780,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536818,7 +536800,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536838,7 +536820,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536858,7 +536840,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536878,7 +536860,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536898,7 +536880,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536918,7 +536900,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536938,7 +536920,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536958,7 +536940,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536978,7 +536960,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -536998,7 +536980,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537018,7 +537000,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537038,7 +537020,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537058,7 +537040,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537078,7 +537060,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537098,7 +537080,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537118,7 +537100,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537138,7 +537120,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537158,7 +537140,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537178,7 +537160,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537198,7 +537180,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537218,7 +537200,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537238,7 +537220,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537258,7 +537240,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537278,7 +537260,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537298,7 +537280,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537307,7 +537289,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:23501": {
 "shop": "objekt-asperen",
@@ -537318,7 +537300,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537338,7 +537320,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537358,7 +537340,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537378,7 +537360,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537398,7 +537380,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537418,7 +537400,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537438,7 +537420,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537458,7 +537440,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537478,7 +537460,7 @@ null
 "price_note": null,
 "type": "Storage",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537498,7 +537480,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537518,7 +537500,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537527,7 +537509,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:21681": {
 "shop": "objekt-asperen",
@@ -537538,7 +537520,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537558,7 +537540,7 @@ null
 "price_note": null,
 "type": "Lighting",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537567,7 +537549,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:21565": {
 "shop": "objekt-asperen",
@@ -537578,7 +537560,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537587,7 +537569,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:35112": {
 "shop": "objekt-asperen",
@@ -537598,7 +537580,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537607,7 +537589,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "objekt-asperen:38087": {
 "shop": "objekt-asperen",
@@ -537618,7 +537600,7 @@ null
 "price_note": null,
 "type": "Seating",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537638,7 +537620,7 @@ null
 "price_note": null,
 "type": "Tables & desks",
 "first_seen": "2026-12-22",
-"last_seen": "2026-12-30",
+"last_seen": "2026-12-31",
 "status": "live",
 "baseline": true,
 "price_history": [
@@ -537647,7 +537629,7 @@ null
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2026-12-31"
 },
 "h-gallery-utrecht:20263883": {
 "shop": "h-gallery-utrecht",
@@ -544680,7 +544662,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-31",
 "last_seen": "2026-12-31",
-"status": "live",
+"status": "gone",
 "baseline": false,
 "price_history": [
 [
@@ -544700,7 +544682,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-31",
 "last_seen": "2026-12-31",
-"status": "live",
+"status": "gone",
 "baseline": false,
 "price_history": [
 [
@@ -544720,7 +544702,7 @@ null
 "type": "Tables & desks",
 "first_seen": "2026-12-31",
 "last_seen": "2026-12-31",
-"status": "live",
+"status": "gone",
 "baseline": false,
 "price_history": [
 [
