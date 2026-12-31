@@ -7,7 +7,10 @@
  {
   "name": "Erhard Schön",
   "years": "c. 1491–1542",
-  "why": "Built human figures out of cubes and cylinders in a drawing manual of 1538."
+  "why": "Built human figures out of cubes and cylinders in a drawing manual of 1538. This is the manual.",
+  "only": [
+   "met:46.134"
+  ]
  },
  {
   "name": "Lorenz Stoer",
@@ -17,7 +20,10 @@
  {
   "name": "Giovanni Battista Piranesi",
   "years": "1720–1778",
-  "why": "Invented vast prisons with stairs and bridges that lead nowhere."
+  "why": "Invented vast prisons with stairs and bridges that lead nowhere.",
+  "only": [
+   "cleveland:1941.26.8"
+  ]
  },
  {
   "name": "Henry Fuseli",

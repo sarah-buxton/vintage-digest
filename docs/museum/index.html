@@ -88,7 +88,7 @@ const getArchive = async () => editions.archive ||= await (async () => {
   try { AHEAD = await (await fetch("archive/ahead.json", { cache:"no-cache" })).json(); } catch (e) {}
   const rank = Object.fromEntries(AHEAD.map((a, i) => [a.name, i])), f = favs(); let moved = false;
   for (const p of items) {
-    p.artist ||= "Unknown artist"; p.name = named(p.artist); p.key = sortKey(p.name); p.ahead = rank[p.name];
+    p.artist ||= "Unknown artist"; p.name = named(p.artist); p.key = sortKey(p.name); p.ahead = rank[p.name]; if (AHEAD[p.ahead]?.only && !AHEAD[p.ahead].only.includes(p.id)) p.ahead = undefined;
     if (p.was && f[p.was]) { f[p.id] ||= f[p.was]; delete f[p.was]; moved = true; } // a museum number was corrected: keep the heart
   }
   if (moved) try { localStorage.setItem(KEY, JSON.stringify(f)); } catch (e) {}
@@ -98,7 +98,7 @@ const getArchive = async () => editions.archive ||= await (async () => {
 // Museums spell the same artist differently. "After", "School of" and similar stay apart: those aren't by the artist.
 const SAME = [[/\bgoya\b/i, "Francisco de Goya"], [/^james (abbott )?mcneill whistler/i, "James McNeill Whistler"], [/^rembrandt( van rijn$|$| \(rembrandt)/i, "Rembrandt van Rijn"], [/^katsushika hokusai/i, "Katsushika Hokusai"], [/^kitagawa utamaro(?! ii)/i, "Kitagawa Utamaro"], [/^(utagawa|andō) hiroshige(?! i)/i, "Utagawa Hiroshige"],
   [/^henri de toulouse-lautrec/i, "Henri de Toulouse-Lautrec"], [/^[eé]douard manet/i, "Édouard Manet"], [/^paul c[eé]zanne$/i, "Paul Cézanne"], [/^jean.auguste.dominique ingres/i, "Jean-Auguste-Dominique Ingres"], [/^aubrey (vincent )?beardsley/i, "Aubrey Beardsley"], [/^anders (leonard )?zorn/i, "Anders Zorn"], [/^th[eé]odore g[eé]ricault/i, "Théodore Géricault"],
-  [/^george (wesley )?bellows/i, "George Bellows"], [/^(theo|theodorus) van hoytema/i, "Theo van Hoytema"], [/^william blake( \(artist\).*)?$/i, "William Blake"], [/^(henry|johann heinrich) f[uü]ss?e?li/i, "Henry Fuseli"], [/^titian$|^tizian$/i, "Titian"], [/^jean.louis forain/i, "Jean-Louis Forain"], [/^(wassily|vasily) kandinsky/i, "Wassily Kandinsky"], [/^(liubov|lyubov) popova/i, "Liubov Popova"]];
+  [/^george (wesley )?bellows/i, "George Bellows"], [/^(theo|theodorus) van hoytema/i, "Theo van Hoytema"], [/^william blake( \(artist\).*)?$/i, "William Blake"], [/^(henry|johann heinrich) f[uü]ss?e?li/i, "Henry Fuseli"], [/^titian$|^tizian$/i, "Titian"], [/^jean.louis forain/i, "Jean-Louis Forain"], [/^(wassily|vasily) kandinsky/i, "Wassily Kandinsky"], [/^designed by erhard schön/i, "Erhard Schön"], [/^(liubov|lyubov) popova/i, "Liubov Popova"]];
 const COPY = /^(after|school|style|manner|follower|circle|workshop|studio|copy|attributed|imitator|probably|formerly)\b|\bafter\b|\bworkshop\b|\bschool of\b/i;
 const named = a => { a = a.replace(/\s+/g, " ").trim(); if (COPY.test(a)) return a; return (SAME.find(([r]) => r.test(a)) || [])[1] || a; };
 function sortKey(n) { // surname first; copies sit straight after the artist they copy
