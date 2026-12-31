@@ -9,10 +9,28 @@
       "matches": [
         {
           "date": "2026-12-31",
+          "site": "Leboncoin",
+          "price": "€170 (from €185.69 with fees and delivery in France)",
+          "notes": "Max Sauze, black imitation leather (skaï), chromed wire, about 35 x 35 x 30 cm, light wear; delivery to NL not confirmed; seller Saint-Ouen-sur-Seine, France",
+          "flag": "no",
+          "url": "https://www.leboncoin.fr/ad/ameublement/3213924217",
+          "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/bb/f8/e6/bbf8e6b369be891c3271ebd9fa2706ea6770b9a7.jpg?rule=ad-large"
+        },
+        {
+          "date": "2026-12-31",
+          "site": "Leboncoin",
+          "price": "€200 (from €216.19 with fees and delivery in France)",
+          "notes": "Max Sauze Isocèle, dark brown leather, 36 x 36 x 34 cm, very good, light marks on leather; delivery to NL not confirmed; seller Nancy, France",
+          "flag": "no",
+          "url": "https://www.leboncoin.fr/ad/decoration/3280164460",
+          "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/77/a6/a477a62e6d3788e5e5dbf29d6a772a9731929306.jpg?rule=ad-large"
+        },
+        {
+          "date": "2026-12-31",
           "site": "Vinted",
           "price": "€400.00 (€420.70 incl. fees)",
-          "notes": "Max Sauze, brown leather and chrome, shade and size not stated, condition very good; location unknown",
-          "flag": "possible",
+          "notes": "Max Sauze, very dark brown leather and chrome, size not stated, condition very good; location unknown",
+          "flag": "no",
           "url": "https://www.vinted.nl/items/11368178628-porte-revue-designer-max-sauze",
           "image": "https://images1.vinted.net/t/05_017e6_i7MA8A6UVNBKYTWWrLd4QHQB/f800/427ab032.webp?s=8184da03310a2273dd22079063dea754e4999122"
         },
@@ -20,8 +38,8 @@
           "date": "2026-12-31",
           "site": "eBay.fr",
           "price": "€299.99 or offer",
-          "notes": "Isocèle Max Sauze, leather per title, colour and size not stated; seller St Leger sous Cholet, France",
-          "flag": "possible",
+          "notes": "Isocèle Max Sauze, dark brown leather per photos and title, size not stated, €25 delivery to NL, 30-day returns; seller St Leger sous Cholet, France",
+          "flag": "no",
           "url": "https://www.ebay.fr/itm/166256980828",
           "image": "https://i.ebayimg.com/images/g/GtUAAOSwHVdkyBa-/s-l400.jpg"
         }
