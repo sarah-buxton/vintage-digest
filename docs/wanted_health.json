@@ -1,11 +1,27 @@
 {
  "generated": "2026-12-31",
- "listings": 706,
+ "listings": 708,
  "ended": 209,
- "not_confirmed": 115,
+ "not_confirmed": 117,
  "without_photo": 8,
  "without_price": 85,
  "missing": [
+  {
+   "url": "https://www.leboncoin.fr/ad/ameublement/3213924217",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3280164460",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr didn't let us read the page (403)"
+  },
   {
    "url": "https://www.ebay.fr/itm/166256980828",
    "photo": true,
@@ -44,7 +60,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (403)"
+   "why": "ebay.fr didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.ebay.fr/itm/313130864388",
@@ -716,7 +732,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de didn't let us read the page (a robot check instead of the listing)"
+   "why": "ebay.de didn't let us read the page (403)"
   },
   {
    "url": "https://www.ebay.de/itm/376123764598",
@@ -1100,7 +1116,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
+   "why": "leboncoin.fr refuses automatic visits"
   },
   {
    "url": "https://www.leboncoin.fr/ad/decoration/3305858119",
@@ -1108,7 +1124,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
+   "why": "leboncoin.fr refuses automatic visits"
   },
   {
    "url": "https://www.leboncoin.fr/ad/decoration/3328381738",
@@ -1500,7 +1516,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.it didn't let us read the page (a robot check instead of the listing)"
+   "why": "ebay.it didn't let us read the page (403)"
   },
   {
    "url": "https://www.ebay.it/itm/127825934530",
@@ -1508,7 +1524,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.it didn't let us read the page (403)"
+   "why": "ebay.it didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.selency.nl/p/CEEFKQ6W/lampe-sur-pied-xxl-nestore-terra-artemide",
