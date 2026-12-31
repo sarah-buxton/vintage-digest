@@ -46,13 +46,13 @@ def cleveland():
         for o in (d or {}).get("data", []): seen[o["id"]] = o
     for o in seen.values():
         cr = (o.get("creators") or [{}])[0]; im = o.get("images") or {}; pr, fu = im.get("print"), im.get("full")
-        if not pr or not im.get("web"): continue
+        if not pr or not im.get("web") or not num(pr.get("width")) or not num(pr.get("height")): continue
         dm = [(num(v.get("width")) * 100, num(v.get("height")) * 100) for v in (o.get("dimensions") or {}).values() if isinstance(v, dict) and num(v.get("width")) and num(v.get("height"))]
         base = dict(id="cleveland:" + o["accession_number"], museum="Cleveland Museum of Art", number=o["accession_number"], title=o["title"], artist=re.sub(r"\s*\(.*", "", cr.get("description") or "Unknown artist"),
             died=num(cr.get("death_year")), date=o.get("creation_date") or "", medium=o.get("technique") or "", page=o["url"], about=" ".join(o.get(k) or "" for k in ("description", "did_you_know")).strip(), thumb=im["web"]["url"], dims=dm)
         c = {**base, "px": (int(pr["width"]), int(pr["height"])), "file": pr["url"], "kind": "JPG"}
         q = C.quality(*c["px"], dm, base["medium"])
-        if fu and not (q and q["ok"]): c.update(px=(int(fu["width"]), int(fu["height"])), file=fu["url"], kind="TIF, " + str(int(fu.get("filesize") or 0) // 10**6) + " MB")
+        if fu and num(fu.get("width")) and num(fu.get("height")) and not (q and q["ok"]): c.update(px=(int(fu["width"]), int(fu["height"])), file=fu["url"], kind="TIF, " + str(int(fu.get("filesize") or 0) // 10**6) + " MB")
         yield c
 
 def smk():
@@ -102,8 +102,20 @@ def met():
         a = x["Artist Display Name"].split("|")[0]; isn = C.category(x["Title"], x["Medium"]) == "nude"
         if (FULL or n[a, isn] < PER_ARTIST + 2) and pairs(x["Dimensions"]): n[a, isn] += 1; pick.append(x)
     print("met: matching rows", len(rows), "with a size", len(pick), flush=True)
+    api = "https://collectionapi.metmuseum.org/public/collection/v1/objects/"; said_no = [0]; t0 = time.time()
+    if FULL: pick = [x for x in pick if any(w and h and max(w, h) >= 14 for w, h in pairs(x["Dimensions"]))]
+    def slowly(u):     # the Met turns fast requests away: ask one at a time, wait when refused, give up if it keeps refusing
+        if said_no[0] >= 5 or time.time() - t0 > 140 * 60: return None
+        time.sleep(0.6)
+        try: r = S.get(u, timeout=60)
+        except requests.RequestException: return None
+        if r.status_code in (403, 429):
+            said_no[0] += 1; print("met refused", r.status_code, "time", said_no[0], flush=True); time.sleep(120); return None
+        said_no[0] = 0
+        try: return r.json()
+        except ValueError: return None
     def one(x):
-        o = js("https://collectionapi.metmuseum.org/public/collection/v1/objects/" + x["Object ID"])
+        o = slowly(api + x["Object ID"]) if FULL else js(api + x["Object ID"])
         if not o or not o.get("primaryImage") or not o.get("isPublicDomain"): return
         try:
             p = ImageFile.Parser(); rr = S.get(requests.utils.requote_uri(o["primaryImage"]), stream=True, timeout=60)
@@ -114,7 +126,7 @@ def met():
         except Exception: return
         return dict(id="met:" + o["accessionNumber"], museum="The Met, New York", number=o["accessionNumber"], title=o["title"], artist=" ".join(x for x in (o.get("artistPrefix"), o["artistDisplayName"]) if x) or "Unknown artist", died=num((o.get("artistEndDate") or "").strip()[:4]), date=o["objectDate"], medium=o["medium"],
             page=o["objectURL"], thumb=requests.utils.requote_uri(o["primaryImageSmall"]), dims=pairs(o["dimensions"]), px=px, file=requests.utils.requote_uri(o["primaryImage"]), kind="JPG")
-    with cf.ThreadPoolExecutor(4) as ex:
+    with cf.ThreadPoolExecutor(1 if FULL else 4) as ex:
         for r in ex.map(lambda x: safe(one, x), pick if FULL else pick[:420]):
             if r: yield r
 

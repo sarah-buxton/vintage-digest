@@ -2,10 +2,14 @@
 print, large enough file). One museum per run, one file each: docs/museum/archive/<museum>.json.
 usage: python museum/archive.py rijks|cleveland|nga|smk|met
 Running it again only adds: pictures already in the file stay, because favourites point to them."""
-import collections, concurrent.futures as cf, datetime, io, json, sys, time
+import collections, concurrent.futures as cf, datetime, io, json, re, sys, time
 from PIL import Image
 import common as C, harvest as H
 H.FULL = True
+FIGURE = re.compile(r"nøgne|\bnudes?\b|kvindelig model|modelstudie|modelfigur", re.I)
+def fits(c):
+    """In the remit: a listed artist, a nude, or black and white. Colour work by anyone else is left out."""
+    return c["cat"] != "surprise" or bool(H.ART_RE.search(c["artist"])) or c["artist"] in H.RIJKS or bool(FIGURE.search(c["title"]))
 who = sys.argv[1]; OUT = C.ROOT / "docs" / "museum" / "archive"; OUT.mkdir(parents=True, exist_ok=True); F = OUT / f"{who}.json"
 KEYS = ("id","museum","title","artist","date","medium","page","thumb","file","kind","px","w_cm","h_cm","ppi90","need","max_w","max_h","cat","movement","hash")
 old = json.loads(F.read_text())["items"] if F.exists() else []
@@ -19,7 +23,9 @@ try:
         if not q: st["size missing or shape doesn't match"] += 1; continue
         if max(q["w_cm"], q["h_cm"]) < 14: st["tiny original"] += 1; continue
         if not q["ok"]: st["file too small"] += 1; continue
-        c.update(q); c["cat"] = C.category(c["title"] + " " + c.get("alt", ""), c["medium"]); known.add(c["id"]); pool.append(c)
+        c.update(q); c["cat"] = C.category(c["title"] + " " + c.get("alt", ""), c["medium"])
+        if not fits(c): st["outside the remit"] += 1; continue
+        known.add(c["id"]); pool.append(c)
 except Exception as e: st["ERROR " + type(e).__name__ + " " + str(e)[:150]] += 1
 print(who, dict(st), "to open:", len(pool), int(time.time() - t0), "s", flush=True)
 
