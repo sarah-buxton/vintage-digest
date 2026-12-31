@@ -1,15 +1,23 @@
 {
  "generated": "2026-12-31",
  "totals": {
-  "pieces": 19717,
-  "photos_tested": 1058,
-  "photos_broken": 0,
+  "pieces": 19720,
+  "photos_tested": 1056,
+  "photos_broken": 1,
   "no_photo": 0,
-  "no_price": 1493,
+  "no_price": 1497,
   "price_not_read_yet": 3,
-  "photos_repaired": 3
+  "photos_repaired": 0
  },
  "problems": [
+  {
+   "shop": "smuk-collectables-roosendaal",
+   "kind": "photo",
+   "text": "1 of 1 tested photos don't load and no other address worked",
+   "examples": [
+    "https://www.smukcollectables.com/tue-poulsen-salontafel-eikenhout-met-keramiek-70.html"
+   ]
+  },
   {
    "shop": "smuk-collectables-roosendaal",
    "kind": "shop",
@@ -634,7 +642,7 @@
   },
   {
    "id": "studio-rafe",
-   "pieces": 39,
+   "pieces": 41,
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
@@ -815,8 +823,8 @@
   {
    "id": "smuk-collectables-roosendaal",
    "pieces": 68,
-   "photos_tested": 3,
-   "photos_broken": 0,
+   "photos_tested": 1,
+   "photos_broken": 1,
    "no_photo": 0,
    "no_price": 0,
    "price_not_read_yet": 0
@@ -1012,11 +1020,11 @@
   },
   {
    "id": "objekt-asperen",
-   "pieces": 206,
+   "pieces": 207,
    "photos_tested": 11,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 9,
+   "no_price": 13,
    "price_not_read_yet": 0
   },
   {
