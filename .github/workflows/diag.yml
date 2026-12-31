@@ -1,0 +1,10 @@
+name: Diagnose
+on: {push: {branches: [digest-diag-1231]}}
+permissions: {contents: read}
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -r requirements.txt && python -u diag.py
