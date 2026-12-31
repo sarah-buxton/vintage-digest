@@ -2152,12 +2152,20 @@
    "km_from_dam": null,
    "zone": "Further",
    "reader": {
-    "type": "auto"
+    "type": "html",
+    "listings": [
+     {
+      "url": "https://studio-rafe.com/shop/?jsf=jet-engine:products&pagenum={page}",
+      "max_pages": 10
+     }
+    ],
+    "link_pattern": "studio-rafe\\.com/products/[^/?#]+/?$",
+    "card_sold": true
    },
    "note": null,
    "design_icons": true,
    "source": "studio-rafe.com; brusselsdesignmarket.be exhibitor page",
-   "rules": 4
+   "rules": 5
   },
   {
    "id": "puttenaers-diest",
@@ -2361,7 +2369,8 @@
    },
    "note": "Same business as SitonVintage. Read from its portfolio pages, without the archive (category 62).",
    "design_icons": true,
-   "source": "brusselsdesignmarket.be exhibitor page"
+   "source": "brusselsdesignmarket.be exhibitor page",
+   "rules": 4
   },
   {
    "id": "mimosa-vintage",
