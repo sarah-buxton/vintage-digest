@@ -1,26 +1,26 @@
-import sys,re,json,random,collections
+import sys,re,json,collections
 sys.path.insert(0,"scraper")
-import run,readers,readers_old
-raw=run.make_fetch(delay=1.2)
-import requests
-SHORT=re.compile("x")
-A=json.load(open("docs/data.json"))["items"]; st=json.load(open("data/state.json"))["shops"]; shops={s["id"]:s for s in json.load(open("data/shops.json"))["shops"]}
-by=collections.defaultdict(list)
-for i in A:
-    if i["status"]!="sold" and not i["price"] and not i["price_note"]: by[i["shop"]].append(i["url"])
-skip={"smuk-collectables-roosendaal","brocanteurs-amsterdam","joink-eemnes","deja-vintage-den-haag"}
-random.seed(5); todo=[]
-for s,u in by.items():
-    t=((st[s].get("detected") or shops[s]["reader"])["type"])
-    if s in skip or t not in run.PRICE_ON_PAGE: continue
-    todo+= [(s,t,x) for x in random.sample(u,min(12,len(u)))]
-random.shuffle(todo)
-c=collections.Counter()
-for s,t,u in todo:
-    try: h=raw(u)
-    except Exception as e: c[s,type(e).__name__+" "+str(e)[:60]]+=1; continue
-    f=lambda R:{k:v for k,v in R.read_detail(u,lambda _:h,strict=t!="html").items() if k in("price","price_note","available")}
-    a,b=f(readers_old),f(readers); c[s,"ok"]+=1
-    if len(h)<20000: print("SHORT",u,len(h),re.sub(r"\s+"," ",h)[:300])
-    if a!=b or b.get("price") or b.get("available") is False: print("RES",u,a,"->",b)
-for k,v in sorted(c.items()): print(k,v)
+import run
+from bs4 import BeautifulSoup
+f=run.make_fetch(delay=2)
+def g(u):
+    try: return f(u)
+    except Exception as e: print("FAIL",u,str(e)[:100]); return ""
+print("robots",g("https://studio-rafe.com/robots.txt")[:600])
+t=g("https://studio-rafe.com/wp-json/wp/v2/types")
+print("types",[(k,v.get("rest_base")) for k,v in json.loads(t).items()] if t[:1]=="{" else t[:200])
+for u in ["https://studio-rafe.com/","https://studio-rafe.com/shop/","https://studio-rafe.com/shop/page/2/"]:
+    h=g(u); s=BeautifulSoup(h,"html.parser")
+    L=[a["href"] for a in s.find_all("a",href=True)]
+    p=[x for x in L if "/products/" in x]
+    print("##",u,len(h),len(set(p)),"nav",sorted({x for x in L if "studio-rafe.com" in x and "/products/" not in x})[:40])
+    for x in list(dict.fromkeys(p))[:60]: print("   ",x)
+    a=s.find("a",href=re.compile("/products/."))
+    if a: print("CARD",re.sub(r"\s+"," ",str(a.parent.parent))[:1800])
+for b in ["products","product"]:
+    r=g(f"https://studio-rafe.com/wp-json/wp/v2/{b}?per_page=3&_embed=1")
+    if r: print("API",b,re.sub(r"\s+"," ",r)[:2500])
+u="https://www.objekt-vintage.nl/wp-json/wp/v2/portfolio/37930?_embed=1"
+j=g(u)
+if j:
+    d=json.loads(j); print("OBJ",d["link"],d["status"],d["title"]["rendered"],BeautifulSoup(d["content"]["rendered"],"html.parser").get_text(" ",strip=True)[-250:],[t["name"] for q in d["_embedded"].get("wp:term",[]) for t in q])
