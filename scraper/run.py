@@ -13,6 +13,7 @@ import random
 import re
 import sys
 import time
+import types
 import traceback
 from urllib.parse import urlparse
 
@@ -36,6 +37,15 @@ SOLD_RULES = 3              # raise when sold-detection improves: the shop's old
 FEED_PATIENCE_DAYS = 7      # a shop's product feed must fail this long before its pages are read another way
 SOLD_KEEP_DAYS = 60          # sold items stay on the page this long
 USER_AGENT = "Mozilla/5.0 (personal weekly vintage digest; one visit per week)"
+
+# A page some websites send instead of the one asked for, to check for robots. It is a refusal, not a piece without a price.
+ROBOT_CHECK = re.compile(r"sgcaptcha|sgchallenge|robot challenge|cf-chl|challenge-platform/h/|<title>\s*(just a moment|attention required|are you a robot)", re.I)
+
+
+class RobotCheck(RuntimeError):
+    """Handled like a 403: the website is left alone, nothing is recorded as read."""
+    response = types.SimpleNamespace(status_code=403)
+
 
 # The light daily check looks for new pieces only. These readers get the newest pieces first, so they stop at the
 # first page with a piece we already have. Once a week every shop is read in full, for sold pieces and price drops.
@@ -127,8 +137,11 @@ def make_fetch(fixtures=None, delay=1.0):
                 if attempt == 2:
                     raise Unreachable(f"{host} didn't answer ({type(e).__name__})") from e
         silent[host] = 0
-        limited[host] = limited.get(host, 0) + 1 if r.status_code == 429 else 0
+        checked = len(r.text) < 20000 and ROBOT_CHECK.search(r.text)
+        limited[host] = limited.get(host, 0) + 1 if r.status_code == 429 or checked else 0
         r.raise_for_status()
+        if checked:
+            raise RobotCheck(f"{host} sent a robot check instead of the page")
         return r.text
     fetch.forget = silent.clear
     return fetch
@@ -244,9 +257,9 @@ def run(today, fetch, only=None, full=None):
                 continue
             try:
                 it.update(read_detail(it["url"], fetch))
+                it["_read"] = True  # only a page that opened: one that failed says nothing about the price
             except Exception as e:
                 print(f"[{sid}] detail failed {it['url']}: {e}")
-            it["_read"] = True
             fetched += 1
 
         # Readers that build their list from listing pages never see a price there: open the page for it.
