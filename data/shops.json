@@ -2361,7 +2361,8 @@
    },
    "note": "Same business as SitonVintage. Read from its portfolio pages, without the archive (category 62).",
    "design_icons": true,
-   "source": "brusselsdesignmarket.be exhibitor page"
+   "source": "brusselsdesignmarket.be exhibitor page",
+   "rules": 4
   },
   {
    "id": "mimosa-vintage",

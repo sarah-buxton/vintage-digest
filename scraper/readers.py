@@ -25,7 +25,9 @@ AMOUNT = r"(\d{1,3}(?:[.,\s]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)"
 AFTER_RE = re.compile(AMOUNT + r"\s*(?:[,.]?\s?[-–])?\s*(?:€|euros?\b)", re.I)                          # 5500,- euro
 LABEL_RE = re.compile(r"\b(?:price|prijs)(?:\s*/\s*price)?\s*[:|]?\s*(?:€|EUR)?\s*" + AMOUNT, re.I)  # Prijs: 2.400,-
 ON_REQUEST = re.compile(r"(price|prijs|prix)\W{0,3}(enquire|on request|op aanvraag|sur demande|p\.?o\.?a)|"
-                        r"\bon request\b|op aanvraag|request price|login to view price", re.I)
+                        r"(?<!\bup[ -])\bon request\b|op aanvraag|request price|login to view price", re.I)  # not "can be cleaned up on request"
+# One price per part: "Price Sofa: 8500,- euro Chair: 5500,- euro"
+PER_PART = re.compile(r"\b(?:price|prijs)\s*:?\s*((?:[a-z][a-z ]{1,20}:\s*\d[\d.,]*\s*[-–]?\s*euros?\b\W*){2,})", re.I)
 DELIVERY = re.compile(r"deliver|shipping|verzend|bezorg|postnl|\bdhl\b|levering|transport", re.I)
 RELATED = re.compile(r"related (products|projects|posts|items)|gerelateerde|vergelijkbare|you may also|"
                      r"recently viewed|misschien vind je|andere producten", re.I)
@@ -603,6 +605,11 @@ def read_detail(url, fetch, strict=False):
             label = LABEL_RE.search(text)
             text = label.group(0) if label else ""
         out["price"] = parse_price_text(text)
+        parts = not out["price"] and PER_PART.search(body[:asked.start()] if asked else body)
+        if parts:
+            amounts = [v for v in map(_amount, re.findall(r"\d[\d.,]*", parts.group(1))) if v]
+            if amounts:
+                out["price_note"] = f"€ {min(amounts):g} to {max(amounts):g}"
         band = re.search(r"price\s*category\s*:?\s*([\d.,]+)\s*[-–]\s*([\d.,]+)[^€\n]{0,12}eu", body[:600], re.I)
         if band and not out["price"]:  # H Gallery gives a price range instead of a price
             out["price_note"] = f"€ {band.group(1).rstrip('.,')} to {band.group(2).rstrip('.,')}"
