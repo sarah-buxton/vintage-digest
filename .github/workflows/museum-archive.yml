@@ -6,6 +6,9 @@ on:
       museums:
         description: "Which museums, as a list"
         default: '["rijks","cleveland","nga","smk","met"]'
+      subject:
+        description: "Empty, or: science"
+        default: ""
       only_copies:
         description: "Only fetch missing display copies"
         type: boolean
@@ -28,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests pillow
-      - run: python -u museum/archive.py ${{ matrix.museum }}
+      - run: python -u museum/archive.py ${{ matrix.museum }} ${{ inputs.subject }}
         if: ${{ !inputs.only_copies }}
       - run: python -u museum/copies.py      # Copenhagen's server is too weak for the wall
         if: matrix.museum == 'smk'

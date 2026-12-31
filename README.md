@@ -57,6 +57,8 @@ Each edition is 50: 15 female nudes, 20 black and white, 15 surprises, at most 3
 
 **Archive.** The page opens on the archive: every picture that passes the rules and is by an artist on the list in `harvest.py`, a nude, or black and white. `museum/archive.py` builds one file per museum in `docs/museum/archive/`. Run it by hand with the "Museum archive" workflow; nothing is scheduled (Sarah's choice, 31 Dec 2026). A new run only adds, because favourites point to archive ids (saved with edition `archive`). The Rijksmuseum gives up to 100 prints and 100 drawings per artist. The Met refuses fast requests, so it is asked slowly and may need more than one run. Copenhagen's image server can't serve many pictures at once, so `museum/copies.py` keeps 500 px display copies in `docs/museum/archive/img/`.
 
+**Science and Ahead of their time.** Science pictures carry `sci`: run the archive workflow with subject `science` (searches titles and subject tags by any artist), then read through the new ones by hand and put false matches in `data/museum_not_science.json`. Ahead of their time is a hand-picked list of artists with a reason each, `docs/museum/archive/ahead.json`; names must match the page's `named()` spelling.
+
 Every edition appears as a date button on the page. Favourites are kept in the browser (`localStorage`, key `museumFavourites`) by picture id and edition date, so never delete or rename an edition file or change an id.
 
 ## Installing as apps
