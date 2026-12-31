@@ -100,6 +100,7 @@ function card(p) {
   const link = (href, text) => el("a", { href, target:"_blank", rel:"noopener" }, text);
   const pic = link(p.page, ""); pic.className = "pic";
   pic.append(el("img", { src:p.thumb, loading:"lazy", alt:`${p.title}, ${p.artist}`, width:p.px[0], height:p.px[1] }));
+  if (p.small) { const i = pic.firstChild, full = new Image(); i.src = p.small; full.onload = () => i.src = full.src; full.src = p.thumb; } // our copy first, the museum's sharper one when it arrives
   const heart = el("button", { className:"heart", onclick:() => toggle(p, heart) }); setHeart(heart, p, !!favs()[p.id]);
   return el("article", {}, pic, heart, el("div", { className:"b" },
     el("h3", {}, p.title), el("p", {}, [p.artist, p.date].filter(Boolean).join(", ")),
@@ -128,7 +129,7 @@ function more() { // adds the next pictures as you scroll, so thousands don't lo
 }
 const watcher = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) more(); }, { rootMargin:"1200px" });
 function tile(p, i, f) {
-  const img = el("img", { src:p.thumb.replace("/!900,900/", "/!500,500/"), loading:"lazy", decoding:"async", alt:`${p.title}, ${p.artist}` }), b = el("button", { className:"pic", title:`${p.title}, ${p.artist}`, onclick:() => show(i) }, img);
+  const img = el("img", { src:p.small || p.thumb.replace("/!900,900/", "/!500,500/"), loading:"lazy", decoding:"async", alt:`${p.title}, ${p.artist}` }), b = el("button", { className:"pic", title:`${p.title}, ${p.artist}`, onclick:() => show(i) }, img);
   img.onerror = () => img.replaceWith(el("span", { className:"missing" }, `${p.title}. The museum's picture isn't loading right now.`));
   const heart = el("button", { className:"heart", onclick:() => toggle(p, heart) }); setHeart(heart, p, !!f[p.id]);
   const t = el("div", { className:"tile" }, b, heart); t.style.setProperty("--r", Math.min(3, Math.max(.45, p.px[0] / p.px[1])).toFixed(3)); return t;
