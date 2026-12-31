@@ -1,18 +1,14 @@
-import json,re,sys
+import sys,re
 sys.path.insert(0,"scraper")
 import run
 from bs4 import BeautifulSoup
-import inspect
-f=run.make_fetch
-print(inspect.signature(f))
-kw={p.name:None for p in inspect.signature(f).parameters.values() if p.default is p.empty}
-fetch=f(**kw) if 'delay' not in kw else f(**{**kw,'delay':1.5})
-P=re.compile(r"(?:€|£|EUR)\s?\d[\d.,]*|\d[\d.,]*\s?(?:€|euro\b|EUR|,-)|op aanvraag|on request|verkocht|\bsold\b|out of stock|uitverkocht",re.I)
-for u in json.load(open("diag_urls.json")):
-    try: h=fetch(u)
-    except Exception as e: print("##",u,"\n   FAIL",str(e)[:120]); continue
-    s=BeautifulSoup(h,"html.parser")
-    raw=re.findall(r'"(?:price|lowPrice|availability)"\s*:\s*"?[^,"}]{1,60}|product:price:amount[^>]{0,60}',h)[:6]
-    [t.decompose() for t in s(["script","style","noscript"])]
-    t=s.get_text(" ",strip=True)
-    print("##",u,len(h),"\n   raw",raw,"\n   text",[t[max(0,m.start()-50):m.end()+20] for m in P.finditer(t)][:6])
+f=run.make_fetch(delay=2)
+for u in ["https://studio-rafe.com/products/willy-rizzo-trv-coffee-table-ice-bucket-1970/","https://www.ritter-studio.com/produit/pair-of-italian-diabolo-lamps/","https://winkelbijdetijd.nl/product/woonstijlen/hollywood-regency/vintage-pauw-illustratie/","https://hetitem.com/product/wandmeubel-niklas-rutger-andersson-ikea-modulair-80s/"]:
+    h=f(u); print("##",u,len(h)); print(h[:1500])
+    print("TEXT",BeautifulSoup(h,"html.parser").get_text(" ",strip=True)[-900:])
+import json
+A=json.load(open("docs/data.json"))["items"]
+for i in A:
+    if i["shop"]=="objekt-asperen" and i["status"]!="sold" and not i["price"]:
+        t=BeautifulSoup(f(i["url"]),"html.parser").get_text(" ",strip=True)
+        print("OBJ",i["url"],[t[max(0,m.start()-20):m.end()+45] for m in re.finditer("Price|Prijs|euro|€",t)][:4])
