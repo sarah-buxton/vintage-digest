@@ -8,6 +8,7 @@ csv.field_size_limit(10**9); Image.MAX_IMAGE_PIXELS = None
 OUT = pathlib.Path("work"); OUT.mkdir(exist_ok=True)
 S = requests.Session(); S.headers["User-Agent"] = "museum-picks (personal use; github.com/sarah-buxton/vintage-digest)"
 YEAR = C.cutoff(); random.seed(time.strftime("%G%V")); PER_ARTIST = 4
+FULL = False   # archive.py sets this to True: no small samples, take as much as each museum gives
 
 ARTISTS = ["Schiele","Kirchner","Vallotton","Kollwitz","Rodin","Matisse","Modigliani","Munch","Redon","Goya","Whistler","Toulouse-Lautrec","Degas",
  "Valadon","Beardsley","Klimt","Klee","Kandinsky","Feininger","Marc","Macke","Mueller","Corinth","Zorn","Steinlen","Gauguin","Manet","Morisot","Cassatt",
@@ -41,7 +42,7 @@ def cleveland():
     qs = [dict(q=q, type=t) for q in ("nude", "bather", "Venus", "ink", "woodcut", "charcoal") for t in ("Drawing", "Print")]
     qs += [dict(artists=a, type=t) for a in ARTISTS for t in ("Drawing", "Print")] + [dict(q="Japan", type="Painting"), dict(q="ink on paper", type="Painting"), dict(department="Japanese Art", type="Print")]
     for q in qs:
-        d = js("https://openaccess-api.clevelandart.org/api/artworks/", params={**q, "cc0": 1, "has_image": 1, "limit": 60})
+        d = js("https://openaccess-api.clevelandart.org/api/artworks/", params={**q, "cc0": 1, "has_image": 1, "limit": 1000 if FULL else 60})
         for o in (d or {}).get("data", []): seen[o["id"]] = o
     for o in seen.values():
         cr = (o.get("creators") or [{}])[0]; im = o.get("images") or {}; pr, fu = im.get("print"), im.get("full")
@@ -58,7 +59,7 @@ def smk():
     seen = {}
     flt = "[public_domain:true],[has_image:true]"
     for q in ["nude", "nøgen kvinde", "akt", "badende", "venus", "træsnit", "tusch", "pensel", "litografi", "kul"] + ARTISTS:
-        d = js("https://api.smk.dk/api/v1/art/search/", params={"keys": q, "filters": flt, "offset": 0, "rows": 80})
+        d = js("https://api.smk.dk/api/v1/art/search/", params={"keys": q, "filters": flt, "offset": 0, "rows": 1000 if FULL else 80})
         for o in (d or {}).get("items", []): seen[o["object_number"]] = o
     for o in seen.values():
         p = (o.get("production") or [{}])[0]; ts = o.get("titles") or []
@@ -99,19 +100,23 @@ def met():
     random.shuffle(rows); n = collections.Counter(); pick = []
     for x in rows:
         a = x["Artist Display Name"].split("|")[0]; isn = C.category(x["Title"], x["Medium"]) == "nude"
-        if n[a, isn] < PER_ARTIST + 2 and pairs(x["Dimensions"]): n[a, isn] += 1; pick.append(x)
-    for x in pick[:420]:
+        if (FULL or n[a, isn] < PER_ARTIST + 2) and pairs(x["Dimensions"]): n[a, isn] += 1; pick.append(x)
+    print("met: matching rows", len(rows), "with a size", len(pick), flush=True)
+    def one(x):
         o = js("https://collectionapi.metmuseum.org/public/collection/v1/objects/" + x["Object ID"])
-        if not o or not o.get("primaryImage") or not o.get("isPublicDomain"): continue
+        if not o or not o.get("primaryImage") or not o.get("isPublicDomain"): return
         try:
             p = ImageFile.Parser(); rr = S.get(requests.utils.requote_uri(o["primaryImage"]), stream=True, timeout=60)
             for ch in rr.iter_content(16384):
                 p.feed(ch)
                 if p.image: break
             rr.close(); px = p.image.size
-        except Exception: continue
-        yield dict(id="met:" + o["accessionNumber"], museum="The Met, New York", number=o["accessionNumber"], title=o["title"], artist=" ".join(x for x in (o.get("artistPrefix"), o["artistDisplayName"]) if x) or "Unknown artist", died=num((o.get("artistEndDate") or "").strip()[:4]), date=o["objectDate"], medium=o["medium"],
+        except Exception: return
+        return dict(id="met:" + o["accessionNumber"], museum="The Met, New York", number=o["accessionNumber"], title=o["title"], artist=" ".join(x for x in (o.get("artistPrefix"), o["artistDisplayName"]) if x) or "Unknown artist", died=num((o.get("artistEndDate") or "").strip()[:4]), date=o["objectDate"], medium=o["medium"],
             page=o["objectURL"], thumb=requests.utils.requote_uri(o["primaryImageSmall"]), dims=pairs(o["dimensions"]), px=px, file=requests.utils.requote_uri(o["primaryImage"]), kind="JPG")
+    with cf.ThreadPoolExecutor(4) as ex:
+        for r in ex.map(lambda x: safe(one, x), pick if FULL else pick[:420]):
+            if r: yield r
 
 RIJKS = {"Samuel Jessurun de Mesquita":1944,"Julie de Graag":1924,"Jan Toorop":1928,"Leo Gestel":1941,"Isaac Israels":1934,"George Hendrik Breitner":1923,"Theo van Hoytema":1917,"Félix Vallotton":1925,"Käthe Kollwitz":1945,"Hashiguchi Goyô":1921,
  "Hashiguchi Goyo":1921,"Odilon Redon":1916,"Félicien Rops":1898,"James Abbott McNeill Whistler":1903,"Francisco José de Goya y Lucientes":1828,"Katsushika Hokusai":1849,"Kitagawa Utamaro":1806,"Théophile Alexandre Steinlen":1923,"Henri de Toulouse-Lautrec":1901,
@@ -120,7 +125,7 @@ def rijks():
     b = "https://data.rijksmuseum.nl/"; jobs = {}
     def ids(p, cap):
         d = js(b + "search/collection", params={**p, "imageAvailable": "true"}); r = [x["id"].rsplit("/", 1)[1] for x in (d or {}).get("orderedItems", [])]
-        random.shuffle(r); return r[:cap]
+        random.shuffle(r); return r[:100 if FULL else cap]
     for a, y in RIJKS.items():
         for t, cap in (("print", 9), ("drawing", 7)):
             for i in ids({"creator": a, "type": t}, cap): jobs[i] = (a, y)
@@ -191,4 +196,4 @@ def main():
     for c in keep: c.pop("_im")
     (OUT / "candidates.json").write_text(json.dumps({"stats": stats, "items": keep}, ensure_ascii=False, indent=1))
     print("TOTAL", len(keep))
-main()
+if __name__ == "__main__": main()
