@@ -10,6 +10,14 @@ S = requests.Session(); S.headers["User-Agent"] = "museum-picks (personal use; g
 YEAR = C.cutoff(); random.seed(time.strftime("%G%V")); PER_ARTIST = 4
 FULL = False   # archive.py sets this to True: no small samples, take as much as each museum gives
 
+SCIENCE = False   # archive.py <museum> science: look for science and physics subjects by any artist instead
+SCI = re.compile(r"\bcomet|\bkomeet|\bkomet|\bplanet|planeten|planeet|tele[sk]cop|telescoop|teleskop|kikkert|astronom|astrophys|eclips|verduister|formørkelse|\bphysics|natuurkund|\bfysik|electric|elektri|electro-mag|\bmagnet(?!ic pers)|magneet|\boptic(s|al)\b|\boptiek|microscop|mikroskop"
+ r"|air.?pump|luchtpomp|luftpumpe|pendulum|perpetu\w+ m(otion|obile)|geometr|meetkund|polyhed|perspecti\w+ (construct|diagram|stud|figure)|sun.?dial|zonnewijzer|\bsolur|\bglobes?\b|hemelbol|hemelglobe|armillar|sterrenbeeld|constellation|stjernebilled|celestial (map|chart|sphere|globe)|balloon|luchtballon|luftballon|montgolfi|aeronaut|laborator|alchem|alchimist|alkymist"
+ r"|\bscien(ce|ces|tific|tist)|wetenschap|videnskab|meteor|aurora borealis|noorderlicht|nordlys|isaac newton|galile[oi]|\bkepler|copernic|kopernik|huygens|tycho|archimedes|euclid|pythagoras|ptolem(y|aeus)|descartes|thermomet|baromet|experiment|camera obscura|magic lantern|toverlantaarn|laterna magica|\bprisms?\b|gravit(y|ation)|solar system|cosmo(s\b|graph|log)|universe|heelal|mathemati|wiskund", re.I)
+SCI_TAGS = {"Science","Globes","Astronomy","Telescopes","Geometry","Mathematics","Astronomers","Scientists","Planets","Alchemy","Hot Air Balloons","Balloons",
+ "Planet","Comet","Physics","Optics","Electricity","Scientist","Astronomer","Hot air balloon","Ballooning"}
+WORDS = "comet komeet planet planeet planeten telescope telescoop astronomer astronoom sterrenkundige eclipse zonsverduistering maansverduistering physics natuurkunde electric elektriciteit magnet magneet microscope microscoop luchtpomp geometry meetkunde zonnewijzer globe hemelglobe sterrenbeeld constellation balloon luchtballon ballon laboratory laboratorium alchemist science wetenschap meteor noorderlicht newton galilei kepler copernicus huygens archimedes euclides ptolemaeus descartes thermometer barometer experiment toverlantaarn mathematics wiskunde kosmos cosmos".split()
+
 ARTISTS = ["Schiele","Kirchner","Vallotton","Kollwitz","Rodin","Matisse","Modigliani","Munch","Redon","Goya","Whistler","Toulouse-Lautrec","Degas",
  "Valadon","Beardsley","Klimt","Klee","Kandinsky","Feininger","Marc","Macke","Mueller","Corinth","Zorn","Steinlen","Gauguin","Manet","Morisot","Cassatt",
  "Hokusai","Goyo","Goyō","Hiroshige","Utamaro","Hashiguchi","Sengai","Hakuin","Mesquita","Graag","Toorop","Gestel","Israels","Breitner","Hoytema","Rops","Bresdin","Hugo",
@@ -41,6 +49,7 @@ def cleveland():
     seen = {}
     qs = [dict(q=q, type=t) for q in ("nude", "bather", "Venus", "ink", "woodcut", "charcoal") for t in ("Drawing", "Print")]
     qs += [dict(artists=a, type=t) for a in ARTISTS for t in ("Drawing", "Print")] + [dict(q="Japan", type="Painting"), dict(q="ink on paper", type="Painting"), dict(department="Japanese Art", type="Print")]
+    if SCIENCE: qs = [dict(q=w, type=t) for w in WORDS + ["astronomy", "optics", "electricity", "air pump", "scientist", "tycho brahe"] for t in ("Drawing", "Print", "Painting")]
     for q in qs:
         d = js("https://openaccess-api.clevelandart.org/api/artworks/", params={**q, "cc0": 1, "has_image": 1, "limit": 1000 if FULL else 60})
         for o in (d or {}).get("data", []): seen[o["id"]] = o
@@ -58,7 +67,7 @@ def cleveland():
 def smk():
     seen = {}
     flt = "[public_domain:true],[has_image:true]"
-    for q in ["nude", "nøgen kvinde", "akt", "badende", "venus", "træsnit", "tusch", "pensel", "litografi", "kul"] + ARTISTS:
+    for q in ["nude", "nøgen kvinde", "akt", "badende", "venus", "træsnit", "tusch", "pensel", "litografi", "kul"] + ARTISTS if not SCIENCE else WORDS + ["kometer", "måneformørkelse", "stjernekikkert", "luftballon", "alkymist", "fysik", "videnskab", "tycho brahe", "himmelglobus", "elektricitet", "nordlys"]:
         d = js("https://api.smk.dk/api/v1/art/search/", params={"keys": q, "filters": flt, "offset": 0, "rows": 1000 if FULL else 80})
         for o in (d or {}).get("items", []): seen[o["object_number"]] = o
     for o in seen.values():
@@ -84,19 +93,20 @@ def nga():
     who = {}
     for r in rd("objects_constituents.csv"):
         if r["roletype"] == "artist" and r["displayorder"] in ("1", "0") : who.setdefault(r["objectid"], died.get(r["constituentid"]))
+    tagged = {r["objectid"] for r in rd("objects_terms.csv") if r["termtype"] in ("Keyword", "Theme") and r["term"] in SCI_TAGS} if SCIENCE else set()
     ob = [r for r in rd("objects.csv") if r["objectid"] in im and r["classification"] in ("Drawing", "Print", "Painting") and
-          (ART_RE.search(r["attribution"]) or (C.NUDE.search(r["title"]) and not C.MALE.search(r["title"])))]
+          ((r["objectid"] in tagged or SCI.search(r["title"])) if SCIENCE else (ART_RE.search(r["attribution"]) or (C.NUDE.search(r["title"]) and not C.MALE.search(r["title"]))))]
     for r in ob:
         i = im[r["objectid"]]; w, h = int(i["width"] or 0), int(i["height"] or 0)
         if not w or not h: continue
         k = min(1, 4096 / max(w, h))          # the museum's server gives at most 4096 px on the long side
         yield dict(id="nga:" + r["accessionnum"], museum="National Gallery of Art, Washington", number=r["accessionnum"], title=r["title"], artist=r["attribution"], died=who.get(r["objectid"]), date=r["displaydate"], medium=r["medium"],
-            page=f"https://www.nga.gov/collection/art-object-page.{r['objectid']}.html", movement=style.get(r["objectid"], ""), thumb=i["iiifurl"] + "/full/!900,900/0/default.jpg", dims=pairs(r["dimensions"]), px=(int(w * k), int(h * k)), file=i["iiifurl"] + "/full/max/0/default.jpg", kind="JPG")
+            tagged=r["objectid"] in tagged, page=f"https://www.nga.gov/collection/art-object-page.{r['objectid']}.html", movement=style.get(r["objectid"], ""), thumb=i["iiifurl"] + "/full/!900,900/0/default.jpg", dims=pairs(r["dimensions"]), px=(int(w * k), int(h * k)), file=i["iiifurl"] + "/full/max/0/default.jpg", kind="JPG")
 
 def met():
     r = S.get("https://media.githubusercontent.com/media/metmuseum/openaccess/master/MetObjects.csv", timeout=600)
     rows = [x for x in csv.DictReader(io.StringIO(r.content.decode("utf-8-sig"))) if x["Is Public Domain"] == "True" and x["Department"] in ("Drawings and Prints", "Asian Art", "Robert Lehman Collection", "European Paintings", "Modern and Contemporary Art")
-            and (ART_RE.search(x["Artist Display Name"]) or (C.NUDE.search(x["Title"]) and not C.MALE.search(x["Title"]) and x["Department"] == "Drawings and Prints"))]
+            and ((SCI.search(x["Title"]) or SCI_TAGS & set((x["Tags"] or "").split("|"))) if SCIENCE else ART_RE.search(x["Artist Display Name"]) or (C.NUDE.search(x["Title"]) and not C.MALE.search(x["Title"]) and x["Department"] == "Drawings and Prints"))]
     random.shuffle(rows); n = collections.Counter(); pick = []
     for x in rows:
         a = x["Artist Display Name"].split("|")[0]; isn = C.category(x["Title"], x["Medium"]) == "nude"
@@ -125,7 +135,7 @@ def met():
             rr.close(); px = p.image.size
         except Exception: return
         return dict(id="met:" + o["accessionNumber"], museum="The Met, New York", number=o["accessionNumber"], title=o["title"], artist=" ".join(x for x in (o.get("artistPrefix"), o["artistDisplayName"]) if x) or "Unknown artist", died=num((o.get("artistEndDate") or "").strip()[:4]), date=o["objectDate"], medium=o["medium"],
-            page=o["objectURL"], thumb=requests.utils.requote_uri(o["primaryImageSmall"]), dims=pairs(o["dimensions"]), px=px, file=requests.utils.requote_uri(o["primaryImage"]), kind="JPG")
+            tagged=SCIENCE, page=o["objectURL"], thumb=requests.utils.requote_uri(o["primaryImageSmall"]), dims=pairs(o["dimensions"]), px=px, file=requests.utils.requote_uri(o["primaryImage"]), kind="JPG")
     with cf.ThreadPoolExecutor(1 if FULL else 4) as ex:
         for r in ex.map(lambda x: safe(one, x), pick if FULL else pick[:420]):
             if r: yield r
@@ -138,7 +148,19 @@ def rijks():
     def ids(p, cap):
         d = js(b + "search/collection", params={**p, "imageAvailable": "true"}); r = [x["id"].rsplit("/", 1)[1] for x in (d or {}).get("orderedItems", [])]
         random.shuffle(r); return r[:100 if FULL else cap]
-    for a, y in RIJKS.items():
+    if SCIENCE:
+        for w in WORDS:
+            for t in ("print", "drawing", "painting"):
+                for i in ids({"title": w, "type": t}, 100): jobs[i] = None
+    people = {}
+    def person(prod):       # who made it and when they died, for works found by subject
+        for p in prod.get("part", [prod]):
+            for m in p.get("carried_out_by", []):
+                name = next((n["@value"] for n in m.get("notation", []) if n.get("@language") == "en"), "")
+                if m["id"] not in people: people[m["id"]] = num((((js(m["id"].replace("//id.", "//data.")) or {}).get("died") or {}).get("timespan") or {}).get("end_of_the_end", "")[:4])
+                if name and people[m["id"]]: return name, people[m["id"]]
+        return "Unknown artist", None
+    for a, y in ({} if SCIENCE else RIJKS).items():
         for t, cap in (("print", 9), ("drawing", 7)):
             for i in ids({"creator": a, "type": t}, cap): jobs[i] = (a, y)
         for w in ("naakt", "nude", "badende"):
@@ -162,7 +184,7 @@ def rijks():
         tech = ", ".join(dict.fromkeys(lab(t) for p in prod.get("part", [prod]) for t in p.get("technique", []) if lab(t) and "maker" not in lab(t) and "artist" not in lab(t)))
         said = next((r["content"] for r in o.get("referred_to_by", []) if any(k.get("id", "").endswith("300435429") for k in r.get("classified_as", []))), "")
         mat = ", ".join(lab(m) for m in o.get("made_of", []) if lab(m)); date = next((x["content"] for x in prod.get("timespan", {}).get("identified_by", [])), "")
-        a, y = jobs[i]
+        a, y = jobs[i] or person(prod)
         return dict(id="rijks:" + no, museum="Rijksmuseum, Amsterdam", number=no, title=(en or [x["content"] for x in ti] or ["Untitled"])[0], alt=" ".join(x["content"] for x in ti), artist=a, died=y, date=date, medium=said or ", ".join(x for x in (tech, mat) if x),
             page="https://www.rijksmuseum.nl/en/collection/" + no, thumb=base + "/full/!900,900/0/default.jpg", dims=[(dm.get("width"), dm.get("height"))], px=(info["width"], info["height"]), file=ap, kind="JPG")
     with cf.ThreadPoolExecutor(6) as ex:
