@@ -20,10 +20,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests pillow
-      - run: python -u museum/harvest.py
-      - name: Put the contact sheets on their own branch
-        run: |
-          cd work && git init -q -b museum-work
-          git config user.name "museum-picks" && git config user.email "actions@users.noreply.github.com"
-          git add -A && git commit -qm "Museum candidates $(date -u +%F)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" museum-work
+      - run: python -u museum/count.py
