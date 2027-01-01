@@ -1,0 +1,46 @@
+name: Museum archive
+
+on:
+  workflow_dispatch:        # by hand; no schedule
+    inputs:
+      museums:
+        description: "Which museums, as a list"
+        default: '["rijks","cleveland","nga","smk","met"]'
+      subject:
+        description: "Empty, or: science"
+        default: ""
+      only_copies:
+        description: "Only fetch missing display copies"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        museum: ${{ fromJSON(inputs.museums) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - run: python -u museum/archive.py ${{ matrix.museum }} ${{ inputs.subject }}
+        if: ${{ !inputs.only_copies }}
+      - run: python -u museum/copies.py      # Copenhagen's server is too weak for the wall
+        if: matrix.museum == 'smk'
+      - name: Save
+        run: |
+          git config user.name "museum-picks"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/museum/archive
+          git diff --cached --quiet && exit 0
+          git commit -m "Museum archive: ${{ matrix.museum }} $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep $((RANDOM % 20 + 5)); done
+          exit 1

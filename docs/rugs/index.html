@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bedroom rug</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg: #f6f4ef; --card: #fffdf9; --ink: #1d1c1a; --muted: #6f6b63; --line: #e3dfd6; --tag: #ece8df; --bad: #a33a2c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  header, main { max-width: 1400px; margin: 0 auto; padding: 0 32px; }
+  header { padding-top: 40px; }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; margin: 0; }
+  h1 { font-size: 44px; letter-spacing: -.01em; }
+  h2 { font-size: 24px; margin: 36px 0 14px; }
+  .sub, .none, .meta { color: var(--muted); }
+  .sub { margin: 6px 0 16px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 6px 20px; border-block: 1px solid var(--line); }
+  .filters label { display: flex; gap: 8px; align-items: center; min-height: 44px; cursor: pointer; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+  .card:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .img { aspect-ratio: 1; background: var(--tag); position: relative; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; }
+  .img img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .badge { position: absolute; top: 10px; left: 10px; background: var(--ink); color: var(--bg); font-size: 12px; padding: 3px 8px; border-radius: 999px; }
+  .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .meta { font-size: 13px; }
+  .price { font-family: Georgia, serif; font-size: 18px; margin-top: auto; padding-top: 6px; }
+  table { border-collapse: collapse; width: 100%; max-width: 640px; font-size: 14px; margin-bottom: 60px; }
+  td, th { text-align: left; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+  th { color: var(--muted); } td:nth-child(2) { font-variant-numeric: tabular-nums; } .bad { color: var(--bad); }
+  @media (max-width: 700px) { header, main { padding-left: 16px; padding-right: 16px; } h1 { font-size: 32px; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bedroom rug</h1>
+  <p class="sub" id="sub">Loading…</p>
+  <div class="filters">
+    <label><input type="checkbox" id="plush" checked> Plush (12 mm or thicker)</label>
+    <label><input type="checkbox" id="flat" checked> Kilims and flatweaves</label>
+    <label><input type="checkbox" id="thin"> Thinner pile</label>
+    <label><input type="checkbox" id="tribal"> Berber and tribal</label>
+  </div>
+</header>
+<main>
+  <h2 id="exactHead">Within 1 cm</h2><div id="exact"></div>
+  <h2 id="closeHead">Close, but not within 1 cm</h2><div id="close"></div>
+  <h2>Shops checked</h2>
+  <table><thead><tr><th>Shop</th><th>Sizes read</th><th>Last read</th></tr></thead><tbody id="shops"></tbody></table>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const eur = n => "€ " + n.toLocaleString("nl-NL", { maximumFractionDigits: 0 });
+const day = d => d ? new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "never";
+const web = u => /^https:\/\//.test(u || "") ? u : "";
+let D;
+function card(r) {
+  const shop = D.shops.find(s => s.id === r.shop) || {};
+  return `<a class="card" href="${esc(web(r.url) || "#")}" target="_blank" rel="noopener">
+    <div class="img">${web(r.image) ? `<img src="${esc(r.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith('No photo')">` : "No photo"}${r.first_seen === D.generated ? '<span class="badge">New today</span>' : ""}</div>
+    <div class="body"><div>${esc(r.title)}</div>
+    <div class="meta">${r.size[0]} x ${r.size[1]} cm · ${r.mm ? esc(r.mm) + " mm thick" : "thickness not stated"}${r.kind === "flat" ? " · flatweave" : ""}</div>
+    ${r.over > D.exact ? `<div class="meta bad">${r.over} cm bigger than the room</div>` : ""}
+    <div class="meta">${esc(shop.name)} · found ${day(r.first_seen)}</div>
+    <div class="price">${eur(r.total)}</div>
+    <div class="meta">${r.shipping ? "incl. " + eur(r.shipping) + " shipping" : "shipping to NL included"}${r.shipping_note ? " (" + esc(r.shipping_note) + ")" : ""}</div></div></a>`;
+}
+function section(el, all, empty) {
+  const shown = all.filter(r => $(r.kind).checked);
+  const hidden = all.length - shown.length;
+  $(el).innerHTML = (shown.length ? `<div class="grid">${shown.map(card).join("")}</div>` : `<p class="none">${empty}</p>`)
+    + (hidden ? `<p class="none">${hidden} more hidden by the filters above.</p>` : "");
+}
+function render() {
+  section("exact", D.rugs.filter(r => r.off <= D.exact), "None for sale at the shops checked.");
+  section("close", D.rugs.filter(r => r.off > D.exact), "None right now.");
+}
+fetch("rugs.json?" + Date.now()).then(r => r.json()).then(d => {
+  D = d;
+  $("sub").textContent = `${d.target[0]} x ${d.target[1]} cm · last checked ${day(d.generated)} · ${d.shops.reduce((n, s) => n + s.checked, 0).toLocaleString("en-GB")} sizes at ${d.shops.length} shops`;
+  $("exactHead").textContent = `Within ${d.exact} cm`;
+  $("closeHead").textContent = `${d.exact + 1} to ${d.close} cm off`;
+  $("shops").innerHTML = d.shops.map(s => `<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(s.name)}</a></td><td>${s.checked.toLocaleString("en-GB")}</td><td class="${s.status === "ok" ? "" : "bad"}">${s.status === "ok" ? day(s.last_ok) : "couldn't be read, last " + day(s.last_ok)}</td></tr>`).join("");
+  ["plush", "flat", "thin", "tribal"].forEach(k => { $(k).onchange = render; });
+  render();
+}).catch(() => { $("sub").textContent = "The list couldn't be loaded. Try again in a minute."; });
+</script>
+</body>
+</html>

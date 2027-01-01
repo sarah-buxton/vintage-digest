@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31",
- "listings": 776,
+ "generated": "2027-01-01",
+ "listings": 802,
  "ended": 209,
- "not_confirmed": 149,
+ "not_confirmed": 150,
  "without_photo": 8,
- "without_price": 85,
+ "without_price": 86,
  "missing": [
   {
    "url": "https://www.leboncoin.fr/ad/ameublement/3213924217",
@@ -47,6 +47,14 @@
    "why": "whoppah.com refuses automatic visits"
   },
   {
+   "url": "https://www.1stdibs.com/furniture/decorative-objects/candle-holders/candlesticks/david-marshall-desenos-brutalist-aluminum-brass-candlestick/id-f_18929082",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
    "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
    "photo": false,
    "sold": false,
@@ -68,7 +76,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (a robot check instead of the listing)"
+   "why": "ebay.fr didn't let us read the page (403)"
   },
   {
    "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-dining-chair-michel-de-klerk-1916/id-f_2620852/",
@@ -695,6 +703,22 @@
    "why": "whoppah.com refuses automatic visits"
   },
   {
+   "url": "https://www.retroxl.nl/a-77460032/plafondlamp-plafonniere-hanglamp/amsterdamse-school-lantaarnlamp-hanglamp-koper-glas-1e-kwart-20e-eeuw/",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "retroxl.nl didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.retroxl.nl/a-78150269/plafondlamp-plafonniere-hanglamp/lantaarn-hanglamp-glas-metaal-koper-amsterdamse-school-1950-s/",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "retroxl.nl didn't let us read the page (403)"
+  },
+  {
    "url": "https://www.whoppah.com/products/art-deco-model-259-spider-table-by-jindrich-halabala-for-up-zavody-1930s-XZ5ZUDRW88SC",
    "photo": true,
    "sold": false,
@@ -892,7 +916,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de didn't let us read the page (a robot check instead of the listing)"
+   "why": "ebay.de didn't let us read the page (403)"
   },
   {
    "url": "https://www.whoppah.com/products/jindrich-halabala-coffee-table-1940s-czechoslovak-art-deco-LJED3XICDQ9L",
@@ -1740,7 +1764,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.de didn't let us read the page (403)"
+   "why": "ebay.de refuses automatic visits"
   },
   {
    "url": "https://www.selency.nl/p/4QAWCYCZ/nestore-desk-lamp-or-floor-lamp-by-carlo-forcolini-for-artemide-1990s-h-max-127cm",
@@ -1765,14 +1789,6 @@
    "price": true,
    "confirmed": false,
    "why": "ebay.it didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.it/itm/127825934530",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.it didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.selency.nl/p/CEEFKQ6W/lampe-sur-pied-xxl-nestore-terra-artemide",

@@ -33,6 +33,10 @@ Once every 7 days it reads every shop in full. That is when sold pieces and pric
 
 `scraper/new_in.py` runs separately each morning (`.github/workflows/new-in.yml`) and lists what the shops in `data/new_in_shops.json` put online in the last 30 days, new and vintage. The digest page shows these together with the vintage shops, with an Age filter (All, Vintage, New). To add a shop that runs on Shopify, add one line to that file, including its country and zone. To switch a shop off without losing its setup, add `"paused": true` to its line. Prices are requested for the Netherlands. Pieces set up in the shop's system over a year before going online, or seen here earlier, are marked "Relisted". 8 Holland Street has its own reader: it reads the shop's public category pages, and each piece's own page once for its period, which decides New or Vintage. A piece on The Oblist is left out when its dealer is also read directly and lists the same piece.
 
+## Rug finder
+
+A separate page, `docs/rugs/`. `scraper/rugs.py` runs each morning (`.github/workflows/rugs.yml`) and lists rugs within 1 cm of 281 x 306 cm, with those within 5 cm listed separately. Size, limits and shops are in `data/rug_shops.json`. A shop is added only if it publishes what shipping to the Netherlands costs, because the price shown includes it. The page has a tick box each for plush, kilims and flatweaves, thinner pile, and Berber and tribal. Nain and Rugvista ask robots not to use their size filters, so their sitemaps are read instead. Shopify shops sometimes refuse GitHub's machines for a day; never work around that, the next day's run tries again. A Claude scheduled task, "Rug finder alert", tells Sarah when a new match appears.
+
 ## Prices, sold pieces and photos
 
 - A piece without a price has its own page opened (up to 300 per shop and day), and again every 14 days. "Price on request" means the page was read and gave none; "Price not read yet" means it's still in the queue.
@@ -54,6 +58,10 @@ A separate page, `docs/museum/`, with its own files. It shares nothing with the 
 Each edition is 50: 15 female nudes, 20 black and white, 15 surprises, at most 3 by one artist, with 6 marked `top`. The one-line `why` describes the picture only: never compare it to other artists Sarah likes or owns ("closest to your Munakata").
 
 `movement` is shown only when the museum itself states it for that work; never fill it in from general knowledge. Washington's comes from its catalogue data automatically. For the others, read the museum page (Cleveland's text is in `about`) and add `movement` to the pick if it is stated.
+
+**Archive.** The page opens on the archive: every picture that passes the rules and is by an artist on the list in `harvest.py`, a nude, or black and white. `museum/archive.py` builds one file per museum in `docs/museum/archive/`. Run it by hand with the "Museum archive" workflow; nothing is scheduled (Sarah's choice, 31 Dec 2026). A new run only adds, because favourites point to archive ids (saved with edition `archive`). The Rijksmuseum gives up to 100 prints and 100 drawings per artist. The Met refuses fast requests, so it is asked slowly and may need more than one run. Copenhagen's image server can't serve many pictures at once, so `museum/copies.py` keeps 500 px display copies in `docs/museum/archive/img/`.
+
+**Science and Ahead of their time.** Science pictures carry `sci`: run the archive workflow with subject `science` (searches titles and subject tags by any artist), then read through the new ones by hand and put false matches in `data/museum_not_science.json`. Ahead of their time is a hand-picked list of artists with a reason each, `docs/museum/archive/ahead.json`; names must match the page's `named()` spelling.
 
 Every edition appears as a date button on the page. Favourites are kept in the browser (`localStorage`, key `museumFavourites`) by picture id and edition date, so never delete or rename an edition file or change an id.
 

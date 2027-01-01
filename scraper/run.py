@@ -156,6 +156,12 @@ def site_path(url):
     return u.netloc.lower().removeprefix("www."), u.path.rstrip("/"), u.query
 
 
+def implausible(price, title):
+    """Under € 5, or the year that ends the piece's name stuck to its price: "Denmark 1960" + 125 = 960125."""
+    year = re.search(r"\b(?:1[89]|20)\d\d$", title or "")
+    return price < 5 or bool(year and price >= 100000 and f"{price:.0f}".startswith(year.group(0)[1:]))
+
+
 def newest_first(reader):
     """Whether this shop's feed is sorted by date. A shop's hand-picked collections or own sorting may not be."""
     return reader.get("type") in NEWEST_FIRST_READERS and not reader.get("collections") and "orderby" not in reader.get("params", "")
@@ -234,6 +240,11 @@ def run(today, fetch, only=None, full=None):
             for v in mine:
                 year = 1800 <= v["price"] < 2100 and re.search(rf"\b{v['price']:.0f}\b", v["title"])  # "Italy 1977" once read as € 1977
                 if year or count[v["price"]] >= max(5, 0.08 * len(mine)):
+                    v.update(price=None, price_checked=None, price_history=[[today, None]])
+
+        if reader["type"] == "html":
+            for v in items.values():  # prices that can't be right are read again from the piece's own page
+                if v["shop"] == sid and v["status"] == "live" and v.get("price") and implausible(v["price"], v["title"]):
                     v.update(price=None, price_checked=None, price_history=[[today, None]])
 
         # Fetch product pages for items we have not seen before, then for known ones still without a price.

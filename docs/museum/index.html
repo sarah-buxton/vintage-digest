@@ -40,6 +40,28 @@
   .b p { margin:4px 0 0; } .m { color:var(--muted); font-size:13px; }
   .links { display:flex; flex-wrap:wrap; gap:4px 16px; margin-top:10px !important; font-size:14px; }
   a { color:inherit; }
+  /* Archive: small tiles in rows, tap one for the details */
+  #tools { display:contents; }
+  select, input[type=search] { font:inherit; font-size:14px; min-height:36px; padding:5px 12px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink); max-width:210px; }
+  body.wide header, body.wide main, body.wide .bar > div { max-width:none; }
+  .wall { --h:170px; display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; }
+  .wall.big { --h:330px; }
+  .wall::after { content:""; flex:1e6 1 0; }
+  .tile { position:relative; flex:var(--r) 1 calc(var(--h) * var(--r)); max-width:calc(var(--h) * var(--r) * 1.6); height:var(--h); background:var(--tag); overflow:hidden; border-radius:3px; }
+  .tile > button.pic { display:block; width:100%; height:100%; min-height:0; padding:0; border:0; border-radius:0; background:none; }
+  .tile img { width:100%; height:100%; object-fit:cover; display:block; }
+  .tile .missing { display:grid; place-items:center; height:100%; padding:8px; font-size:12px; color:var(--muted); text-align:center; }
+  .tile .heart { top:4px; right:4px; width:34px; height:34px; min-height:0; font-size:18px; opacity:0; }
+  .tile:hover .heart, .tile .heart:focus-visible, .tile .heart[aria-pressed=true] { opacity:1; }
+  .tile .heart[aria-pressed=true] { width:34px; height:34px; }
+  @media (hover:none) { .tile .heart:not([aria-pressed=true]) { display:none; } .wall { --h:120px; } .wall.big { --h:240px; } }
+  .tile .who { position:absolute; left:0; bottom:0; max-width:100%; padding:2px 7px; background:var(--ink); color:var(--bg); font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; pointer-events:none; }
+  .about { flex:0 0 100%; padding-top:14px; } .about h2 { margin:16px 0 0; } .about p { margin:2px 0 0; max-width:75ch; } .about button { margin-top:8px; }
+  dialog { border:0; padding:0; background:none; width:min(900px, 94vw); max-height:94vh; overflow:auto; }
+  dialog::backdrop { background:rgba(29,28,26,.75); }
+  dialog article { margin:0; }
+  dialog article img { max-height:66vh; object-fit:contain; }
+  dialog .nav { display:flex; gap:8px; padding:0 14px 14px; background:var(--card); }
   @media (max-width:600px) { header, main { padding-left:16px; padding-right:16px; } .bar > div { padding:10px 16px; } h1 { font-size:34px; } }
 </style>
 </head>
@@ -47,15 +69,50 @@
 <header><h1>Museum picks</h1><p class="sub" id="sub">Loading…</p></header>
 <div class="bar"><div id="views"></div><div id="bar"></div></div>
 <main id="main"></main>
+<dialog id="one" aria-label="Picture details"></dialog>
 <script>
-const $ = id => document.getElementById(id), KINDS = [["all","All"],["nude","Nudes"],["ink","Black and white"],["surprise","Surprises"]];
+const $ = id => document.getElementById(id), KINDS = [["all","All"],["nude","Nudes"],["ink","Black and white"],["surprise","Surprises"]], EXTRA = [["science","Science"],["ahead","Ahead of their time"]];
 const el = (t, props = {}, ...kids) => { const e = Object.assign(document.createElement(t), props); e.append(...kids); return e; };
-let kind = "all", view, asked, list = [], editions = {};
+const MUSEUMS = ["rijks","cleveland","nga","smk","met"], SHORT = { rijks:"Rijksmuseum", cleveland:"Cleveland", nga:"Washington", smk:"Copenhagen", met:"The Met" };
+let totals = {}, kind = "all", view, asked, list = [], editions = {}, museum = "", artist = "", words = "", order = "artist", AHEAD = [], big = false, shown = [], drawn = 0;
 const KEY = "museumFavourites"; // { picture id: { ed: edition date, at: time favourited } }, kept in this browser
 const favs = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
 const niceDate = d => new Date(d + "T12:00").toLocaleDateString("en-GB", { day:"numeric", month:"long", year:"numeric" });
 const shortDate = d => new Date(d + "T12:00").toLocaleDateString("en-GB", { day:"numeric", month:"long", ...(d.slice(0, 4) === String(new Date().getFullYear()) ? {} : { year:"numeric" }) });
-const getEdition = async d => editions[d] ||= await (async () => { const r = await fetch(`editions/${d}.json`, { cache:"no-cache" }); if (!r.ok) throw new Error(d); return r.json(); })();
+// The archive is one file per museum; a museum that fails to load is left out and named on the page.
+const getArchive = async () => editions.archive ||= await (async () => {
+  const missing = [], parts = await Promise.all(MUSEUMS.map(async m => {
+    try { const r = await fetch(`archive/${m}.json`, { cache:"no-cache" }); if (!r.ok) throw 0; return (await r.json()).items.map(p => ({ ...p, m })); } catch (e) { missing.push(SHORT[m]); return []; }
+  }));
+  const items = parts.flat(); if (!items.length) throw new Error("archive");
+  try { AHEAD = await (await fetch("archive/ahead.json", { cache:"no-cache" })).json(); } catch (e) {}
+  const rank = Object.fromEntries(AHEAD.map((a, i) => [a.name, i])), f = favs(); let moved = false;
+  for (const p of items) {
+    p.artist ||= "Unknown artist"; p.name = named(p.artist); p.key = sortKey(p.name); p.ahead = rank[p.name]; if (AHEAD[p.ahead]?.only && !AHEAD[p.ahead].only.includes(p.id)) p.ahead = undefined;
+    if (p.was && f[p.was]) { f[p.id] ||= f[p.was]; delete f[p.was]; moved = true; } // a museum number was corrected: keep the heart
+  }
+  if (moved) try { localStorage.setItem(KEY, JSON.stringify(f)); } catch (e) {}
+  for (const p of items) { p.mix = parseInt((p.hash || "0").slice(-7), 16) * 7919 % 1000003; p.find = plain([p.title, p.artist, p.date, p.medium, p.movement].join(" ")); }
+  return { date:"archive", items, missing };
+})();
+// Museums spell the same artist differently. "After", "School of" and similar stay apart: those aren't by the artist.
+const SAME = [[/\bgoya\b/i, "Francisco de Goya"], [/^james (abbott )?mcneill whistler/i, "James McNeill Whistler"], [/^rembrandt( van rijn$|$| \(rembrandt)/i, "Rembrandt van Rijn"], [/^katsushika hokusai/i, "Katsushika Hokusai"], [/^kitagawa utamaro(?! ii)/i, "Kitagawa Utamaro"], [/^(utagawa|andō) hiroshige(?! i)/i, "Utagawa Hiroshige"],
+  [/^henri de toulouse-lautrec/i, "Henri de Toulouse-Lautrec"], [/^[eé]douard manet/i, "Édouard Manet"], [/^paul c[eé]zanne$/i, "Paul Cézanne"], [/^jean.auguste.dominique ingres/i, "Jean-Auguste-Dominique Ingres"], [/^aubrey (vincent )?beardsley/i, "Aubrey Beardsley"], [/^anders (leonard )?zorn/i, "Anders Zorn"], [/^th[eé]odore g[eé]ricault/i, "Théodore Géricault"],
+  [/^george (wesley )?bellows/i, "George Bellows"], [/^(theo|theodorus) van hoytema/i, "Theo van Hoytema"], [/^william blake( \(artist\).*)?$/i, "William Blake"], [/^(henry|johann heinrich) f[uü]ss?e?li/i, "Henry Fuseli"], [/^titian$|^tizian$/i, "Titian"], [/^jean.louis forain/i, "Jean-Louis Forain"], [/^(wassily|vasily) kandinsky/i, "Wassily Kandinsky"], [/^designed by erhard schön/i, "Erhard Schön"], [/^(liubov|lyubov) popova/i, "Liubov Popova"]];
+const COPY = /^(after|school|style|manner|follower|circle|workshop|studio|copy|attributed|imitator|probably|formerly)\b|\bafter\b|\bworkshop\b|\bschool of\b/i;
+const named = a => { a = a.replace(/\s+/g, " ").trim(); if (COPY.test(a)) return a; return (SAME.find(([r]) => r.test(a)) || [])[1] || a; };
+function sortKey(n) { // surname first; copies sit straight after the artist they copy
+  let a = n.replace(/\(.*?\)|;.*$/g, " ").replace(/[^\p{Script=Latin}\s,.'-]/gu, " "), copy = COPY.test(n) ? " ~" : "";
+  if (/^(anonymous|unknown)/i.test(n) || /century/i.test(n)) return "zzz " + plain(n);
+  a = a.replace(/^.*?\b(after|school of|style of|manner of|follower of|circle of|workshop of|studio of|copy of|attributed to|imitator of|formerly attributed to|probably by)\b/i, (m, w, o) => /\S/.test(m.slice(0, m.toLowerCase().lastIndexOf(w.toLowerCase()))) && w.toLowerCase() === "after" ? m.slice(0, m.toLowerCase().lastIndexOf("after")) : "");
+  if (a.includes(",") && !/, (jr|sr|the|le|il|comte|i+$)/i.test(a)) a = a.split(",").slice(1).join(" ") + " " + a.split(",")[0]; else a = a.split(",")[0];
+  if (/^\s*(katsushika|kitagawa|utagawa|tsukioka|ohara|hashiguchi|kono|chōbunsai|kobayashi|ryūryūkyo)\b/i.test(a)) { const w = a.trim().split(/\s+/); return plain((w[1] || w[0]) + " " + w[0]) + copy; }
+  if (/rembrandt van rijn/i.test(a)) return "rembrandt" + copy;
+  a = a.replace(/\b(I{1,3}|IV|V|Jr\.?|Sr\.?|the (Elder|Younger)|d\.y\.|van rijn)(?=\s|$)/gi, " ").trim(); const w = a.split(/\s+/);
+  return plain((w.pop() || n) + " " + w.join(" ")) + copy;
+}
+const plain = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const getEdition = async d => d === "archive" ? getArchive() : editions[d] ||= await (async () => { const r = await fetch(`editions/${d}.json`, { cache:"no-cache" }); if (!r.ok) throw new Error(d); return r.json(); })();
 function toggle(p, button) {
   const f = favs(); // read again each time, in case another tab changed it
   if (f[p.id]) delete f[p.id]; else f[p.id] = { ed:p.ed, at:new Date().toISOString() };
@@ -68,21 +125,84 @@ function card(p) {
   const link = (href, text) => el("a", { href, target:"_blank", rel:"noopener" }, text);
   const pic = link(p.page, ""); pic.className = "pic";
   pic.append(el("img", { src:p.thumb, loading:"lazy", alt:`${p.title}, ${p.artist}`, width:p.px[0], height:p.px[1] }));
+  if (p.small) { const i = pic.firstChild, full = new Image(); i.src = p.small; full.onload = () => i.src = full.src; full.src = p.thumb; } // our copy first, the museum's sharper one when it arrives
   const heart = el("button", { className:"heart", onclick:() => toggle(p, heart) }); setHeart(heart, p, !!favs()[p.id]);
   return el("article", {}, pic, heart, el("div", { className:"b" },
     el("h3", {}, p.title), el("p", {}, [p.artist, p.date].filter(Boolean).join(", ")),
     el("p", {}, p.why || ""),
     ...(p.movement ? [el("p", { className:"m" }, `Movement: ${p.movement}`)] : []),
-    el("p", { className:"m" }, `${p.medium}. ${p.museum}`),
+    el("p", { className:"m" }, [p.medium, p.museum].filter(Boolean).join(". ")),
     el("p", { className:"m" }, `Original ${p.w_cm} x ${p.h_cm} cm. Prints well up to ${p.max_w} x ${p.max_h} cm. ${p.ppi90} ppi at 90% size (needs ${p.need}).`),
     el("p", { className:"links" }, link(p.file, `Full-size file (${p.kind})`), link(p.page, "Museum page"))));
 }
+const tidy = p => p.name;
+function matches(p, skipKind, skipArtist) {
+  return (skipKind || inKind(p, kind)) && (!museum || p.m === museum) && (skipArtist || !artist || tidy(p) === artist) && words.split(" ").every(w => p.find.includes(w));
+}
+const year = p => +((p.date || "").match(/\b1\d{3}\b/) || [9999])[0];
+const inKind = (p, k) => k === "all" || (k === "science" ? !!p.sci : k === "ahead" ? p.ahead !== undefined : p.cat === k);
+function drawArchive() {
+  shown = view.items.filter(p => matches(p));
+  shown.sort(kind === "ahead" ? (a, b) => a.ahead - b.ahead || a.mix - b.mix : order === "artist" ? (a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : 0) || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0) || year(a) - year(b) : order === "old" ? (a, b) => year(a) - year(b) : (a, b) => a.mix - b.mix);
+  if (kind === "ahead" && !artist) { // a taste of each artist first; the button shows the rest
+    const n = {}; totals = {}; shown = shown.filter(p => { totals[p.name] = (totals[p.name] || 0) + 1; return (n[p.name] = (n[p.name] || 0) + 1) <= 18; });
+  }
+  drawn = 0; $("main").replaceChildren(el("div", { className:"wall" + (big ? " big" : ""), id:"wall" }), el("div", { id:"more" }));
+  if (!shown.length) $("main").append(el("p", { className:"empty" }, "Nothing matches. Try fewer filters."));
+  drawArchiveBar(); more(); watcher.observe($("more"));
+}
+function more() { // adds the next pictures as you scroll, so thousands don't load at once
+  if (view.name !== "archive" || !$("wall") || drawn >= shown.length) return;
+  const f = favs(); $("wall").append(...shown.slice(drawn, drawn + 150).flatMap((p, j) => {
+    const i = drawn + j, first = !i || shown[i - 1].name !== p.name, t = tile(p, i, f);
+    if (first && kind === "ahead") return [about(p), t];
+    if (first && order === "artist" && !artist) t.append(el("span", { className:"who" }, p.name));
+    return [t];
+  })); drawn += 150;
+  requestAnimationFrame(() => { if ($("more")?.getBoundingClientRect().top < innerHeight + 1200) more(); });
+}
+const watcher = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) more(); }, { rootMargin:"1200px" });
+function about(p) { // Ahead of their time: who it is and why they're here
+  const a = AHEAD[p.ahead], all = totals[p.name];
+  return el("div", { className:"about" }, el("h2", {}, a.name), el("p", { className:"m" }, a.years), el("p", {}, a.why),
+    ...(!artist && all > 18 ? [el("button", { onclick:() => { artist = a.name; drawArchive(); scrollTo(0, 0); } }, `Show all ${all}`)] : []));
+}
+function tile(p, i, f) {
+  const img = el("img", { src:p.small || p.thumb.replace("/!900,900/", "/!500,500/"), loading:"lazy", decoding:"async", alt:`${p.title}, ${p.artist}` }), b = el("button", { className:"pic", title:`${p.title}, ${p.artist}`, onclick:() => show(i) }, img);
+  img.onerror = () => img.replaceWith(el("span", { className:"missing" }, `${p.title}. The museum's picture isn't loading right now.`));
+  const heart = el("button", { className:"heart", onclick:() => toggle(p, heart) }); setHeart(heart, p, !!f[p.id]);
+  const t = el("div", { className:"tile" }, b, heart); t.style.setProperty("--r", Math.min(3, Math.max(.45, p.px[0] / p.px[1])).toFixed(3)); return t;
+}
+function show(i) {
+  const p = shown[i]; if (!p) return;
+  while (drawn <= i) more();
+  const go = (t, n) => el("button", { onclick:() => show(n), disabled:!shown[n] }, t);
+  const c = card(p), h = c.querySelector(".heart"), th = $("wall").querySelectorAll(".tile")[i].querySelector(".heart");
+  h.onclick = () => { toggle(p, h); setHeart(th, p, h.ariaPressed === "true"); };
+  $("one").replaceChildren(c, el("div", { className:"nav" }, go("Previous", i - 1), go("Next", i + 1), el("button", { onclick:() => $("one").close() }, "Close")));
+  $("one").dataset.i = i; if (!$("one").open) $("one").showModal(); $("one").scrollTop = 0;
+}
+function drawArchiveBar() {
+  const pill = (text, on, onclick) => el("button", { onclick, ariaPressed:String(on) }, text), base = view.items.filter(p => matches(p, true));
+  const pick = (label, opts, value, set) => { const e = el("select", { ariaLabel:label, onchange:() => { set(e.value); drawArchive(); } }, ...opts.map(([v, t]) => el("option", { value:v }, t))); e.value = value; return e; };
+  const count = {}; for (const p of view.items) if (matches(p, false, true)) count[tidy(p)] = (count[tidy(p)] || 0) + 1;
+  if (artist && !count[artist]) count[artist] = 0;
+  const per = {}; for (const p of view.items) per[p.m] = (per[p.m] || 0) + 1;
+  $("bar").replaceChildren(...[...KINDS, ...EXTRA].map(([k, t]) => pill(`${t} ${base.filter(p => inKind(p, k)).length.toLocaleString("en-GB")}`, k === kind, () => { kind = k; drawArchive(); })),
+    pick("Museum", [["", "All museums"], ...MUSEUMS.filter(m => per[m]).map(m => [m, `${SHORT[m]} (${per[m]})`])], museum, v => museum = v),
+    pick("Artist", [["", "All artists"], ...Object.keys(count).sort((a, b) => { const x = sortKey(a), y = sortKey(b); return x < y ? -1 : x > y ? 1 : 0; }).map(a => [a, `${a} (${count[a]})`])], artist, v => artist = v),
+    pick("Order", [["artist", "By artist"], ["mixed", "Mixed order"], ["old", "Oldest first"]], order, v => order = v),
+    search, pill(big ? "Smaller pictures" : "Larger pictures", false, () => { big = !big; drawArchive(); }));
+  $("sub").textContent = `${view.items.length.toLocaleString("en-GB")} pictures. All free to print and large enough to print at 90% of their real size. Tap one for its details.` + (view.missing.length ? ` Not loading right now: ${view.missing.join(", ")}.` : "");
+}
+let typing; const search = el("input", { type:"search", placeholder:"Search", ariaLabel:"Search title, artist or technique", oninput:() => { clearTimeout(typing); typing = setTimeout(() => { words = plain(search.value.trim()); drawArchive(); search.focus(); }, 250); } });
 function drawBar() {
   const f = favs(), isFav = view.name === "fav", items = isFav ? view.items.filter(p => f[p.id]) : view.items, x = $("dates")?.scrollLeft || 0;
   const pill = (text, on, onclick) => el("button", { onclick, ariaPressed:String(on) }, text);
-  $("views").replaceChildren(pill(`\u2665\uFE0E Favourites ${Object.keys(f).length}`, isFav, () => open("fav")),
+  $("views").replaceChildren(pill(`\u2665\uFE0E Favourites ${Object.keys(f).length}`, isFav, () => open("fav")), pill("Archive", view.name === "archive", () => open("archive")),
     el("div", { id:"dates", role:"group", ariaLabel:"Date" }, ...list.map(d => pill(shortDate(d), d === view.name, () => open(d)))));
   $("dates").scrollLeft = x;
+  if (view.name === "archive") return;
   $("bar").replaceChildren(...KINDS.map(([k, t]) => pill(`${t} ${k === "all" ? items.length : items.filter(p => p.cat === k).length}`, k === kind, () => { kind = k; draw(); })));
   $("sub").textContent = isFav ? "Everything you've favourited, newest first. Saved in this browser only."
     : `${items.length} pictures, ${niceDate(view.name)}. All free to print and large enough to print at 90% of their real size.`;
@@ -90,7 +210,8 @@ function drawBar() {
 function draw() {
   const f = favs(), isFav = view.name === "fav";
   if (isFav) view.items = view.items.filter(p => f[p.id]);
-  drawBar();
+  drawBar(); document.body.classList.toggle("wide", view.name === "archive");
+  if (view.name === "archive") return drawArchive();
   const show = view.items.filter(p => kind === "all" || p.cat === kind), sec = (t, items, c) => items.length ? [el("section", { className:c || "" }, el("h2", {}, t), el("div", { className:"grid" }, ...items.map(card)))] : [];
   if (isFav) {
     const month = p => new Date(p.at).toLocaleDateString("en-GB", { month:"long", year:"numeric" });
@@ -99,18 +220,22 @@ function draw() {
   } else $("main").replaceChildren(...sec("The six to look at first", show.filter(p => p.top), "top"), ...KINDS.slice(1).flatMap(([k, t]) => sec(t, show.filter(p => p.cat === k && !p.top))));
 }
 async function open(name) {
+  if (name !== "archive" && !KINDS.some(([k]) => k === kind)) kind = "all"; // Science and Ahead only exist in the archive
   asked = name;
   try {
     let items;
     if (name === "fav") {
       const f = favs(), eds = await Promise.all([...new Set(Object.values(f).map(v => v.ed))].map(getEdition));
       items = eds.flatMap(e => e.items.filter(p => f[p.id]).map(p => ({ ...p, ed:e.date, at:f[p.id].at }))).sort((a, b) => b.at.localeCompare(a.at));
-    } else items = (await getEdition(name)).items.map(p => ({ ...p, ed:name }));
+    } else if (name === "archive") $("sub").textContent = "Loading the archive…", items = (await getArchive()).items.map(p => ({ ...p, ed:name }));
+    else items = (await getEdition(name)).items.map(p => ({ ...p, ed:name }));
     if (asked !== name) return; // something else was tapped while this loaded
-    view = { name, items }; draw(); scrollTo(0, 0);
+    view = { name, items, missing:editions.archive?.missing || [] }; draw(); scrollTo(0, 0);
   } catch (e) { $("sub").textContent = "The pictures didn't load. Try refreshing the page."; }
 }
-(async () => { try { list = await (await fetch("editions/index.json", { cache:"no-cache" })).json(); } catch (e) {} await open(list[0]); })();
+(async () => { try { list = await (await fetch("editions/index.json", { cache:"no-cache" })).json(); } catch (e) {} await open("archive"); if (!view && list[0]) await open(list[0]); })();
+$("one").onclick = e => { if (e.target === $("one")) $("one").close(); };
+$("one").onkeydown = e => { const i = +$("one").dataset.i; if (e.key === "ArrowRight") show(i + 1); if (e.key === "ArrowLeft") show(i - 1); };
 </script>
 <script>
 // Installed as an app: keep the last copy for offline use, and reload when it's reopened after 3 hours (apps have no refresh button).
