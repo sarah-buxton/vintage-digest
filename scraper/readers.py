@@ -22,7 +22,8 @@ def http_status(e):
 
 
 AMOUNT = r"(\d{1,3}(?:[.,\s]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)"
-AFTER_RE = re.compile(AMOUNT + r"\s*(?:[,.]?\s?[-–])?\s*(?:€|euros?\b)", re.I)                          # 5500,- euro
+# An amount starts at its first digit: "Denmark 1960 125,00 €" is 125, never 960 125.
+AFTER_RE = re.compile(r"(?<!\d)" + AMOUNT + r"\s*(?:[,.]?\s?[-–])?\s*(?:€|euros?\b)", re.I)                          # 5500,- euro
 LABEL_RE = re.compile(r"\b(?:price|prijs)(?:\s*/\s*price)?\s*[:|]?\s*(?:€|EUR)?\s*" + AMOUNT, re.I)  # Prijs: 2.400,-
 ON_REQUEST = re.compile(r"(price|prijs|prix)\W{0,3}(enquire|on request|op aanvraag|sur demande|p\.?o\.?a)|"
                         r"(?<!\bup[ -])\bon request\b|op aanvraag|request price|login to view price", re.I)  # not "can be cleaned up on request"
@@ -54,6 +55,8 @@ def parse_price_text(text):
             continue
         if re.fullmatch(r"(1[89]|20)\d\d", m.group(1)) and re.match(r"\s*\d[\d.,]{2}", text[m.end():]):
             continue  # "Italy 1977 € 6950": the year the piece was made, not its price
+        if m.re is AFTER_RE and re.search(r"\s€$", m.group(0)) and re.match(r"\d", text[m.end():]):
+            continue  # "H 70 W 60 D 2 €3,750.00": the € belongs to the amount after it
         if DELIVERY.search(text[max(0, start - 60):start]):
             return None
         return value
@@ -590,6 +593,8 @@ def read_detail(url, fetch, strict=False):
                 out["price"] = float(amount.replace(",", ".")) or None
             except ValueError:
                 pass
+    if out.get("price") == 1:  # € 1 behind the scenes stands for "price on request" (The House of Cool)
+        out.pop("price")
     for tag in soup(["script", "style", "noscript"]):
         tag.extract()
     beside, sold_beside = _beside_title(soup, out["title"])
