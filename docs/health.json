@@ -1,11 +1,11 @@
 {
  "generated": "2027-01-01",
  "totals": {
-  "pieces": 19737,
-  "photos_tested": 1031,
+  "pieces": 19735,
+  "photos_tested": 1029,
   "photos_broken": 0,
   "no_photo": 0,
-  "no_price": 1490,
+  "no_price": 1491,
   "price_not_read_yet": 3,
   "photos_repaired": 0
  },
@@ -738,15 +738,6 @@
    "price_not_read_yet": 0
   },
   {
-   "id": "puttenaers-diest",
-   "pieces": 2,
-   "photos_tested": 2,
-   "photos_broken": 0,
-   "no_photo": 0,
-   "no_price": 0,
-   "price_not_read_yet": 0
-  },
-  {
    "id": "veenbrink-design-den-bosch",
    "pieces": 6,
    "photos_tested": 6,
@@ -1049,7 +1040,7 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 0,
+   "no_price": 1,
    "price_not_read_yet": 0
   },
   {
