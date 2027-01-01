@@ -1,0 +1,17 @@
+{
+  "target_cm": [281, 306],
+  "exact_cm": 1,
+  "close_cm": 5,
+  "plush_mm": 12,
+  "shops": [
+    {"id": "nain", "name": "Nain Trading", "base": "https://www.naintrading.nl", "reader": "sitemap", "sitemap": "https://www.naintrading.nl/sitemap.xml", "only": "sitemap-products", "shipping": [[0, 0]], "shipping_source": "https://www.naintrading.nl (product pages)"},
+    {"id": "rugvista", "name": "Rugvista", "base": "https://www.rugvista.nl", "reader": "sitemap", "sitemap": "https://www.rugvista.nl/sitemap.xml", "only": "/pdp/", "shipping": [[0, 0]], "shipping_source": "https://www.rugvista.nl (product pages)"},
+    {"id": "vintagecarpets", "name": "Vintage Carpets", "base": "https://www.vintagecarpets.com", "reader": "sitemap", "sitemap": "https://www.vintagecarpets.com/sitemap_nl.xml", "shipping": [[0, 0]], "shipping_source": "https://www.vintagecarpets.com (product pages: free EU shipping)"},
+    {"id": "rozenkelim", "name": "Rozenkelim", "base": "https://rozenkelim.nl", "reader": "sitemap", "sitemap": "https://rozenkelim.nl/sitemap.xml", "only": "sitemap_nl", "shipping": [[100, 0]], "shipping_source": "https://rozenkelim.nl (product pages)"},
+    {"id": "kelim", "name": "Hamming van Seventer", "base": "https://kelim.nl", "reader": "shopify", "shipping": [[50, 0]], "shipping_source": "https://kelim.nl/policies/shipping-policy"},
+    {"id": "bababoho", "name": "Bababoho", "base": "https://bababoho.com", "reader": "shopify", "shipping": [[75, 0]], "shipping_note": "free only under 32 kg", "shipping_source": "https://bababoho.com/policies/shipping-policy"},
+    {"id": "teppique", "name": "Teppique", "base": "https://teppique.com", "reader": "shopify", "shipping": [[0, 9.95], [350, 0]], "shipping_source": "https://teppique.com/pages/versandrichtlinien"},
+    {"id": "beyondknots", "name": "BeyondKnots", "base": "https://beyondknots.de", "reader": "shopify", "shipping": [[0, 25], [450.01, 45]], "shipping_source": "https://beyondknots.de/pages/versandrichtlinien"},
+    {"id": "houseify", "name": "Houseify", "base": "https://houseify.com", "reader": "woo", "shipping": [[0, 0]], "shipping_source": "https://houseify.com/verzending/"}
+  ]
+}
