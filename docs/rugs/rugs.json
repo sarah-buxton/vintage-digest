@@ -1,1 +1,279 @@
-{"generated": "2027-01-01", "target": [281, 306], "exact": 1, "close": 5, "plush_mm": 12, "shops": [{"id": "nain", "name": "Nain Trading", "url": "https://www.naintrading.nl", "status": "ok", "checked": 99441, "last_ok": "2027-01-01"}, {"id": "rugvista", "name": "Rugvista", "url": "https://www.rugvista.nl", "status": "ok", "checked": 3223, "last_ok": "2027-01-01"}, {"id": "vintagecarpets", "name": "Vintage Carpets", "url": "https://www.vintagecarpets.com", "status": "ok", "checked": 3360, "last_ok": "2027-01-01"}, {"id": "rozenkelim", "name": "Rozenkelim", "url": "https://rozenkelim.nl", "status": "ok", "checked": 2535, "last_ok": "2027-01-01"}, {"id": "kelim", "name": "Hamming van Seventer", "url": "https://kelim.nl", "status": "error", "checked": 0, "error": "HTTPError: 403 Client Error: Forbidden for url: https://kelim.nl/products.json?limit=250&page=1&country=NL", "last_ok": null}, {"id": "bababoho", "name": "Bababoho", "url": "https://bababoho.com", "status": "error", "checked": 0, "error": "HTTPError: 403 Client Error: Forbidden for url: https://bababoho.com/products.json?limit=250&page=1&country=NL", "last_ok": null}, {"id": "teppique", "name": "Teppique", "url": "https://teppique.com", "status": "error", "checked": 0, "error": "HTTPError: 403 Client Error: Forbidden for url: https://teppique.com/products.json?limit=250&page=1&country=NL", "last_ok": null}, {"id": "beyondknots", "name": "BeyondKnots", "url": "https://beyondknots.de", "status": "error", "checked": 0, "error": "HTTPError: 403 Client Error: Forbidden for url: https://beyondknots.de/products.json?limit=250&page=1&country=NL", "last_ok": null}, {"id": "houseify", "name": "Houseify", "url": "https://houseify.com", "status": "ok", "checked": 932, "last_ok": "2027-01-01"}], "rugs": [{"id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-306x279-p-214744:306x279", "shop": "nain", "title": "Berbers Ela Design 279x306 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-306x279-p-214744", "image": "https://images2.naintrading.com/data/carpets/XL/2x/717-40557-306x279-01.jpg", "size": [279, 306], "off": 2, "mm": 12.0, "plush": true, "tribal": true, "price": 3010.0, "shipping": 0, "total": 3010.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 0}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/nain-6la-309x284-p-349171:309x284", "shop": "nain", "title": "Nain 6La 284x309 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/nain-6la-309x284-p-349171", "image": "https://images2.naintrading.com/data/carpets/XL/2x/429-34991-310x285-01.jpg", "size": [284, 309], "off": 3, "mm": 8.0, "plush": false, "tribal": false, "price": 10361.0, "shipping": 0, "total": 10361.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 3}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x285-p-214564:303x285", "shop": "nain", "title": "Berbers Ela Design 285x303 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x285-p-214564", "image": "https://images2.naintrading.com/data/carpets/XL/2x/282-40164-303x285-01.jpg", "size": [285, 303], "off": 4, "mm": 12.0, "plush": true, "tribal": true, "price": 3106.0, "shipping": 0, "total": 3106.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 4}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/nain-302x284-p-192749:302x284", "shop": "nain", "title": "Nain 284x302 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/nain-302x284-p-192749", "image": "https://images2.naintrading.com/data/carpets/XL/2x/428-1457702-301x285-01.jpg", "size": [284, 302], "off": 4, "mm": 12.0, "plush": true, "tribal": false, "price": 3630.0, "shipping": 0, "total": 3630.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 3}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/perzisch-gabbeh-276x306-p-256483:276x306", "shop": "nain", "title": "Perzisch Gabbeh 306x276 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/perzisch-gabbeh-276x306-p-256483", "image": "https://images2.naintrading.com/data/carpets/XL/2x/2371-03120250338-275x305-01.jpg", "size": [276, 306], "off": 5, "mm": 20.0, "plush": true, "tribal": true, "price": 2990.0, "shipping": 0, "total": 2990.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 0}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-301x286-p-214741:301x286", "shop": "nain", "title": "Berbers Ela Design 286x301 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-301x286-p-214741", "image": "https://images2.naintrading.com/data/carpets/XL/2x/714-41111-301x286-01.jpg", "size": [286, 301], "off": 5, "mm": 12.0, "plush": true, "tribal": true, "price": 3029.0, "shipping": 0, "total": 3029.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 5}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x286-p-214739:303x286", "shop": "nain", "title": "Berbers Ela Design 286x303 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x286-p-214739", "image": "https://images2.naintrading.com/data/carpets/XL/2x/712-41138-303x286-01.jpg", "size": [286, 303], "off": 5, "mm": 12.0, "plush": true, "tribal": true, "price": 3124.0, "shipping": 0, "total": 3124.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 5}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/indo-tabriz-301x277-p-262689:301x277", "shop": "nain", "title": "Indo Tabriz 277x301 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/indo-tabriz-301x277-p-262689", "image": "https://images2.naintrading.com/data/carpets/XL/2x/142-14925-300x278-01.jpg", "size": [277, 301], "off": 5, "mm": 12.0, "plush": true, "tribal": false, "price": 4545.0, "shipping": 0, "total": 4545.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 0}, {"id": "nain:https://www.naintrading.nl/oosterse-tapijten/tabriz-55raj-286x303-p-189074:286x303", "shop": "nain", "title": "Tabriz 55Raj 303x286 cm", "url": "https://www.naintrading.nl/oosterse-tapijten/tabriz-55raj-286x303-p-189074", "image": "https://images2.naintrading.com/data/carpets/XL/2x/78-548890-285x302-01.jpg", "size": [286, 303], "off": 5, "mm": 9.0, "plush": false, "tribal": false, "price": 15333.0, "shipping": 0, "total": 15333.0, "shipping_note": null, "first_seen": "2027-01-01", "over": 5}]}
+{
+ "generated": "2027-01-01",
+ "target": [
+  281,
+  306
+ ],
+ "exact": 1,
+ "close": 5,
+ "plush_mm": 12,
+ "shops": [
+  {
+   "id": "nain",
+   "name": "Nain Trading",
+   "url": "https://www.naintrading.nl",
+   "status": "ok",
+   "checked": 99441,
+   "last_ok": "2027-01-01"
+  },
+  {
+   "id": "rugvista",
+   "name": "Rugvista",
+   "url": "https://www.rugvista.nl",
+   "status": "ok",
+   "checked": 3208,
+   "last_ok": "2027-01-01"
+  },
+  {
+   "id": "vintagecarpets",
+   "name": "Vintage Carpets",
+   "url": "https://www.vintagecarpets.com",
+   "status": "ok",
+   "checked": 3360,
+   "last_ok": "2027-01-01"
+  },
+  {
+   "id": "rozenkelim",
+   "name": "Rozenkelim",
+   "url": "https://rozenkelim.nl",
+   "status": "ok",
+   "checked": 2535,
+   "last_ok": "2027-01-01"
+  },
+  {
+   "id": "kelim",
+   "name": "Hamming van Seventer",
+   "url": "https://kelim.nl",
+   "status": "error",
+   "checked": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://kelim.nl/products.json?limit=250&page=1&country=NL",
+   "last_ok": null
+  },
+  {
+   "id": "bababoho",
+   "name": "Bababoho",
+   "url": "https://bababoho.com",
+   "status": "error",
+   "checked": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://bababoho.com/products.json?limit=250&page=1&country=NL",
+   "last_ok": null
+  },
+  {
+   "id": "teppique",
+   "name": "Teppique",
+   "url": "https://teppique.com",
+   "status": "error",
+   "checked": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://teppique.com/products.json?limit=250&page=1&country=NL",
+   "last_ok": null
+  },
+  {
+   "id": "beyondknots",
+   "name": "BeyondKnots",
+   "url": "https://beyondknots.de",
+   "status": "error",
+   "checked": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://beyondknots.de/products.json?limit=250&page=1&country=NL",
+   "last_ok": null
+  },
+  {
+   "id": "houseify",
+   "name": "Houseify",
+   "url": "https://houseify.com",
+   "status": "ok",
+   "checked": 932,
+   "last_ok": "2027-01-01"
+  }
+ ],
+ "rugs": [
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-306x279-p-214744:306x279",
+   "shop": "nain",
+   "title": "Berbers Ela Design 279x306 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-306x279-p-214744",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/717-40557-306x279-01.jpg",
+   "size": [
+    279,
+    306
+   ],
+   "off": 2,
+   "over": 0,
+   "mm": 12.0,
+   "plush": true,
+   "tribal": true,
+   "price": 3010.0,
+   "shipping": 0,
+   "total": 3010.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/nain-6la-309x284-p-349171:309x284",
+   "shop": "nain",
+   "title": "Nain 6La 284x309 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/nain-6la-309x284-p-349171",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/429-34991-310x285-01.jpg",
+   "size": [
+    284,
+    309
+   ],
+   "off": 3,
+   "over": 3,
+   "mm": 8.0,
+   "plush": false,
+   "tribal": false,
+   "price": 10361.0,
+   "shipping": 0,
+   "total": 10361.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x285-p-214564:303x285",
+   "shop": "nain",
+   "title": "Berbers Ela Design 285x303 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x285-p-214564",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/282-40164-303x285-01.jpg",
+   "size": [
+    285,
+    303
+   ],
+   "off": 4,
+   "over": 4,
+   "mm": 12.0,
+   "plush": true,
+   "tribal": true,
+   "price": 3106.0,
+   "shipping": 0,
+   "total": 3106.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/nain-302x284-p-192749:302x284",
+   "shop": "nain",
+   "title": "Nain 284x302 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/nain-302x284-p-192749",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/428-1457702-301x285-01.jpg",
+   "size": [
+    284,
+    302
+   ],
+   "off": 4,
+   "over": 3,
+   "mm": 12.0,
+   "plush": true,
+   "tribal": false,
+   "price": 3630.0,
+   "shipping": 0,
+   "total": 3630.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/perzisch-gabbeh-276x306-p-256483:276x306",
+   "shop": "nain",
+   "title": "Perzisch Gabbeh 306x276 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/perzisch-gabbeh-276x306-p-256483",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/2371-03120250338-275x305-01.jpg",
+   "size": [
+    276,
+    306
+   ],
+   "off": 5,
+   "over": 0,
+   "mm": 20.0,
+   "plush": true,
+   "tribal": true,
+   "price": 2990.0,
+   "shipping": 0,
+   "total": 2990.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-301x286-p-214741:301x286",
+   "shop": "nain",
+   "title": "Berbers Ela Design 286x301 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-301x286-p-214741",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/714-41111-301x286-01.jpg",
+   "size": [
+    286,
+    301
+   ],
+   "off": 5,
+   "over": 5,
+   "mm": 12.0,
+   "plush": true,
+   "tribal": true,
+   "price": 3029.0,
+   "shipping": 0,
+   "total": 3029.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x286-p-214739:303x286",
+   "shop": "nain",
+   "title": "Berbers Ela Design 286x303 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/berbers-ela-design-303x286-p-214739",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/712-41138-303x286-01.jpg",
+   "size": [
+    286,
+    303
+   ],
+   "off": 5,
+   "over": 5,
+   "mm": 12.0,
+   "plush": true,
+   "tribal": true,
+   "price": 3124.0,
+   "shipping": 0,
+   "total": 3124.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/indo-tabriz-301x277-p-262689:301x277",
+   "shop": "nain",
+   "title": "Indo Tabriz 277x301 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/indo-tabriz-301x277-p-262689",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/142-14925-300x278-01.jpg",
+   "size": [
+    277,
+    301
+   ],
+   "off": 5,
+   "over": 0,
+   "mm": 12.0,
+   "plush": true,
+   "tribal": false,
+   "price": 4545.0,
+   "shipping": 0,
+   "total": 4545.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "nain:https://www.naintrading.nl/oosterse-tapijten/tabriz-55raj-286x303-p-189074:286x303",
+   "shop": "nain",
+   "title": "Tabriz 55Raj 303x286 cm",
+   "url": "https://www.naintrading.nl/oosterse-tapijten/tabriz-55raj-286x303-p-189074",
+   "image": "https://images2.naintrading.com/data/carpets/XL/2x/78-548890-285x302-01.jpg",
+   "size": [
+    286,
+    303
+   ],
+   "off": 5,
+   "over": 5,
+   "mm": 9.0,
+   "plush": false,
+   "tribal": false,
+   "price": 15333.0,
+   "shipping": 0,
+   "total": 15333.0,
+   "shipping_note": null,
+   "first_seen": "2027-01-01"
+  }
+ ]
+}
