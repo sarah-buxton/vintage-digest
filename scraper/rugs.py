@@ -6,8 +6,8 @@ are read, and that cost is added to the price shown.
 Nain and Rugvista ask robots not to use their size filters (robots.txt), so those are never used. Their sitemaps
 are open and carry the size in each product's address, so only rugs of about the right size are opened.
 
-Kilims and other flatweaves are left out. Berber and tribal styles are kept but marked, and hidden on the page
-until ticked. "Plush" means the shop states a thickness of 12 mm or more (Nordic Knots Grand: 13 mm).
+Each rug gets one kind, and the page has a tick box per kind: flat (kilims and other flatweaves), tribal (Berber and
+tribal styles with a pile), plush (the shop states 12 mm or more; Nordic Knots Grand is 13 mm) or thin (everything else).
 
 Writes docs/rugs/rugs.json.
 """
@@ -32,6 +32,14 @@ TRIBAL = re.compile(r"berber|\bbeni\b|azilal|boucherouite|boujaad|moroc|marok|tr
 NOT_RECTANGLE = re.compile(r"\brond\b|\brund\b|\bround\b|\bovaal\b|\boval\b", re.I)
 THICK = re.compile(r"\b(?:dikte|poolhoogte|totale hoogte|hoogte|florhöhe|gesamthöhe|höhe|stärke|dicke|thickness|pile height)\b[^\d]{0,25}"
                    r"(\d{1,2}(?:[.,]\d)?)(?:\s*(?:mm)?\s*[-–]\s*(\d{1,2}(?:[.,]\d)?))?\s*(mm|cm)\b", re.I)
+
+
+def kind(rug, plush_mm):
+    if FLAT.search(rug["about"]) or (rug["mm"] or 99) < 6:
+        return "flat"
+    if TRIBAL.search(rug["about"]):
+        return "tribal"
+    return "plush" if rug["mm"] and rug["mm"] >= plush_mm else "thin"
 
 
 def sizes(text):
@@ -212,11 +220,10 @@ def main(fetch, fetch_raw, today, settings):
             rugs += [r for r in before["rugs"] if r["shop"] == shop["id"]]
             found = []
         shops.append(row)
-        left = {"flatweave": 0, "sold": 0, "no price": 0, "round": 0}
+        left = {"sold": 0, "no price": 0, "round": 0}
         for r in found:
             cost = shipping(shop, r["price"]) if r["price"] else None
-            reason = ("sold" if not r["available"] else "flatweave" if FLAT.search(r["about"]) or (r["mm"] or 99) < 6
-                      else "round" if NOT_RECTANGLE.search(r["about"]) else "no price" if cost is None else None)
+            reason = ("sold" if not r["available"] else "round" if NOT_RECTANGLE.search(r["about"]) else "no price" if cost is None else None)
             if reason:
                 left[reason] += 1
                 if reason == "no price":
@@ -225,7 +232,7 @@ def main(fetch, fetch_raw, today, settings):
             rid = f"{shop['id']}:{r['url']}:{r['size'][0]}x{r['size'][1]}"
             rugs.append({"id": rid, "shop": shop["id"], "title": r["title"], "url": r["url"], "image": r["image"],
                          "size": sorted(r["size"]), "off": gap(r["size"], target), "over": too_big(r["size"], target), "mm": r["mm"],
-                         "plush": bool(r["mm"] and r["mm"] >= settings["plush_mm"]), "tribal": bool(TRIBAL.search(r["about"])),
+                         "kind": kind(r, settings["plush_mm"]),
                          "price": r["price"], "shipping": cost, "total": round(r["price"] + cost, 2),
                          "shipping_note": shop.get("shipping_note"), "first_seen": old.get(rid, {}).get("first_seen", today)})
         print(f"[{shop['id']}] {row['status']}: {row['checked']} sizes read, {len(found)} within {close} cm, left out {left}", flush=True)

@@ -35,7 +35,7 @@ Once every 7 days it reads every shop in full. That is when sold pieces and pric
 
 ## Rug finder
 
-A separate page, `docs/rugs/`. `scraper/rugs.py` runs each morning (`.github/workflows/rugs.yml`) and lists rugs within 1 cm of 281 x 306 cm, with those within 5 cm listed separately. Size, limits and shops are in `data/rug_shops.json`. A shop is added only if it publishes what shipping to the Netherlands costs, because the price shown includes it. Kilims and flatweaves are left out. Nain and Rugvista ask robots not to use their size filters, so their sitemaps are read instead. Shopify shops sometimes refuse GitHub's machines for a day; never work around that, the next day's run tries again. A Claude scheduled task, "Rug finder alert", tells Sarah when a new match appears.
+A separate page, `docs/rugs/`. `scraper/rugs.py` runs each morning (`.github/workflows/rugs.yml`) and lists rugs within 1 cm of 281 x 306 cm, with those within 5 cm listed separately. Size, limits and shops are in `data/rug_shops.json`. A shop is added only if it publishes what shipping to the Netherlands costs, because the price shown includes it. The page has a tick box each for plush, kilims and flatweaves, thinner pile, and Berber and tribal. Nain and Rugvista ask robots not to use their size filters, so their sitemaps are read instead. Shopify shops sometimes refuse GitHub's machines for a day; never work around that, the next day's run tries again. A Claude scheduled task, "Rug finder alert", tells Sarah when a new match appears.
 
 ## Prices, sold pieces and photos
 

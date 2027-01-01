@@ -39,8 +39,10 @@
   <h1>Bedroom rug</h1>
   <p class="sub" id="sub">Loading…</p>
   <div class="filters">
-    <label><input type="checkbox" id="plush" checked> Plush only (12 mm or thicker)</label>
-    <label><input type="checkbox" id="tribal"> Show Berber and tribal styles</label>
+    <label><input type="checkbox" id="plush" checked> Plush (12 mm or thicker)</label>
+    <label><input type="checkbox" id="flat" checked> Kilims and flatweaves</label>
+    <label><input type="checkbox" id="thin"> Thinner pile</label>
+    <label><input type="checkbox" id="tribal"> Berber and tribal</label>
   </div>
 </header>
 <main>
@@ -61,14 +63,14 @@ function card(r) {
   return `<a class="card" href="${esc(web(r.url) || "#")}" target="_blank" rel="noopener">
     <div class="img">${web(r.image) ? `<img src="${esc(r.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith('No photo')">` : "No photo"}${r.first_seen === D.generated ? '<span class="badge">New today</span>' : ""}</div>
     <div class="body"><div>${esc(r.title)}</div>
-    <div class="meta">${r.size[0]} x ${r.size[1]} cm · ${r.mm ? esc(r.mm) + " mm thick" : "thickness not stated"}</div>
+    <div class="meta">${r.size[0]} x ${r.size[1]} cm · ${r.mm ? esc(r.mm) + " mm thick" : "thickness not stated"}${r.kind === "flat" ? " · flatweave" : ""}</div>
     ${r.over > D.exact ? `<div class="meta bad">${r.over} cm bigger than the room</div>` : ""}
     <div class="meta">${esc(shop.name)} · found ${day(r.first_seen)}</div>
     <div class="price">${eur(r.total)}</div>
     <div class="meta">${r.shipping ? "incl. " + eur(r.shipping) + " shipping" : "shipping to NL included"}${r.shipping_note ? " (" + esc(r.shipping_note) + ")" : ""}</div></div></a>`;
 }
 function section(el, all, empty) {
-  const shown = all.filter(r => (!$("plush").checked || r.plush) && ($("tribal").checked || !r.tribal));
+  const shown = all.filter(r => $(r.kind).checked);
   const hidden = all.length - shown.length;
   $(el).innerHTML = (shown.length ? `<div class="grid">${shown.map(card).join("")}</div>` : `<p class="none">${empty}</p>`)
     + (hidden ? `<p class="none">${hidden} more hidden by the filters above.</p>` : "");
@@ -79,11 +81,11 @@ function render() {
 }
 fetch("rugs.json?" + Date.now()).then(r => r.json()).then(d => {
   D = d;
-  $("sub").textContent = `${d.target[0]} x ${d.target[1]} cm · last checked ${day(d.generated)} · ${d.shops.reduce((n, s) => n + s.checked, 0).toLocaleString("en-GB")} sizes at ${d.shops.length} shops · no kilims or flatweaves`;
+  $("sub").textContent = `${d.target[0]} x ${d.target[1]} cm · last checked ${day(d.generated)} · ${d.shops.reduce((n, s) => n + s.checked, 0).toLocaleString("en-GB")} sizes at ${d.shops.length} shops`;
   $("exactHead").textContent = `Within ${d.exact} cm`;
   $("closeHead").textContent = `${d.exact + 1} to ${d.close} cm off`;
   $("shops").innerHTML = d.shops.map(s => `<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(s.name)}</a></td><td>${s.checked.toLocaleString("en-GB")}</td><td class="${s.status === "ok" ? "" : "bad"}">${s.status === "ok" ? day(s.last_ok) : "couldn't be read, last " + day(s.last_ok)}</td></tr>`).join("");
-  $("plush").onchange = $("tribal").onchange = render;
+  ["plush", "flat", "thin", "tribal"].forEach(k => { $(k).onchange = render; });
   render();
 }).catch(() => { $("sub").textContent = "The list couldn't be loaded. Try again in a minute."; });
 </script>
