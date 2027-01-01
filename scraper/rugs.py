@@ -20,6 +20,7 @@ import sys
 import traceback
 
 import run
+from readers import http_status
 
 SETTINGS = run.ROOT / "data" / "rug_shops.json"
 OUT = run.ROOT / "docs" / "rugs" / "rugs.json"
@@ -109,7 +110,12 @@ def read_sitemap(shop, fetch, fetch_raw, wanted):
         sized += bool(size)
         if not size or not wanted(size):
             continue
-        page = fetch(url)
+        try:
+            page = fetch(url)
+        except Exception as e:
+            if http_status(e) in (404, 410):  # sold and taken down since the sitemap was made
+                continue
+            raise
         data, text = product_data(page), plain(page)
         offer = data.get("offers") or {}
         offer = offer[0] if isinstance(offer, list) else offer
@@ -207,6 +213,8 @@ def main(fetch, fetch_raw, today, settings):
                       else "round" if NOT_RECTANGLE.search(r["about"]) else "no price" if cost is None else None)
             if reason:
                 left[reason] += 1
+                if reason == "no price":
+                    print(f"  no price: {r['url']}")
                 continue
             rid = f"{shop['id']}:{r['url']}:{r['size'][0]}x{r['size'][1]}"
             rugs.append({"id": rid, "shop": shop["id"], "title": r["title"], "url": r["url"], "image": r["image"],
