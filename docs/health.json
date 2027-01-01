@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "totals": {
-  "pieces": 19739,
-  "photos_tested": 1060,
+  "pieces": 19737,
+  "photos_tested": 1031,
   "photos_broken": 0,
   "no_photo": 0,
   "no_price": 1490,
@@ -11,12 +11,108 @@
  },
  "problems": [
   {
-   "shop": "smuk-collectables-roosendaal",
+   "shop": "fussy-people-amsterdam",
    "kind": "shop",
    "examples": [
-    "https://www.smukcollectables.com"
+    "https://www.fussypeople.eu"
    ],
-   "text": "Not read since 2026-12-30: RuntimeError: 429: www.smukcollectables.com asked us to slow down, so it is left alone for today"
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.fussypeople.eu/collections/the-vintage-design-collection/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "found-icons-utrecht",
+   "kind": "shop",
+   "examples": [
+    "https://www.foundicons.nl"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.foundicons.nl/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "entourage-finds-berkel-en-rodenrijs",
+   "kind": "shop",
+   "examples": [
+    "https://www.entouragefinds.com"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.entouragefinds.com/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "mippies-arnhem",
+   "kind": "shop",
+   "examples": [
+    "https://www.mippies.com"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.mippies.com/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "atelier-uma-breda",
+   "kind": "shop",
+   "examples": [
+    "https://www.atelieruma.com"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.atelieruma.com/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "indubio-gendt",
+   "kind": "shop",
+   "examples": [
+    "https://www.indubio.nl"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.indubio.nl/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "huis-van-geluk-zierikzee",
+   "kind": "shop",
+   "examples": [
+    "https://www.huisvangeluk.nl"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.huisvangeluk.nl/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "timeless-art-oirlo",
+   "kind": "shop",
+   "examples": [
+    "https://www.timeless-art.com"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.timeless-art.com/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "tm-s-maasbree",
+   "kind": "shop",
+   "examples": [
+    "https://atmosvintagedesign.nl"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://atmosvintagedesign.nl/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "lattico-sittard",
+   "kind": "shop",
+   "examples": [
+    "https://www.latticodesign.com"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.latticodesign.com/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "juki-amsterdam",
+   "kind": "shop",
+   "examples": [
+    "https://www.jukiamsterdam.com"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.jukiamsterdam.com/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "patina-berlin-berlin",
+   "kind": "shop",
+   "examples": [
+    "https://patinaberlin.de"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://patinaberlin.de/products.json?limit=250&page=1"
+  },
+  {
+   "shop": "am-antwerp",
+   "kind": "shop",
+   "examples": [
+    "https://www.am-antwerp.com"
+   ],
+   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.am-antwerp.com/products.json?limit=250&page=1"
   }
  ],
  "shops": [
@@ -41,7 +137,7 @@
   {
    "id": "mister-parker-amstelveen",
    "pieces": 19,
-   "photos_tested": 11,
+   "photos_tested": 12,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -85,8 +181,8 @@
   },
   {
    "id": "papadante-de-kwakel",
-   "pieces": 93,
-   "photos_tested": 10,
+   "pieces": 92,
+   "photos_tested": 9,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -95,7 +191,7 @@
   {
    "id": "modern-artifacts-hoofddorp",
    "pieces": 103,
-   "photos_tested": 34,
+   "photos_tested": 23,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -121,7 +217,7 @@
   },
   {
    "id": "treasure-depot-amsterdam",
-   "pieces": 152,
+   "pieces": 151,
    "photos_tested": 9,
    "photos_broken": 0,
    "no_photo": 0,
@@ -194,7 +290,7 @@
   {
    "id": "bij-de-tijd-groningen",
    "pieces": 514,
-   "photos_tested": 17,
+   "photos_tested": 15,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 3,
@@ -239,7 +335,7 @@
   {
    "id": "cocoon-collectables-hilversum",
    "pieces": 340,
-   "photos_tested": 13,
+   "photos_tested": 9,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 37,
@@ -248,7 +344,7 @@
   {
    "id": "royal-crown-obdam",
    "pieces": 222,
-   "photos_tested": 19,
+   "photos_tested": 16,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -292,8 +388,8 @@
   },
   {
    "id": "oldenbeuving-vintage-design-den-haag",
-   "pieces": 1094,
-   "photos_tested": 17,
+   "pieces": 1095,
+   "photos_tested": 18,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
@@ -356,7 +452,7 @@
   {
    "id": "tim-tom-lemmer",
    "pieces": 200,
-   "photos_tested": 18,
+   "photos_tested": 15,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -392,7 +488,7 @@
   {
    "id": "55concept-wilp",
    "pieces": 171,
-   "photos_tested": 9,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -455,7 +551,7 @@
   {
    "id": "redesignable-bergen-op-zoom",
    "pieces": 60,
-   "photos_tested": 9,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 1,
@@ -463,7 +559,7 @@
   },
   {
    "id": "vintage-design-co-eindhoven",
-   "pieces": 17,
+   "pieces": 16,
    "photos_tested": 9,
    "photos_broken": 0,
    "no_photo": 0,
@@ -545,7 +641,7 @@
   {
    "id": "bestwelhip-nl-geleen",
    "pieces": 699,
-   "photos_tested": 11,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 10,
@@ -590,7 +686,7 @@
   {
    "id": "hervinter-dedemsvaart",
    "pieces": 36,
-   "photos_tested": 14,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
