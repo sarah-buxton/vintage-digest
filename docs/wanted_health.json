@@ -1,146 +1,18 @@
 {
  "generated": "2027-01-01",
- "listings": 776,
- "ended": 209,
- "not_confirmed": 149,
+ "listings": 796,
+ "ended": 225,
+ "not_confirmed": 148,
  "without_photo": 8,
- "without_price": 85,
+ "without_price": 86,
  "missing": [
   {
-   "url": "https://www.leboncoin.fr/ad/ameublement/3213924217",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.leboncoin.fr/ad/decoration/3280164460",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "leboncoin.fr didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.fr/itm/166256980828",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (403)"
-  },
-  {
-   "url": "https://whoppah.com/products/set-david-marshall-candle-holders-iWCe3VWEV",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "whoppah.com didn't let us read the page (429)"
-  },
-  {
-   "url": "https://www.whoppah.com/products/brutalist-tray-by-david-marshall-GIWUVL4V9RMA",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "whoppah.com refuses automatic visits"
-  },
-  {
-   "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
+   "url": "https://drouot.com/en/l/26111193-pablo-ruiz-picasso-malaga-1881",
    "photo": false,
    "sold": false,
-   "price": true,
+   "price": false,
    "confirmed": false,
-   "why": "selency.nl didn't let us read the page (a robot check instead of the listing)"
-  },
-  {
-   "url": "https://www.ebay.fr/itm/356169403295",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.fr/itm/313130864388",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-dining-chair-michel-de-klerk-1916/id-f_2620852/",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.incollect.com/listings/furniture/seating/michel-de-klerk-michel-de-klerk-garden-chair-765425",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.incollect.com/listings/furniture/seating/michel-de-klerk-michel-de-klerk-garden-chair-circa-1905-720119",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.incollect.com/listings/furniture/seating/pierre-cuypers-pierre-cuypers-and-michel-de-klerk-garden-chair-circa-1900-629847",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.1stdibs.com/fr/meubles/tables/tables-basses/table-moderniste-de-l%C3%A9cole-damsterdam-par-hildo-krop-pays-bas-1928/id-f_23513732",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-armchairs-hildo-krop-netherlands-1920s/id-f_41351022",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.1stdibs.com/es/muebles/m%C3%A1s-muebles-y-coleccionables/bastidores-y-soportes/revisteros-y-soportes/wendingen-n%C3%BAmero-6-portada-de-jaap-gidding-1921/id-f_32144462",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.1stdibs.com/furniture/more-furniture-collectibles/racks-stands/magazine-racks-stands/wendingen-issue-5-cover-josef-cantre-1920/id-f_20247042",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.ebay.ie/itm/402001330384",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.ie didn't let us read the page (403)"
+   "why": "drouot.com didn't let us read the page (403)"
   },
   {
    "url": "https://www.incollect.com/listings/furniture/lighting/winkelman-van-der-bijl-amsterdam-school-of-design-metal-cut-out-table-lamp-winkelman-van-der-bijl-824022",
@@ -695,6 +567,38 @@
    "why": "whoppah.com refuses automatic visits"
   },
   {
+   "url": "https://www.selency.nl/p/J8V71J86/mid-century-table-lamp-in-goat-leather-and-wrought-iron-1950s",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl refuses automatic visits"
+  },
+  {
+   "url": "https://incollect.com/listings/furniture/lighting/conrad-fehn-amsterdamse-school-pendant-lamp-by-conrad-fehn-436478",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://bloomberry.eu/furniture/lighting/amsterdam-school-pendant-lamp-conrad-fehn",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.vinterior.co/lighting/table-lamps/ingo-maurer-lampampe-table-lamp-germany-1980-sku44447569",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "vinterior.co didn't let us read the page (403)"
+  },
+  {
    "url": "https://www.whoppah.com/products/art-deco-model-259-spider-table-by-jindrich-halabala-for-up-zavody-1930s-XZ5ZUDRW88SC",
    "photo": true,
    "sold": false,
@@ -917,38 +821,6 @@
    "price": true,
    "confirmed": false,
    "why": "selency.nl didn't let us read the page (a robot check instead of the listing)"
-  },
-  {
-   "url": "https://www.selency.nl/p/J8V71J86/mid-century-table-lamp-in-goat-leather-and-wrought-iron-1950s",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "selency.nl refuses automatic visits"
-  },
-  {
-   "url": "https://incollect.com/listings/furniture/lighting/conrad-fehn-amsterdamse-school-pendant-lamp-by-conrad-fehn-436478",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://bloomberry.eu/furniture/lighting/amsterdam-school-pendant-lamp-conrad-fehn",
-   "photo": true,
-   "sold": false,
-   "price": false,
-   "confirmed": true,
-   "why": "its page states none"
-  },
-  {
-   "url": "https://www.vinterior.co/lighting/table-lamps/ingo-maurer-lampampe-table-lamp-germany-1980-sku44447569",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "vinterior.co didn't let us read the page (403)"
   },
   {
    "url": "https://www.deesup.com/en/shop/teli-374-hanglamp-van-achille-castiglioni-jaren-7080-flos-381671",
@@ -1644,7 +1516,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "leboncoin.fr refuses automatic visits"
+   "why": "leboncoin.fr didn't let us read the page (403)"
   },
   {
    "url": "https://www.leboncoin.fr/ad/decoration/3100123193",
@@ -1652,7 +1524,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "leboncoin.fr refuses automatic visits"
+   "why": "leboncoin.fr didn't let us read the page (403)"
   },
   {
    "url": "https://www.leboncoin.fr/ad/decoration/2063223888",
@@ -1764,15 +1636,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.it didn't let us read the page (403)"
-  },
-  {
-   "url": "https://www.ebay.it/itm/127825934530",
-   "photo": true,
-   "sold": false,
-   "price": true,
-   "confirmed": false,
-   "why": "ebay.it didn't let us read the page (403)"
+   "why": "ebay.it didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.selency.nl/p/CEEFKQ6W/lampe-sur-pied-xxl-nestore-terra-artemide",
@@ -1815,12 +1679,148 @@
    "why": "ebay.co.uk didn't let us read the page (403)"
   },
   {
-   "url": "https://drouot.com/en/l/26111193-pablo-ruiz-picasso-malaga-1881",
-   "photo": false,
+   "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-dining-chair-michel-de-klerk-1916/id-f_2620852/",
+   "photo": true,
    "sold": false,
    "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.incollect.com/listings/furniture/seating/michel-de-klerk-michel-de-klerk-garden-chair-765425",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.incollect.com/listings/furniture/seating/michel-de-klerk-michel-de-klerk-garden-chair-circa-1905-720119",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.incollect.com/listings/furniture/seating/pierre-cuypers-pierre-cuypers-and-michel-de-klerk-garden-chair-circa-1900-629847",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.1stdibs.com/fr/meubles/tables/tables-basses/table-moderniste-de-l%C3%A9cole-damsterdam-par-hildo-krop-pays-bas-1928/id-f_23513732",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.1stdibs.com/furniture/seating/armchairs/amsterdam-school-armchairs-hildo-krop-netherlands-1920s/id-f_41351022",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.1stdibs.com/es/muebles/m%C3%A1s-muebles-y-coleccionables/bastidores-y-soportes/revisteros-y-soportes/wendingen-n%C3%BAmero-6-portada-de-jaap-gidding-1921/id-f_32144462",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.1stdibs.com/furniture/more-furniture-collectibles/racks-stands/magazine-racks-stands/wendingen-issue-5-cover-josef-cantre-1920/id-f_20247042",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.ebay.ie/itm/402001330384",
+   "photo": true,
+   "sold": false,
+   "price": true,
    "confirmed": false,
-   "why": "drouot.com didn't let us read the page (403)"
+   "why": "ebay.ie didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
+   "photo": false,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "selency.nl didn't let us read the page (a robot check instead of the listing)"
+  },
+  {
+   "url": "https://www.ebay.fr/itm/356169403295",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://www.ebay.fr/itm/313130864388",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.fr didn't let us read the page (403)"
+  },
+  {
+   "url": "https://whoppah.com/products/set-david-marshall-candle-holders-iWCe3VWEV",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com didn't let us read the page (429)"
+  },
+  {
+   "url": "https://www.whoppah.com/products/brutalist-tray-by-david-marshall-GIWUVL4V9RMA",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "whoppah.com refuses automatic visits"
+  },
+  {
+   "url": "https://www.1stdibs.com/furniture/decorative-objects/candle-holders/candlesticks/david-marshall-desenos-brutalist-aluminum-brass-candlestick/id-f_18929082",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/ameublement/3213924217",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.leboncoin.fr/ad/decoration/3280164460",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "leboncoin.fr refuses automatic visits"
+  },
+  {
+   "url": "https://www.ebay.fr/itm/166256980828",
+   "photo": true,
+   "sold": false,
+   "price": true,
+   "confirmed": false,
+   "why": "ebay.fr didn't let us read the page (403)"
   }
  ]
 }
