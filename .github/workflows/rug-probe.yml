@@ -1,0 +1,14 @@
+name: Rug probe
+on:
+  push:
+    branches: [rug-probe]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests beautifulsoup4
+      - run: python -u probe/p.py
