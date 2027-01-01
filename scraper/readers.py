@@ -57,6 +57,8 @@ def parse_price_text(text):
             continue  # "Italy 1977 € 6950": the year the piece was made, not its price
         if m.re is AFTER_RE and re.search(r"\s€$", m.group(0)) and re.match(r"\d", text[m.end():]):
             continue  # "H 70 W 60 D 2 €3,750.00": the € belongs to the amount after it
+        if re.search(r"\b(minimum|maximum)\W*$", text[max(0, start - 15):start], re.I):
+            continue  # "Choose the desired amount: minimum €10": a cart's limits (Puttenaers)
         if DELIVERY.search(text[max(0, start - 60):start]):
             return None
         return value

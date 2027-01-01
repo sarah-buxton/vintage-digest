@@ -2180,7 +2180,8 @@
    "zone": "Further",
    "reader": {
     "type": "auto"
-   },
+  },
+  "rules": 4,
    "note": null,
    "design_icons": true,
    "source": "brusselsdesignmarket.be exhibitor page; 1stdibs.com"
