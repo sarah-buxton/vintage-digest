@@ -202015,7 +202015,7 @@ null
 "title": "Claus Bolby Veega acrylic art wall light 1968",
 "url": "https://www.retrorevolution.nl/products/394-claus-bolby-veega-acrylic-art-wall-light-1968.html",
 "image": "https://www.retrorevolution.nl/2494-home_liquid/claus-bolby-veega-acrylic-art-wall-light-1968.jpg",
-"price": 968225.0,
+"price": 225.0,
 "type": "Lighting",
 "first_seen": "2026-12-11",
 "last_seen": "2027-01-01",
@@ -202023,12 +202023,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-11",
+"2027-01-01",
 null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2027-01-01"
 },
 "retrorevolution-nl-woudenberg:393": {
 "shop": "retrorevolution-nl-woudenberg",
@@ -202155,7 +202155,7 @@ null
 "title": "Pair of Teak Bookends by Kai Kristiansen, Denmark 1960",
 "url": "https://www.retrorevolution.nl/products/390-pair-of-teak-bookends-by-kai-kristiansen-denmark-1960.html",
 "image": "https://www.retrorevolution.nl/2480-home_liquid/pair-of-teak-bookends-by-kai-kristiansen-denmark-1960.jpg",
-"price": 960125.0,
+"price": 125.0,
 "type": "Decor & art",
 "first_seen": "2026-12-11",
 "last_seen": "2027-01-01",
@@ -202163,12 +202163,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-11",
+"2027-01-01",
 null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2027-01-01"
 },
 "retrorevolution-nl-woudenberg:388": {
 "shop": "retrorevolution-nl-woudenberg",
@@ -202195,7 +202195,7 @@ null
 "title": "Pair of Teak Bookends by Kai Kristiansen, Denmark 1960",
 "url": "https://www.retrorevolution.nl/products/387-pair-of-teak-bookends-by-kai-kristiansen-denmark-1960.html",
 "image": "https://www.retrorevolution.nl/2470-home_liquid/pair-of-teak-bookends-by-kai-kristiansen-denmark-1960.jpg",
-"price": 960125.0,
+"price": 125.0,
 "type": "Decor & art",
 "first_seen": "2026-12-11",
 "last_seen": "2027-01-01",
@@ -202203,12 +202203,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-11",
+"2027-01-01",
 null
 ]
 ],
 "price_note": null,
-"price_checked": "2026-12-28"
+"price_checked": "2027-01-01"
 },
 "retrorevolution-nl-woudenberg:384": {
 "shop": "retrorevolution-nl-woudenberg",
@@ -269006,7 +269006,7 @@ null
 "title": "Georg Ruyter, Composition in White, Black and Blue, 1961",
 "url": "https://themillenhouse.com/artworks/9514-georg-ruyter-composition-in-white-black-and-blue-1961/",
 "image": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2784/usr/images/artworks/main_image/items/f8/f8c903f9759a4eef90b5fb0a4209ba15/the-millen-house-_-georg-ruyter-_-painting-_-img_6225.jpg",
-"price": 2.0,
+"price": 3750.0,
 "price_note": null,
 "type": "Other",
 "first_seen": "2026-12-17",
@@ -269015,11 +269015,11 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-17",
+"2027-01-01",
 null
 ]
 ],
-"price_checked": "2026-12-28"
+"price_checked": "2027-01-01"
 },
 "the-millen-house-amsterdam:/artworks/9516-joop-vreugdenhil-verlaten-bergstadje-1955": {
 "shop": "the-millen-house-amsterdam",
@@ -495726,7 +495726,7 @@ null
 "title": "Antique Easy Chairs",
 "url": "https://www.thehouseofcool.nl/antique-easy-chairs-v202302098-271",
 "image": "https://www.thehouseofcool.nl/media/dc/4e/07/1731405912/IMG_4536%2011.04.27%20groot.jpeg",
-"price": 1.0,
+"price": null,
 "type": "Seating",
 "first_seen": "2026-12-11",
 "last_seen": "2027-01-01",
@@ -495734,11 +495734,12 @@ null
 "baseline": true,
 "price_history": [
 [
-"2026-12-11",
-1.0
+"2027-01-01",
+null
 ]
 ],
-"price_note": null
+"price_note": null,
+"price_checked": "2027-01-01"
 },
 "the-house-of-cool-tilburg:504": {
 "shop": "the-house-of-cool-tilburg",

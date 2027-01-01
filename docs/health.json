@@ -5,7 +5,7 @@
   "photos_tested": 1031,
   "photos_broken": 0,
   "no_photo": 0,
-  "no_price": 1490,
+  "no_price": 1491,
   "price_not_read_yet": 3,
   "photos_repaired": 0
  },
@@ -1049,7 +1049,7 @@
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
-   "no_price": 0,
+   "no_price": 1,
    "price_not_read_yet": 0
   },
   {
