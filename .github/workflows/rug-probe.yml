@@ -10,5 +10,5 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests beautifulsoup4
-      - run: python -u probe/p.py
+      - run: pip install -q -r requirements.txt
+      - run: python -u scraper/rugs.py --close=14 && cat docs/rugs/rugs.json
