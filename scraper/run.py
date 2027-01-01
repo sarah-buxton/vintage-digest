@@ -243,8 +243,9 @@ def run(today, fetch, only=None, full=None):
                     v.update(price=None, price_checked=None, price_history=[[today, None]])
 
         if reader["type"] == "html":
-            for v in items.values():  # prices that can't be right are read again from the piece's own page
-                if v["shop"] == sid and v["status"] == "live" and v.get("price") and implausible(v["price"], v["title"]):
+            for v in items.values():  # unlikely prices are read again from the piece's own page
+                if v["shop"] == sid and v["status"] == "live" and v.get("price") and \
+                        (implausible(v["price"], v["title"]) or (v["price"] <= 10 and not v.get("price_checked"))):
                     v.update(price=None, price_checked=None, price_history=[[today, None]])
 
         # Fetch product pages for items we have not seen before, then for known ones still without a price.
