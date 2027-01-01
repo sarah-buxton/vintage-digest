@@ -33,6 +33,10 @@ Once every 7 days it reads every shop in full. That is when sold pieces and pric
 
 `scraper/new_in.py` runs separately each morning (`.github/workflows/new-in.yml`) and lists what the shops in `data/new_in_shops.json` put online in the last 30 days, new and vintage. The digest page shows these together with the vintage shops, with an Age filter (All, Vintage, New). To add a shop that runs on Shopify, add one line to that file, including its country and zone. To switch a shop off without losing its setup, add `"paused": true` to its line. Prices are requested for the Netherlands. Pieces set up in the shop's system over a year before going online, or seen here earlier, are marked "Relisted". 8 Holland Street has its own reader: it reads the shop's public category pages, and each piece's own page once for its period, which decides New or Vintage. A piece on The Oblist is left out when its dealer is also read directly and lists the same piece.
 
+## Rug finder
+
+A separate page, `docs/rugs/`. `scraper/rugs.py` runs each morning (`.github/workflows/rugs.yml`) and lists rugs within 1 cm of 281 x 306 cm, with those within 5 cm listed separately. Size, limits and shops are in `data/rug_shops.json`. A shop is added only if it publishes what shipping to the Netherlands costs, because the price shown includes it. Kilims and flatweaves are left out. Nain and Rugvista ask robots not to use their size filters, so their sitemaps are read instead. Shopify shops sometimes refuse GitHub's machines for a day; never work around that, the next day's run tries again. A Claude scheduled task, "Rug finder alert", tells Sarah when a new match appears.
+
 ## Prices, sold pieces and photos
 
 - A piece without a price has its own page opened (up to 300 per shop and day), and again every 14 days. "Price on request" means the page was read and gave none; "Price not read yet" means it's still in the queue.

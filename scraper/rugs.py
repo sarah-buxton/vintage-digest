@@ -20,6 +20,7 @@ import sys
 import traceback
 
 import run
+from readers import http_status
 
 SETTINGS = run.ROOT / "data" / "rug_shops.json"
 OUT = run.ROOT / "docs" / "rugs" / "rugs.json"
@@ -27,7 +28,7 @@ OUT = run.ROOT / "docs" / "rugs" / "rugs.json"
 NUMBER = r"(\d{2,3})(?:[.,]\d{1,2})?"
 SIZE = re.compile(rf"(?<![\d.,]){NUMBER}\s*(?:cm)?\s*[-_ ]?[x×✕*][-_ ]?\s*{NUMBER}(?!\d)", re.I)
 FLAT = re.compile(r"\bk[ie]li?m|soumak|sumak|sumakh|jajim|flat[- ]?w|flachgewebe|plat ?geweven|vlakgeweven|dhurr|handgewebt|handgeweven", re.I)
-TRIBAL = re.compile(r"berber|\bbeni\b|azilal|boucherouite|boujaad|moroc|marok|tribal|nomad|gabbeh|patchwork", re.I)
+TRIBAL = re.compile(r"berber|\bbeni\b|azilal|boucherouite|boujaad|moroc|marok|tribal|nomad|(?<!loom )gabbeh|patchwork", re.I)
 NOT_RECTANGLE = re.compile(r"\brond\b|\brund\b|\bround\b|\bovaal\b|\boval\b", re.I)
 THICK = re.compile(r"\b(?:dikte|poolhoogte|totale hoogte|hoogte|florhöhe|gesamthöhe|höhe|stärke|dicke|thickness|pile height)\b[^\d]{0,25}"
                    r"(\d{1,2}(?:[.,]\d)?)(?:\s*(?:mm)?\s*[-–]\s*(\d{1,2}(?:[.,]\d)?))?\s*(mm|cm)\b", re.I)
@@ -41,6 +42,12 @@ def gap(size, target):
     """How far the worse side is from the target, in cm, whichever way round the rug lies."""
     a, b = size
     return min(max(abs(a - target[0]), abs(b - target[1])), max(abs(a - target[1]), abs(b - target[0])))
+
+
+def too_big(size, target):
+    """Centimetres by which the rug is larger than the room on its worse side, lying the better way round."""
+    (a, b), (w, h) = sorted(size), sorted(target)
+    return max(0, a - w, b - h)
 
 
 def plain(markup):
@@ -109,7 +116,12 @@ def read_sitemap(shop, fetch, fetch_raw, wanted):
         sized += bool(size)
         if not size or not wanted(size):
             continue
-        page = fetch(url)
+        try:
+            page = fetch(url)
+        except Exception as e:
+            if http_status(e) in (404, 410):  # sold and taken down since the sitemap was made
+                continue
+            raise
         data, text = product_data(page), plain(page)
         offer = data.get("offers") or {}
         offer = offer[0] if isinstance(offer, list) else offer
@@ -207,10 +219,12 @@ def main(fetch, fetch_raw, today, settings):
                       else "round" if NOT_RECTANGLE.search(r["about"]) else "no price" if cost is None else None)
             if reason:
                 left[reason] += 1
+                if reason == "no price":
+                    print(f"  no price: {r['url']}")
                 continue
             rid = f"{shop['id']}:{r['url']}:{r['size'][0]}x{r['size'][1]}"
             rugs.append({"id": rid, "shop": shop["id"], "title": r["title"], "url": r["url"], "image": r["image"],
-                         "size": sorted(r["size"]), "off": gap(r["size"], target), "mm": r["mm"],
+                         "size": sorted(r["size"]), "off": gap(r["size"], target), "over": too_big(r["size"], target), "mm": r["mm"],
                          "plush": bool(r["mm"] and r["mm"] >= settings["plush_mm"]), "tribal": bool(TRIBAL.search(r["about"])),
                          "price": r["price"], "shipping": cost, "total": round(r["price"] + cost, 2),
                          "shipping_note": shop.get("shipping_note"), "first_seen": old.get(rid, {}).get("first_seen", today)})
