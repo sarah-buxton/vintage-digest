@@ -42,6 +42,11 @@ def clean(t):
     return t.strip()
 
 
+def photo(v):
+    v = (v or "").strip()
+    return v if v.startswith("http") else ""
+
+
 def old_matches(text):
     out = []
     for line in [l for l in (text or "").split("<br />") if l.strip()]:
@@ -67,7 +72,7 @@ def main():
         items = json.loads(items) if isinstance(items, str) else items
         m = {"date": (r.get("date") or r.get("date:Date:start") or "")[:10], "site": r.get("Site") or "",
              "price": r.get("Price") or "", "notes": r.get("Notes") or "", "flag": r.get("Flag") or "no",
-             "url": r.get("Link") or "", "image": r.get("Photo") or ""}
+             "url": r.get("Link") or "", "image": photo(r.get("Photo"))}
         for it in items:
             new_by_item.setdefault(page_id(it), []).append(m)
 
