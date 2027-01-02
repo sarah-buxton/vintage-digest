@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "listings": 802,
  "ended": 209,
  "not_confirmed": 150,
  "without_photo": 8,
- "without_price": 86,
+ "without_price": 87,
  "missing": [
   {
    "url": "https://www.leboncoin.fr/ad/ameublement/3213924217",
@@ -55,6 +55,14 @@
    "why": "its page states none"
   },
   {
+   "url": "https://www.1stdibs.com/furniture/decorative-objects/candle-holders/candlesticks/17th-century-forged-iron-spring-candlestick-height-24-cm/id-f_46937932",
+   "photo": true,
+   "sold": false,
+   "price": false,
+   "confirmed": true,
+   "why": "its page states none"
+  },
+  {
    "url": "https://www.selency.nl/p/8H86D6PY/18th-century-french-rat-de-cave-wrought-iron-spiral-candlestick",
    "photo": false,
    "sold": false,
@@ -68,7 +76,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.fr didn't let us read the page (403)"
+   "why": "ebay.fr didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.ebay.fr/itm/313130864388",
@@ -1788,7 +1796,7 @@
    "sold": false,
    "price": true,
    "confirmed": false,
-   "why": "ebay.it didn't let us read the page (403)"
+   "why": "ebay.it didn't let us read the page (a robot check instead of the listing)"
   },
   {
    "url": "https://www.selency.nl/p/CEEFKQ6W/lampe-sur-pied-xxl-nestore-terra-artemide",
