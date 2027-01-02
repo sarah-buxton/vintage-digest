@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "totals": {
-  "pieces": 19735,
-  "photos_tested": 1021,
+  "pieces": 19730,
+  "photos_tested": 1009,
   "photos_broken": 0,
   "no_photo": 0,
   "no_price": 1491,
@@ -11,108 +11,12 @@
  },
  "problems": [
   {
-   "shop": "fussy-people-amsterdam",
+   "shop": "vintage-asylum-haarlem",
    "kind": "shop",
    "examples": [
-    "https://www.fussypeople.eu"
+    "https://www.vintage-asylum.nl"
    ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.fussypeople.eu/collections/the-vintage-design-collection/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "found-icons-utrecht",
-   "kind": "shop",
-   "examples": [
-    "https://www.foundicons.nl"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.foundicons.nl/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "entourage-finds-berkel-en-rodenrijs",
-   "kind": "shop",
-   "examples": [
-    "https://www.entouragefinds.com"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.entouragefinds.com/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "mippies-arnhem",
-   "kind": "shop",
-   "examples": [
-    "https://www.mippies.com"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.mippies.com/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "atelier-uma-breda",
-   "kind": "shop",
-   "examples": [
-    "https://www.atelieruma.com"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.atelieruma.com/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "indubio-gendt",
-   "kind": "shop",
-   "examples": [
-    "https://www.indubio.nl"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.indubio.nl/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "huis-van-geluk-zierikzee",
-   "kind": "shop",
-   "examples": [
-    "https://www.huisvangeluk.nl"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.huisvangeluk.nl/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "timeless-art-oirlo",
-   "kind": "shop",
-   "examples": [
-    "https://www.timeless-art.com"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.timeless-art.com/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "tm-s-maasbree",
-   "kind": "shop",
-   "examples": [
-    "https://atmosvintagedesign.nl"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://atmosvintagedesign.nl/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "lattico-sittard",
-   "kind": "shop",
-   "examples": [
-    "https://www.latticodesign.com"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.latticodesign.com/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "juki-amsterdam",
-   "kind": "shop",
-   "examples": [
-    "https://www.jukiamsterdam.com"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.jukiamsterdam.com/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "patina-berlin-berlin",
-   "kind": "shop",
-   "examples": [
-    "https://patinaberlin.de"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://patinaberlin.de/products.json?limit=250&page=1"
-  },
-  {
-   "shop": "am-antwerp",
-   "kind": "shop",
-   "examples": [
-    "https://www.am-antwerp.com"
-   ],
-   "text": "Not read since 2026-12-31: HTTPError: 403 Client Error: Forbidden for url: https://www.am-antwerp.com/products.json?limit=250&page=1"
+   "text": "Not read since 2027-01-01: www.vintage-asylum.nl didn't answer (ConnectionError)"
   }
  ],
  "shops": [
@@ -137,7 +41,7 @@
   {
    "id": "mister-parker-amstelveen",
    "pieces": 19,
-   "photos_tested": 12,
+   "photos_tested": 14,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -164,7 +68,7 @@
   {
    "id": "studio-1-nes-aan-de-amstel",
    "pieces": 116,
-   "photos_tested": 14,
+   "photos_tested": 13,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 3,
@@ -191,7 +95,7 @@
   {
    "id": "modern-artifacts-hoofddorp",
    "pieces": 103,
-   "photos_tested": 23,
+   "photos_tested": 16,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -200,7 +104,7 @@
   {
    "id": "vintage-asylum-haarlem",
    "pieces": 185,
-   "photos_tested": 10,
+   "photos_tested": 0,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -280,7 +184,7 @@
   },
   {
    "id": "juki-amsterdam",
-   "pieces": 113,
+   "pieces": 112,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -290,7 +194,7 @@
   {
    "id": "bij-de-tijd-groningen",
    "pieces": 514,
-   "photos_tested": 15,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 3,
@@ -307,7 +211,7 @@
   },
   {
    "id": "studio-nine-design-roosendaal",
-   "pieces": 126,
+   "pieces": 122,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -343,7 +247,7 @@
   },
   {
    "id": "royal-crown-obdam",
-   "pieces": 222,
+   "pieces": 226,
    "photos_tested": 16,
    "photos_broken": 0,
    "no_photo": 0,
@@ -461,7 +365,7 @@
   {
    "id": "mippies-arnhem",
    "pieces": 89,
-   "photos_tested": 9,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -523,7 +427,7 @@
   },
   {
    "id": "decennia-design-tilburg",
-   "pieces": 1042,
+   "pieces": 1041,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -532,8 +436,8 @@
   },
   {
    "id": "svenska-fynd-zutphen",
-   "pieces": 67,
-   "photos_tested": 9,
+   "pieces": 66,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 4,
@@ -703,7 +607,7 @@
   },
   {
    "id": "tm-s-maasbree",
-   "pieces": 185,
+   "pieces": 184,
    "photos_tested": 14,
    "photos_broken": 0,
    "no_photo": 0,
@@ -857,7 +761,7 @@
   {
    "id": "gagarin-stuttgart",
    "pieces": 53,
-   "photos_tested": 0,
+   "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 9,
@@ -865,7 +769,7 @@
   },
   {
    "id": "volt-design-doorwerth",
-   "pieces": 141,
+   "pieces": 139,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
@@ -946,8 +850,8 @@
   },
   {
    "id": "wereldspul-landsmeer",
-   "pieces": 469,
-   "photos_tested": 30,
+   "pieces": 471,
+   "photos_tested": 32,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 7,
@@ -1001,7 +905,7 @@
   {
    "id": "pled-maarheeze",
    "pieces": 336,
-   "photos_tested": 10,
+   "photos_tested": 9,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 2,
@@ -1091,7 +995,7 @@
   {
    "id": "modern-antiques-nijlen",
    "pieces": 31,
-   "photos_tested": 8,
+   "photos_tested": 10,
    "photos_broken": 0,
    "no_photo": 0,
    "no_price": 0,
@@ -1108,7 +1012,7 @@
   },
   {
    "id": "room-light-design",
-   "pieces": 205,
+   "pieces": 204,
    "photos_tested": 8,
    "photos_broken": 0,
    "no_photo": 0,
